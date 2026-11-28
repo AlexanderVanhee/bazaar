@@ -165,7 +165,6 @@ modules:
           - /lib/systemd
           - /share/dbus-1/interfaces/org.freedesktop.*
           - /share/dbus-1/services/org.freedesktop.*
-          - /share/flatpak/triggers
           - /share/gdm
           - /share/zsh
           - /share/fish
