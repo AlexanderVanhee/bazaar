@@ -546,7 +546,7 @@ bz_flathub_state_dup_app_of_the_day_group (BzFlathubState *self)
   g_return_val_if_fail (self->map_factory != NULL, NULL);
 
   string = gtk_string_object_new (self->app_of_the_day);
-  return bz_application_map_factory_convert_one (self->map_factory, string);
+  return bz_application_map_factory_convert_one (self->map_factory, g_steal_pointer (&string));
 }
 
 GListModel *

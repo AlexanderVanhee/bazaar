@@ -24,9 +24,11 @@ public class Bz.UpdatesCard : Adw.Bin {
     public Bz.StateInfo? state {
         get { return _state; }
         set {
+            if (_state != null)
+                _state.notify["available-updates"].disconnect (repopulate);
             _state = value;
             if (_state != null)
-                _state.notify["available-updates"].connect ((s, p) => repopulate ());
+                _state.notify["available-updates"].connect (repopulate);
 
             repopulate ();
         }
