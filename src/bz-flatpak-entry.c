@@ -417,7 +417,7 @@ bz_flatpak_entry_new_for_ref (FlatpakRef    *ref,
   g_autofree char *unique_id_checksum      = NULL;
   guint64          download_size           = 0;
   guint64          installed_size          = 0;
-  const char      *title                   = NULL;
+  g_autofree char *title                   = NULL;
   const char      *eol                     = NULL;
   const char      *remote_name             = NULL;
   g_autoptr (GdkPaintable) icon_paintable  = NULL;
@@ -611,11 +611,11 @@ bz_flatpak_entry_new_for_ref (FlatpakRef    *ref,
   if (title == NULL)
     {
       if (self->application_name != NULL)
-        title = self->application_name;
+        title = g_strdup (self->application_name);
       else if (self->runtime_name != NULL)
-        title = self->runtime_name;
+        title = g_strdup (self->runtime_name);
       else
-        title = self->flatpak_id;
+        title = g_strdup (self->flatpak_id);
     }
 
   if ((kinds & BZ_ENTRY_KIND_RUNTIME) && !(kinds & BZ_ENTRY_KIND_ADDON) && self->flatpak_version != NULL)
@@ -633,6 +633,7 @@ bz_flatpak_entry_new_for_ref (FlatpakRef    *ref,
         }
       stripped_title = g_regex_replace (version_regex, title, -1, 0, "", 0, NULL);
 
+      g_free (title);
       title = g_strdup_printf ("%s %s", stripped_title, self->flatpak_version);
     }
 
