@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bazaar main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/bazaar/-/work_items\n"
-"POT-Creation-Date: 2026-10-29 14:54+0000\n"
-"PO-Revision-Date: 2026-11-03 22:02+0100\n"
+"POT-Creation-Date: 2026-11-23 18:56+0000\n"
+"PO-Revision-Date: 2026-11-23 23:51+0100\n"
 "Last-Translator: Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -21,7 +21,7 @@ msgstr ""
 #. Translators: Please treat "Bazaar" as a brand name and avoid translating.
 #: data/io.github.kolunmi.Bazaar.desktop.in:3
 #: data/io.github.kolunmi.Bazaar.metainfo.xml.in:8 src/bz-window.blp:55
-#: src/bz-window.blp:193 src/bz-window.c:435 src/bz-window.c:436
+#: src/bz-window.blp:192 src/bz-window.c:435 src/bz-window.c:436
 msgid "Bazaar"
 msgstr "Bazaar"
 
@@ -70,7 +70,7 @@ msgid "Search apps directly from GNOME Shell"
 msgstr "Sök program direkt från GNOME Shell"
 
 #. Translators: Please treat "Bazaar" as a brand name and avoid translating.
-#: data/io.github.kolunmi.Bazaar.metainfo.xml.in:34 src/bz-application.c:818
+#: data/io.github.kolunmi.Bazaar.metainfo.xml.in:34 src/bz-application.c:897
 msgid "The Bazaar Contributors"
 msgstr "Bidragsgivarna till Bazaar"
 
@@ -166,20 +166,20 @@ msgstr ""
 msgid "Other Sources"
 msgstr "Andra källor"
 
-#: src/bz-addons-dialog.c:332
+#: src/bz-addons-dialog.c:331
 #, c-format
 msgid "Add-on for %s"
 msgstr "Tillägg för %s"
 
-#: src/bz-addons-dialog.c:346 src/bz-full-view.c:607
+#: src/bz-addons-dialog.c:345 src/bz-full-view.c:608
 msgid "Show Less"
 msgstr "Visa mindre"
 
-#: src/bz-addons-dialog.c:346 src/bz-full-view.c:607 src/bz-section-view.blp:72
+#: src/bz-addons-dialog.c:345 src/bz-full-view.c:608 src/bz-section-view.blp:72
 msgid "Show More"
 msgstr "Visa mer"
 
-#: src/bz-addons-dialog.c:396
+#: src/bz-addons-dialog.c:395
 msgid "Download Stats"
 msgstr "Hämtningsstatistik"
 
@@ -559,131 +559,131 @@ msgstr "%s passar för %s"
 msgid "%s • %s"
 msgstr "%s • %s"
 
-#: src/bz-app-permissions.c:175
+#: src/bz-app-permissions.vala:54
 #, c-format
 msgid "System folder %s"
 msgstr "Systemmapp %s"
 
-#: src/bz-app-permissions.c:177
+#: src/bz-app-permissions.vala:56
 #, c-format
 msgid "Home subfolder %s"
 msgstr "Hemundermapp %s"
 
-#: src/bz-app-permissions.c:179
+#: src/bz-app-permissions.vala:58
 msgid "Host system folders"
 msgstr "Värdsystemmappar"
 
-#: src/bz-app-permissions.c:181
+#: src/bz-app-permissions.vala:60
 msgid "Host system configuration from /etc"
 msgstr "Värdsystemkonfiguration från /etc"
 
-#: src/bz-app-permissions.c:184
+#: src/bz-app-permissions.vala:62
+msgid "Desktop folder"
+msgstr "Skrivbordsmapp"
+
+#: src/bz-app-permissions.vala:62
 #, c-format
 msgid "Desktop subfolder %s"
 msgstr "Skrivbordsundermapp %s"
 
-#: src/bz-app-permissions.c:185
-msgid "Desktop folder"
-msgstr "Skrivbordsmapp"
+#: src/bz-app-permissions.vala:64
+msgid "Documents folder"
+msgstr "Dokumentmapp"
 
-#: src/bz-app-permissions.c:188
+#: src/bz-app-permissions.vala:64
 #, c-format
 msgid "Documents subfolder %s"
 msgstr "Dokumentundermapp %s"
 
-#: src/bz-app-permissions.c:189
-msgid "Documents folder"
-msgstr "Dokumentmapp"
+#: src/bz-app-permissions.vala:66
+msgid "Music folder"
+msgstr "Musikmapp"
 
-#: src/bz-app-permissions.c:192
+#: src/bz-app-permissions.vala:66
 #, c-format
 msgid "Music subfolder %s"
 msgstr "Musikundermapp %s"
 
-#: src/bz-app-permissions.c:193
-msgid "Music folder"
-msgstr "Musikmapp"
+#: src/bz-app-permissions.vala:68
+msgid "Pictures folder"
+msgstr "Bildmapp"
 
-#: src/bz-app-permissions.c:196
+#: src/bz-app-permissions.vala:68
 #, c-format
 msgid "Pictures subfolder %s"
 msgstr "Bildundermapp %s"
 
-#: src/bz-app-permissions.c:197
-msgid "Pictures folder"
-msgstr "Bildmapp"
+#: src/bz-app-permissions.vala:70
+msgid "Public Share folder"
+msgstr "Delningsmapp"
 
-#: src/bz-app-permissions.c:200
+#: src/bz-app-permissions.vala:70
 #, c-format
 msgid "Public Share subfolder %s"
 msgstr "Delningsundermapp %s"
 
-#: src/bz-app-permissions.c:201
-msgid "Public Share folder"
-msgstr "Delningsmapp"
+#: src/bz-app-permissions.vala:72
+msgid "Videos folder"
+msgstr "Videomapp"
 
-#: src/bz-app-permissions.c:204
+#: src/bz-app-permissions.vala:72
 #, c-format
 msgid "Videos subfolder %s"
 msgstr "Videoundermapp %s"
 
-#: src/bz-app-permissions.c:205
-msgid "Videos folder"
-msgstr "Videomapp"
+#: src/bz-app-permissions.vala:74
+msgid "Templates folder"
+msgstr "Mallmapp"
 
-#: src/bz-app-permissions.c:208
+#: src/bz-app-permissions.vala:74
 #, c-format
 msgid "Templates subfolder %s"
 msgstr "Mallundermapp %s"
 
-#: src/bz-app-permissions.c:209
-msgid "Templates folder"
-msgstr "Mallmapp"
+#: src/bz-app-permissions.vala:76
+msgid "User cache folder"
+msgstr "Användarcachemapp"
 
-#: src/bz-app-permissions.c:212
+#: src/bz-app-permissions.vala:76
 #, c-format
 msgid "User cache subfolder %s"
 msgstr "Användarcacheundermapp %s"
 
-#: src/bz-app-permissions.c:213
-msgid "User cache folder"
-msgstr "Användarcachemapp"
+#: src/bz-app-permissions.vala:78
+msgid "User configuration folder"
+msgstr "Användarkonfigurationsmapp"
 
-#: src/bz-app-permissions.c:216
+#: src/bz-app-permissions.vala:78
 #, c-format
 msgid "User configuration subfolder %s"
 msgstr "Användarkonfigurationsundermapp %s"
 
-#: src/bz-app-permissions.c:217
-msgid "User configuration folder"
-msgstr "Användarkonfigurationsmapp"
+#: src/bz-app-permissions.vala:80
+msgid "User data folder"
+msgstr "Användardatamapp"
 
-#: src/bz-app-permissions.c:220
+#: src/bz-app-permissions.vala:80
 #, c-format
 msgid "User data subfolder %s"
 msgstr "Användardataundermapp %s"
 
-#: src/bz-app-permissions.c:221
-msgid "User data folder"
-msgstr "Användardatamapp"
+# TODO: in gnome-software as well
+#: src/bz-app-permissions.vala:82
+msgid "User runtime folder"
+msgstr "Användarexekveringsmiljömapp"
 
 # TODO: in gnome-software as well
-#: src/bz-app-permissions.c:224
+#: src/bz-app-permissions.vala:82
 #, c-format
 msgid "User runtime subfolder %s"
 msgstr "Användarexekveringsmiljöundermapp %s"
 
-# TODO: in gnome-software as well
-#: src/bz-app-permissions.c:225
-msgid "User runtime folder"
-msgstr "Användarexekveringsmiljömapp"
-
-#: src/bz-app-permissions.c:227
+#: src/bz-app-permissions.vala:84
 #, c-format
 msgid "Filesystem access to %s"
 msgstr "Filsystemsåtkomst till %s"
 
-#: src/bz-app-permissions.c:229
+#: src/bz-app-permissions.vala:86
 msgid "Unknown filesystem path"
 msgstr "Okänd filsystemssökväg"
 
@@ -735,7 +735,7 @@ msgstr "Installerad storlek för exekveringsmiljö"
 msgid "Runtime Download Size"
 msgstr "Hämtningsstorlek för exekveringsmiljö"
 
-#: src/bz-app-size-dialog.c:111 src/bz-bundle-install-dialog.c:183
+#: src/bz-app-size-dialog.c:111 src/bz-bundle-install-dialog.c:182
 #: src/context-tile-callbacks.c:104 src/context-tile-callbacks.c:401
 #: src/context-tile-callbacks.c:423
 msgid "N/A"
@@ -746,34 +746,34 @@ msgid "Storage"
 msgstr "Lagring"
 
 #: src/bz-app-tile.blp:55 src/bz-developer-badge.c:98 src/bz-rich-app-tile.blp:106
-#: src/bz-rich-app-tile.c:441
+#: src/bz-rich-app-tile.c:448
 msgid "Verified"
 msgstr "Verifierat"
 
 #. Translators: Put one translator per line, in the form NAME <EMAIL>, YEAR1, YEAR2
-#: src/bz-application.c:821
+#: src/bz-application.c:900
 msgid "translator-credits"
 msgstr ""
 "Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
 "Skicka synpunkter på översättningen till <tp-sv@listor.tp-sv.se>"
 
-#: src/bz-application.c:831
+#: src/bz-application.c:910
 msgid "Special Thanks"
 msgstr "Tack till"
 
-#: src/bz-application.c:901
+#: src/bz-application.c:980
 msgid "Logged Out Successfully!"
 msgstr "Loggade ut!"
 
-#: src/bz-application.c:1073
+#: src/bz-application.c:1153
 msgid "Performing setup…"
 msgstr "Genomför konfiguration…"
 
-#: src/bz-application.c:1115
+#: src/bz-application.c:1195
 msgid "Set Up Flathub?"
 msgstr "Konfigurera Flathub?"
 
-#: src/bz-application.c:1118
+#: src/bz-application.c:1198
 msgid ""
 "Flathub is not set up on this system. You will not be able to browse and "
 "install applications in Bazaar if its unavailable.\n"
@@ -786,63 +786,71 @@ msgstr ""
 "Du kan fortfarande använda Bazaar för att bläddra bland och ta bort redan "
 "installerade program."
 
-#: src/bz-application.c:1123
+#: src/bz-application.c:1203
 msgid "Later"
 msgstr "Senare"
 
-#: src/bz-application.c:1124
+#: src/bz-application.c:1204
 msgid "Set Up Flathub"
 msgstr "Konfigurera Flathub"
 
-#: src/bz-application.c:1746
+#: src/bz-application.c:1844
 msgid "A backend error occurred"
 msgstr "Ett bakändesfel inträffade"
 
-#: src/bz-application.c:1953 src/bz-application.c:4361
+#: src/bz-application.c:2051 src/bz-application.c:4506
 msgid "Refreshing…"
 msgstr "Uppdaterar…"
 
-#: src/bz-application.c:2114
+#: src/bz-application.c:2217
 #, c-format
 msgid "Loading %d apps…"
 msgstr "Läser in %d program…"
 
-#: src/bz-application.c:2175 src/bz-application.c:2252
+#: src/bz-application.c:2278 src/bz-application.c:2355
 msgid "Failed to open file"
 msgstr "Misslyckades med att öppna fil"
 
-#: src/bz-application.c:2266
+#: src/bz-application.c:2369
 msgid "Failed to load metainfo"
 msgstr "Misslyckades med att läsa in metainfo"
 
-#: src/bz-application.c:2391
+#: src/bz-application.c:2495
 msgid "An initialization error occurred"
 msgstr "Ett initieringsfel inträffade"
 
-#: src/bz-application.c:2799
+#: src/bz-application.c:2936
 msgid "Checking for updates…"
 msgstr "Letar efter uppdateringar…"
 
-#: src/bz-application.c:2914
+#: src/bz-application.c:3051
 msgid "Failed to check for updates"
 msgstr "Misslyckades med att leta efter uppdateringar"
 
-#: src/bz-application.c:4134
+#: src/bz-application.c:4275
 msgid "Could not find app"
 msgstr "Kunde inte hitta program"
 
-#: src/bz-application.c:4356
+#: src/bz-application.c:4501
 #, c-format
 msgid "Loading %d app…"
 msgid_plural "Loading %d apps…"
 msgstr[0] "Läser in %d program…"
 msgstr[1] "Läser in %d program…"
 
-#: src/bz-application.c:4363
+#: src/bz-application.c:4508
 msgid "Writing to cache…"
 msgstr "Skriver till cache…"
 
-#: src/bz-apps-page.blp:97 src/bz-full-view.c:212
+#: src/bz-application.c:4542
+msgid "Removing remote…"
+msgstr "Tar bort fjärr…"
+
+#: src/bz-application.c:4559
+msgid "Could not remove remote"
+msgstr "Kunde inte ta bort fjärr"
+
+#: src/bz-apps-page.blp:97 src/bz-full-view.c:214
 msgid "Show All"
 msgstr "Visa alla"
 
@@ -892,8 +900,8 @@ msgstr "%d tillägg kommer installeras."
 msgid "Additionally, addons will be installed."
 msgstr "Ytterligare kommer tillägg att installeras."
 
-#: src/bz-bulk-install-dialog.c:117 src/bz-transaction-dialog.c:199
-#: src/bz-transaction-dialog.c:244
+#: src/bz-bulk-install-dialog.c:117 src/bz-remotes-dialog.vala:179
+#: src/bz-transaction-dialog.c:199 src/bz-transaction-dialog.c:244
 msgid "_Cancel"
 msgstr "A_vbryt"
 
@@ -943,16 +951,16 @@ msgstr "Redan installerat"
 msgid "Installation Failed"
 msgstr "Installationen misslyckades"
 
-#: src/bz-bundle-install-dialog.c:166
+#: src/bz-bundle-install-dialog.c:165
 msgid "Unknown install size"
 msgstr "Okänd installationsstorlek"
 
-#: src/bz-bundle-install-dialog.c:169
+#: src/bz-bundle-install-dialog.c:168
 #, c-format
 msgid "About %s to install"
 msgstr "Ungefär %s att installera"
 
-#: src/bz-bundle-install-dialog.c:212
+#: src/bz-bundle-install-dialog.c:211
 msgid "No special permissions"
 msgstr "Inga speciella rättigheter"
 
@@ -997,6 +1005,24 @@ msgstr "Bläddra på Flathub"
 msgid "Offline"
 msgstr "Frånkopplad"
 
+#. TRANSLATORS: accessible description of the installs graph, like "14 May to 31 Oct, highest on 30 Oct with 4,600"
+#: src/bz-data-graph.vala:44
+#, c-format
+msgid "%s to %s, highest on %s with %s"
+msgstr "%s till %s, högst den %s med %s"
+
+#. Translators: K is the suffix for thousands
+#: src/bz-data-graph.vala:243 src/context-tile-callbacks.c:82
+#, c-format
+msgid "%.*fK"
+msgstr "%.*fK"
+
+# Antalet installationer
+#. TRANSLATORS: label prefix shown in graph tooltips, for example: "Installs: 42"
+#: src/bz-data-graph.vala:481
+msgid "Installs:"
+msgstr "Installationer:"
+
 #: src/bz-developer-badge.c:94 src/bz-developer-badge.c:98
 msgid "Not Verified"
 msgstr "Inte verifierad"
@@ -1038,6 +1064,23 @@ msgstr "Ägarskapet till program-ID:t %1$s har verifierats med %2$s."
 #, c-format
 msgid "The ownership of the %s app ID has been verified."
 msgstr "Ägarskapet till program-ID:t %s har verifierats."
+
+#. Translators: A row of the install statistics, for example: Fedora, 28%
+#: src/bz-distro-chart.vala:40
+#, c-format
+msgid "%s, %s"
+msgstr "%s, %s"
+
+#. Translators: Shown for values smaller than 1 percent
+#: src/bz-distro-chart.vala:161
+msgid "<1%"
+msgstr "<1 %"
+
+#. Translators: A percentage, for example: 42%
+#: src/bz-distro-chart.vala:163
+#, c-format
+msgid "%.0f%%"
+msgstr "%.0f %%"
 
 #. Translators: Please treat "Bazaar" as a brand name and avoid translating.
 #: src/bz-donations-dialog.blp:8
@@ -1090,7 +1133,7 @@ msgstr ""
 "med?"
 
 #: src/bz-error-dialog.blp:36 src/bz-safety-dialog.blp:100 src/error.c:69
-#: src/error.c:88 src/update-worker.c:495
+#: src/error.c:88 src/update-worker.c:502
 msgid "Details"
 msgstr "Detaljer"
 
@@ -1120,7 +1163,7 @@ msgstr "Logga in med Flathub för att hantera favoriter"
 msgid "Log In"
 msgstr "Logga in"
 
-#: src/bz-favorites-page.blp:5 src/bz-window.blp:322
+#: src/bz-favorites-page.blp:5 src/bz-window.blp:327
 msgid "Favorites"
 msgstr "Favoriter"
 
@@ -1685,18 +1728,18 @@ msgstr "Länkar"
 msgid "Similar Apps"
 msgstr "Liknande program"
 
-#: src/bz-full-view.c:179
+#: src/bz-full-view.c:181
 msgid "No URL"
 msgstr "Ingen URL"
 
-#: src/bz-full-view.c:197
+#: src/bz-full-view.c:199
 msgid ""
 "This app has a FLOSS license, meaning the source code can be audited for safety."
 msgstr ""
 "Detta program har en FLOSS-licens (fri programvara med öppen källkod), vilket "
 "betyder att källkoden kan säkerhetsgranskas."
 
-#: src/bz-full-view.c:198
+#: src/bz-full-view.c:200
 msgid ""
 "This app has a proprietary license, meaning the source code is developed "
 "privately and cannot be audited by an independent third party."
@@ -1704,37 +1747,37 @@ msgstr ""
 "Detta program har en proprietär licens, vilket betyder att källkoden utvecklas "
 "privat och inte kan granskas av en oberoende tredje part."
 
-#: src/bz-full-view.c:205
+#: src/bz-full-view.c:207
 msgid "Other Apps From This Developer"
 msgstr "Andra program från denna utvecklare"
 
-#: src/bz-full-view.c:206
+#: src/bz-full-view.c:208
 #, c-format
 msgid "Other Apps From %s"
 msgstr "Andra program från %s"
 
-#: src/bz-full-view.c:221
+#: src/bz-full-view.c:223
 #, c-format
 msgid "%s is not installed, but it still has <b>%s</b> of data present."
 msgstr "%s är inte installerat men har fortfarande kvar <b>%s</b> data."
 
-#: src/bz-full-view.c:303
+#: src/bz-full-view.c:305
 #, c-format
 msgid "Apps by %s"
 msgstr "Program av %s"
 
-#: src/bz-full-view.c:305
+#: src/bz-full-view.c:307
 msgid "Apps by This Developer"
 msgstr "Program av denna utvecklare"
 
-#: src/bz-full-view.c:307
+#: src/bz-full-view.c:309
 #, c-format
 msgid "%d Application"
 msgid_plural "%d Applications"
 msgstr[0] "%d program"
 msgstr[1] "%d program"
 
-#: src/bz-full-view.c:462 src/bz-user-data-tile.c:160
+#: src/bz-full-view.c:463 src/bz-user-data-tile.c:160
 msgid "Failed to Remove User Data"
 msgstr "Misslyckades med att ta bort användardata"
 
@@ -1850,7 +1893,8 @@ msgstr "Ö_ppna"
 msgid "Uninstall Application"
 msgstr "Avinstallera program"
 
-#: src/bz-install-controls.blp:117 src/bz-transaction-dialog.c:200
+#: src/bz-install-controls.blp:117 src/bz-remotes-dialog.blp:123
+#: src/bz-remotes-dialog.vala:180 src/bz-transaction-dialog.c:200
 msgid "_Remove"
 msgstr "_Ta bort"
 
@@ -1937,14 +1981,14 @@ msgstr[1] "%u uppdateringar tillgängliga"
 #, c-format
 msgid "%u Installed App"
 msgid_plural "%u Installed Apps"
-msgstr[0] "%u program installerat"
-msgstr[1] "%u program installerade"
+msgstr[0] "%u installerat program"
+msgstr[1] "%u installerade program"
 
-#: src/bz-library-page.c:664 src/bz-search-page.c:815
+#: src/bz-library-page.c:664 src/bz-search-page.c:858
 msgid "No applications found"
 msgstr "Inga program hittades"
 
-#: src/bz-library-page.c:664 src/bz-search-page.c:818
+#: src/bz-library-page.c:664 src/bz-search-page.c:861
 #, c-format
 msgid "One application found"
 msgid_plural "%u applications found"
@@ -2111,7 +2155,7 @@ msgid "End-Of-Life"
 msgstr "Slut på livstid"
 
 #. Translators: As in, "1 Install" / "100 Installs"
-#: src/bz-other-sources-list.vala:78 src/bz-world-map.c:603
+#: src/bz-other-sources-list.vala:78 src/bz-world-map.vala:203
 msgid "Install"
 msgid_plural "Installs"
 msgstr[0] "installation"
@@ -2127,7 +2171,7 @@ msgstr ""
 "Nätverksanslutningen har datakvoter — automatiska uppdateringar av butiksdata "
 "är pausade"
 
-#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:226 src/bz-window.blp:237
+#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:225 src/bz-window.blp:236
 msgid "Refresh Manually"
 msgstr "Uppdatera manuellt"
 
@@ -2370,17 +2414,105 @@ msgstr "Få mer information"
 msgid "_Version History"
 msgstr "_Versionshistorik"
 
+#: src/bz-remotes-dialog.blp:5 src/bz-remotes-dialog.blp:24
+msgid "Remotes"
+msgstr "Fjärrar"
+
+#: src/bz-remotes-dialog.blp:49
+msgid "System Installation"
+msgstr "Systeminstallation"
+
+#: src/bz-remotes-dialog.blp:50
+msgid "Available to all users on this computer"
+msgstr "Tillgänglig för alla användare på denna dator"
+
+#: src/bz-remotes-dialog.blp:55
+msgid "User Installation"
+msgstr "Användarinstallation"
+
+#: src/bz-remotes-dialog.blp:56
+msgid "Only available to you"
+msgstr "Endast tillgänglig för dig"
+
+#: src/bz-remotes-dialog.blp:65
+msgid "Remove Remote"
+msgstr "Ta bort fjärr"
+
+#: src/bz-remotes-dialog.vala:31
+#, c-format
+msgid "Remove %s"
+msgstr "Ta bort %s"
+
+#: src/bz-remotes-dialog.vala:42
+msgid "Unused"
+msgstr "Oanvänd"
+
+#: src/bz-remotes-dialog.vala:42
+#, c-format
+msgid "%u app installed"
+msgid_plural "%u apps installed"
+msgstr[0] "%u program installerat"
+msgstr[1] "%u program installerade"
+
+#: src/bz-remotes-dialog.vala:174 src/bz-remotes-dialog.vala:193
+#, c-format
+msgid "Remove “%s”?"
+msgstr "Ta bort ”%s”?"
+
+#: src/bz-remotes-dialog.vala:176
+msgid "You will no longer be able to install apps from this user remote."
+msgstr "Du kommer inte längre kunna installera program från denna användarfjärr."
+
+#: src/bz-remotes-dialog.vala:177
+msgid "You will no longer be able to install apps from this system remote."
+msgstr "Du kommer inte längre kunna installera program från denna systemfjärr."
+
+#: src/bz-remotes-dialog.vala:194
+#, c-format
+msgid "%u App to Remove"
+msgid_plural "%u Apps to Remove"
+msgstr[0] "%u program att ta bort"
+msgstr[1] "%u program att ta bort"
+
+#: src/bz-remotes-dialog.vala:197
+msgid ""
+"The app below was installed from this remote and will be removed from your "
+"account along with it."
+msgid_plural ""
+"These apps were installed from this remote and will be removed from your "
+"account along with it."
+msgstr[0] ""
+"Programmet nedan installerades från denna fjärr och kommer tas bort från ditt "
+"konto tillsammans med den."
+msgstr[1] ""
+"Dessa program installerades från denna fjärr och kommer tas bort från ditt "
+"konto tillsammans med den."
+
+#: src/bz-remotes-dialog.vala:201
+msgid ""
+"The app below was installed from this remote and will be removed for all users "
+"along with it."
+msgid_plural ""
+"These apps were installed from this remote and will be removed for all users "
+"along with it."
+msgstr[0] ""
+"Programmet nedan installerades från denna fjärr och kommer tas bort för alla "
+"användare tillsammans med den."
+msgstr[1] ""
+"Dessa program installerades från denna fjärr och kommer tas bort för alla "
+"användare tillsammans med den."
+
 #: src/bz-rich-app-tile.blp:217
 msgid "Uninstall"
 msgstr "Avinstallera"
 
 #. Translators: If you can't find a short enough translation, use "/" to use an icon instead.
-#: src/bz-rich-app-tile.c:381
+#: src/bz-rich-app-tile.c:386
 msgid "Get"
 msgstr "/"
 
-#: src/bz-safety-dialog.blp:30 src/bz-safety-dialog.c:237
-#: src/safety-calculator.c:158
+#: src/bz-safety-dialog.blp:30 src/bz-safety-dialog.c:236
+#: src/safety-calculator.c:191
 msgid "Arbitrary Permissions"
 msgstr "Godtyckliga rättigheter"
 
@@ -2430,31 +2562,31 @@ msgstr ""
 "Detta program använder en gammal version av programvaruplattformen (SDK) och "
 "kan innehålla fel eller säkerhetssårbarheter som inte kommer fixas."
 
-#: src/bz-safety-dialog.c:228 src/bz-safety-dialog.c:256
+#: src/bz-safety-dialog.c:227 src/bz-safety-dialog.c:255
 msgid "Safety"
 msgstr "Säkerhet"
 
-#: src/bz-safety-dialog.c:316
+#: src/bz-safety-dialog.c:315
 #, c-format
 msgid "%s is Safe"
 msgstr "%s är säkert"
 
-#: src/bz-safety-dialog.c:321
+#: src/bz-safety-dialog.c:320
 #, c-format
 msgid "%s has no Unsafe Permissions"
 msgstr "%s har inga osäkra rättigheter"
 
-#: src/bz-safety-dialog.c:326
+#: src/bz-safety-dialog.c:325
 #, c-format
 msgid "%s is Probably Safe"
 msgstr "%s är troligen säkert"
 
-#: src/bz-safety-dialog.c:331
+#: src/bz-safety-dialog.c:330
 #, c-format
 msgid "%s is Possibly Unsafe"
 msgstr "%s är potentiellt osäkert"
 
-#: src/bz-safety-dialog.c:336
+#: src/bz-safety-dialog.c:335
 #, c-format
 msgid "%s is Unsafe"
 msgstr "%s är osäkert"
@@ -2512,7 +2644,7 @@ msgstr "Skärmbild %u %s"
 msgid "Screenshot %u"
 msgstr "Skärmbild %u"
 
-#: src/bz-search-bar.blp:47 src/bz-search-bar.blp:57
+#: src/bz-search-bar.blp:41 src/bz-search-bar.blp:51
 msgid "Clear Search"
 msgstr "Töm sökfält"
 
@@ -2552,23 +2684,23 @@ msgstr "Sök program, spel"
 msgid "Search Filters"
 msgstr "Sökfilter"
 
-#: src/bz-search-page.blp:174
+#: src/bz-search-page.blp:171
 msgid "Browse Categories"
 msgstr "Bläddra kategorier"
 
-#: src/bz-search-page.blp:210
+#: src/bz-search-page.blp:207
 msgid "Categories Unavailable"
 msgstr "Kategorier är inte tillgängliga"
 
-#: src/bz-search-page.blp:211
+#: src/bz-search-page.blp:208
 msgid "Search for apps using the search bar above."
 msgstr "Sök efter program med sökfältet ovan."
 
-#: src/bz-search-page.blp:329
+#: src/bz-search-page.blp:326
 msgid "No Applications Found"
 msgstr "Inga program hittades"
 
-#: src/bz-search-page.c:253
+#: src/bz-search-page.c:269
 #, c-format
 msgid "No results found for \"%s\" in Flathub"
 msgstr "Inga resultat hittades för ”%s” i Flathub"
@@ -2713,41 +2845,56 @@ msgid "Manifest"
 msgstr "Manifest"
 
 #. TRANSLATORS: page in the statistics dialog
-#: src/bz-stats-dialog.blp:28
+#: src/bz-stats-dialog.blp:30
 msgid "Timeline"
 msgstr "Tidslinje"
 
-# Antalet installationer
-#. TRANSLATORS: label prefix shown in graph tooltips, for example: "Installs: 42"
-#: src/bz-stats-dialog.blp:48
-msgid "Installs:"
-msgstr "Installationer:"
+#. TRANSLATORS: total number of installs of an app, shown in the statistics dialog
+#: src/bz-stats-dialog.blp:49
+msgid "Total"
+msgstr "Totalt"
+
+#. TRANSLATORS: installs in the last 7 days, shown in the statistics dialog
+#: src/bz-stats-dialog.blp:80
+msgid "This Week"
+msgstr "Denna vecka"
+
+#: src/bz-stats-dialog.blp:117
+msgid "Installs per day"
+msgstr "Installationer per dag"
 
 #. TRANSLATORS: page in the statistics dialog
-#: src/bz-stats-dialog.blp:58
+#: src/bz-stats-dialog.blp:126
 msgid "World"
 msgstr "Världen"
 
-#: src/bz-stats-dialog.blp:72
+#: src/bz-stats-dialog.blp:139
+msgid "Installs per country"
+msgstr "Installationer per land"
+
+#: src/bz-stats-dialog.blp:144
 msgid "Since 4/15/2024"
 msgstr "Sedan 2024-04-15"
 
-#. Translators: M is the suffix for millions
-#: src/bz-stats-dialog.c:126
-#, c-format
-msgid "%.2fM Total Installs"
-msgstr "%.2fM installationer totalt"
+#: src/bz-stats-dialog.blp:157
+msgid "Distros"
+msgstr "Distributioner"
 
-#. Translators: K is the suffix for thousands
-#: src/bz-stats-dialog.c:129
-#, c-format
-msgid "%.2fK Total Installs"
-msgstr "%.2fK installationer totalt"
+#: src/bz-stats-dialog.blp:183
+msgid "Installs per distro"
+msgstr "Installationer per distribution"
 
-#: src/bz-stats-dialog.c:131
+#: src/bz-stats-dialog.vala:106
+msgid "Last 30 days"
+msgstr "Senaste 30 dagarna"
+
+#. Translators: Shown below the install statistics, for example: Last 30 days, 42% of installs don't yet report a distro
+#: src/bz-stats-dialog.vala:108
 #, c-format
-msgid "%'d Total Installs"
-msgstr "%'d installationer totalt"
+msgid "Last 30 days, %.0f%% of installs don't yet report a distro"
+msgstr ""
+"De senaste 30 dagarna rapporterade %.0f %% av installationerna ännu ingen "
+"distribution"
 
 #: src/bz-subcategory-list.c:77
 msgid "No Results Found"
@@ -2952,85 +3099,89 @@ msgstr "Öppna användardatamapp"
 msgid "Trash User Data"
 msgstr "Kasta användardata i papperskorgen"
 
-#: src/bz-window.blp:80
+#: src/bz-window.blp:79
 msgid "Refreshing"
 msgstr "Uppdaterar"
 
-#: src/bz-window.blp:98
+#: src/bz-window.blp:97
 msgid "Curated"
 msgstr "Utvalt"
 
-#: src/bz-window.blp:110
+#: src/bz-window.blp:109
 msgid "Explore"
 msgstr "Utforska"
 
 #. Translators: .
-#: src/bz-window.blp:122
+#: src/bz-window.blp:121
 msgid "Library"
 msgstr "Bibliotek"
 
-#: src/bz-window.blp:137
+#: src/bz-window.blp:136
 msgid "Search"
 msgstr "Sök"
 
-#: src/bz-window.blp:205
+#: src/bz-window.blp:204
 msgid "Main Menu"
 msgstr "Huvudmeny"
 
 #. Translators: Please treat "Bazaar" as a brand name and avoid translating.
-#: src/bz-window.blp:217
+#: src/bz-window.blp:216
 msgid "You are running a new version of Bazaar!"
 msgstr "Du kör en ny version av Bazaar!"
 
-#: src/bz-window.blp:218
+#: src/bz-window.blp:217
 msgid "See What's New"
 msgstr "Se vad som är nytt"
 
-#: src/bz-window.blp:225
+#: src/bz-window.blp:224
 msgid "You have a network connection but are viewing a cached version of Flathub"
 msgstr "Du har en nätverksanslutning men tittar på en cachad version av Flathub"
 
-#: src/bz-window.blp:236
+#: src/bz-window.blp:235
 msgid "Network connection is metered — automatic refreshes disabled"
 msgstr ""
 "Nätverksanslutningen har datakvoter — automatiska uppdateringar är inaktiverade"
 
 #. Translators: Please treat "Bazaar" as a brand name and avoid translating.
-#: src/bz-window.blp:273
+#: src/bz-window.blp:272
 msgid "_Donate to Bazaar"
 msgstr "_Donera till Bazaar"
 
-#: src/bz-window.blp:279
+#: src/bz-window.blp:278
 msgid "_Refresh"
 msgstr "_Uppdatera"
 
-#: src/bz-window.blp:283
+#: src/bz-window.blp:282
 msgid "_Login With Flathub"
 msgstr "_Logga in med Flathub"
 
-#: src/bz-window.blp:289
+#: src/bz-window.blp:288
 msgid "_Manage Leftover User Data"
 msgstr "_Hantera kvarblivna användardata"
 
-#: src/bz-window.blp:295
+#: src/bz-window.blp:293
+msgid "Manage R_emotes"
+msgstr "Hantera _fjärrar"
+
+#: src/bz-window.blp:300
 msgid "_Preferences"
 msgstr "_Inställningar"
 
-#: src/bz-window.blp:300
+#: src/bz-window.blp:305
 msgid "_Keyboard Shortcuts"
 msgstr "_Tangentbordsgenvägar"
 
 #. Translators: Please treat "Bazaar" as a brand name and avoid translating.
-#: src/bz-window.blp:306
+#: src/bz-window.blp:311
 msgid "_About Bazaar"
 msgstr "_Om Bazaar"
 
 #. Translators: Please treat "Bazaar" as a brand name and avoid translating.
-#: src/bz-window.blp:313
+#: src/bz-window.blp:318
 msgid "_Quit Bazaar"
 msgstr "A_vsluta Bazaar"
 
-#: src/bz-window.blp:329
+#: src/bz-window.blp:334
 msgid "Log Out"
 msgstr "Logga ut"
 
@@ -3040,22 +3191,35 @@ msgstr "Logga ut"
 msgid "Bazaar — %s"
 msgstr "Bazaar — %s"
 
-#: src/bz-window.c:718 src/bz-window.c:767
+#: src/bz-window.c:726 src/bz-window.c:775
 msgid "Failed to launch application"
 msgstr "Misslyckades med att starta program"
 
-#: src/bz-window.c:846
+#: src/bz-window.c:854
 msgid "Could not open link"
 msgstr "Kunde inte öppna länk"
 
 #. Translators: Please treat "Bazaar" as a brand name and avoid translating.
-#: src/bz-window.c:1055
+#: src/bz-window.c:1074
 msgid "You can't remove Bazaar from Bazaar!"
 msgstr "Du kör inte ta bort Bazaar från Bazaar!"
 
-#: src/bz-window.c:1439 src/bz-window.c:1473
+#: src/bz-window.c:1463 src/bz-window.c:1497
 msgid "Can't do that right now!"
 msgstr "Kan inte göra det just nu!"
+
+#: src/bz-world-map.vala:51
+#, c-format
+msgid "%s, %'u install"
+msgid_plural "%s, %'u installs"
+msgstr[0] "%s, %'u installation"
+msgstr[1] "%s, %'u installationer"
+
+#. Translators: accessible description of the world map, like. "Most installs from Germany, 1,200 installs, France, 800 installs"
+#: src/bz-world-map.vala:55
+#, c-format
+msgid "Most installs from %s"
+msgstr "De flesta installationerna från %s"
 
 #: src/context-tile-callbacks.c:68
 msgid "---"
@@ -3066,12 +3230,6 @@ msgstr "---"
 #, c-format
 msgid "%.*fM"
 msgstr "%.*fM"
-
-#. Translators: K is the suffix for thousands
-#: src/context-tile-callbacks.c:82
-#, c-format
-msgid "%.*fK"
-msgstr "%.*fK"
 
 #: src/context-tile-callbacks.c:92
 #, c-format
@@ -3170,208 +3328,257 @@ msgstr "Medelrisk"
 msgid "High Risk"
 msgstr "Hög risk"
 
-#: src/safety-calculator.c:80
+#: src/safety-calculator.c:78
 msgid "Unknown Permissions"
 msgstr "Okända rättigheter"
 
-#: src/safety-calculator.c:81
+#: src/safety-calculator.c:79
 msgid "Permissions are missing for this app."
 msgstr "Rättigheter saknas för detta program."
 
-#: src/safety-calculator.c:95
+#: src/safety-calculator.c:93
 msgid "No Permissions"
 msgstr "Inga rättigheter"
 
-#: src/safety-calculator.c:96
+#: src/safety-calculator.c:94
 msgid "App is fully sandboxed"
 msgstr "Programmet körs fullständigt i sandlåda"
 
-#: src/safety-calculator.c:103
+#: src/safety-calculator.c:101
 msgid "Network Access"
 msgstr "Nätverksåtkomst"
 
-#: src/safety-calculator.c:104
+#: src/safety-calculator.c:102
 msgid "Can access the internet"
 msgstr "Kan ansluta till internet"
 
-#: src/safety-calculator.c:106
+#: src/safety-calculator.c:104
 msgid "No Network Access"
 msgstr "Ingen nätverksåtkomst"
 
-#: src/safety-calculator.c:107
+#: src/safety-calculator.c:105
 msgid "Cannot access the internet"
 msgstr "Kan inte ansluta till internet"
 
-#: src/safety-calculator.c:114
+#: src/safety-calculator.c:112
 msgid "User Device Access"
 msgstr "Åtkomst till användarenheter"
 
-#: src/safety-calculator.c:115
+#: src/safety-calculator.c:113
 msgid "Can access devices such as webcams or gaming controllers"
 msgstr "Kan komma åt enheter som webbkameror eller spelkontroller"
 
-#: src/safety-calculator.c:117
+#: src/safety-calculator.c:115
 msgid "No User Device Access"
 msgstr "Ingen åtkomst till användarenheter"
 
-#: src/safety-calculator.c:118
+#: src/safety-calculator.c:116
 msgid "Cannot access devices such as webcams or gaming controllers"
 msgstr "Kan inte komma åt enheter som webbkameror eller spelkontroller"
 
-#: src/safety-calculator.c:123
+#: src/safety-calculator.c:121
 msgid "Input Device Access"
 msgstr "Åtkomst till inmatningsenheter"
 
-#: src/safety-calculator.c:124
+#: src/safety-calculator.c:122
 msgid "Can access input devices"
 msgstr "Kan komma åt inmatningsenheter"
 
-#: src/safety-calculator.c:130
+#: src/safety-calculator.c:128
 msgid "Microphone Access and Audio Playback"
 msgstr "Åtkomst till mikrofon och ljuduppspelning"
 
-#: src/safety-calculator.c:131
+#: src/safety-calculator.c:129
 msgid "Can listen using microphones and play audio without asking permission"
 msgstr "Kan lyssna på mikrofoner och spela upp ljud utan att be om tillåtelse"
 
-#: src/safety-calculator.c:137
+#: src/safety-calculator.c:135
 msgid "System Device Access"
 msgstr "Åtkomst till systemenheter"
 
-#: src/safety-calculator.c:138
+#: src/safety-calculator.c:136
 msgid "Can access system devices which require elevated permissions"
 msgstr "Kan komma åt systemenheter som kräver höjda rättigheter"
 
-#: src/safety-calculator.c:144
+#: src/safety-calculator.c:142
+msgid "Printer Access"
+msgstr "Skrivaråtkomst"
+
+#: src/safety-calculator.c:143
+msgid "Can print and manage print jobs without asking"
+msgstr "Kan skriva ut och hantera utskriftsjobb utan att fråga"
+
+#: src/safety-calculator.c:149
+msgid "Smart Card Access"
+msgstr "Smartkortsåtkomst"
+
+#: src/safety-calculator.c:150
+msgid "Can use smart cards and security keys"
+msgstr "Kan använda smartkort och säkerhetsnycklar"
+
+#: src/safety-calculator.c:156
+msgid "Bluetooth Access"
+msgstr "Bluetooth-åtkomst"
+
+#: src/safety-calculator.c:157
+msgid "Can communicate with Bluetooth devices directly"
+msgstr "Kan kommunicera direkt med Bluetooth-enheter"
+
+#: src/safety-calculator.c:163
+msgid "CAN Bus Access"
+msgstr "CAN-bussåtkomst"
+
+#: src/safety-calculator.c:164
+msgid "Can communicate with devices on a CAN bus network"
+msgstr "Kan kommunicera med enheter på ett CAN-bussnätverk"
+
+#: src/safety-calculator.c:170
+msgid "Development Tools"
+msgstr "Utvecklingsverktyg"
+
+#: src/safety-calculator.c:171
+msgid "Can use debugging and profiling tools on processes in its sandbox"
+msgstr ""
+"Kan använda felsöknings- och profileringsverktyg på processer i sin sandlåda"
+
+#: src/safety-calculator.c:177
 msgid "Screen Contents Access"
 msgstr "Åtkomst till skärminnehåll"
 
-#: src/safety-calculator.c:145
+#: src/safety-calculator.c:178
 msgid "Can access the contents of the screen or other windows"
 msgstr "Kan komma åt innehållet på skärmen eller andra fönster"
 
-#: src/safety-calculator.c:151
+#: src/safety-calculator.c:184
 msgid "Legacy Windowing System"
 msgstr "Gammalt fönstersystem"
 
-#: src/safety-calculator.c:152
+#: src/safety-calculator.c:185
 msgid "Always uses a legacy windowing system (X11)"
 msgstr "Använder alltid ett gammalt fönstersystem (X11)"
 
-#: src/safety-calculator.c:159
+#: src/safety-calculator.c:192
 msgid "Can acquire arbitrary permissions"
 msgstr "Kan erhålla godtyckliga rättigheter"
 
-#: src/safety-calculator.c:165
+#: src/safety-calculator.c:198
+msgid "SSH Key Access"
+msgstr "SSH-nyckelåtkomst"
+
+#: src/safety-calculator.c:199
+msgid "Can use your SSH keys to log into other computers"
+msgstr "Kan använda dina SSH-nycklar för att logga in på andra datorer"
+
+#: src/safety-calculator.c:205
 msgid "User Settings"
 msgstr "Användarinställningar"
 
-#: src/safety-calculator.c:166
+#: src/safety-calculator.c:206
 msgid "Can access and change user settings"
 msgstr "Kan visa och ändra användarinställningar"
 
-#: src/safety-calculator.c:172
+#: src/safety-calculator.c:212
 msgid "Full File System Read/Write Access"
 msgstr "Läs/skrivåtkomst för hela filsystemet"
 
-#: src/safety-calculator.c:173
+#: src/safety-calculator.c:213
 msgid "Can read and write all data on the file system"
 msgstr "Kan läsa och skriva alla data på filsystemet"
 
-#: src/safety-calculator.c:180
+#: src/safety-calculator.c:220
 msgid "Home Folder Read/Write Access"
 msgstr "Läs/skrivåtkomst för hemmapp"
 
-#: src/safety-calculator.c:181
+#: src/safety-calculator.c:221
 msgid "Can read and write all data in your home directory"
 msgstr "Kan läsa och skriva alla data i din hemkatalog"
 
-#: src/safety-calculator.c:188
+#: src/safety-calculator.c:228
 msgid "Full File System Read Access"
 msgstr "Läsåtkomst för hela filsystemet"
 
-#: src/safety-calculator.c:189
+#: src/safety-calculator.c:229
 msgid "Can read all data on the file system"
 msgstr "Kan läsa alla data på filsystemet"
 
-#: src/safety-calculator.c:197
+#: src/safety-calculator.c:237
 msgid "Home Folder Read Access"
 msgstr "Läsåtkomst för hemmapp"
 
-#: src/safety-calculator.c:198
+#: src/safety-calculator.c:238
 msgid "Can read all data in your home directory"
 msgstr "Kan läsa alla data i din hemkatalog"
 
-#: src/safety-calculator.c:206
+#: src/safety-calculator.c:246
 msgid "Download Folder Read/Write Access"
 msgstr "Läs/skrivåtkomst för hämtningsmapp"
 
-#: src/safety-calculator.c:207
+#: src/safety-calculator.c:247
 msgid "Can read and write all data in your downloads directory"
 msgstr "Kan läsa och skriva alla data i din hämtningskatalog"
 
-#: src/safety-calculator.c:217
+#: src/safety-calculator.c:257
 msgid "Download Folder Read Access"
 msgstr "Läsåtkomst för hämtningsmapp"
 
-#: src/safety-calculator.c:218
+#: src/safety-calculator.c:258
 msgid "Can read all data in your downloads directory"
 msgstr "Kan läsa alla data i din hämtningskatalog"
 
-#: src/safety-calculator.c:235
+#: src/safety-calculator.c:275
 msgid "Can read and write all data in the directory"
 msgstr "Kan läsa och skriva alla data i katalogen"
 
-#: src/safety-calculator.c:255
+#: src/safety-calculator.c:295
 msgid "Can read all data in the directory"
 msgstr "Kan läsa alla data i katalogen"
 
-#: src/safety-calculator.c:271
+#: src/safety-calculator.c:311
 msgid "No File System Access"
 msgstr "Ingen filsystemsåtkomst"
 
-#: src/safety-calculator.c:272
+#: src/safety-calculator.c:312
 msgid "Cannot access the file system at all"
 msgstr "Kan inte komma åt filsystemet alls"
 
-#: src/safety-calculator.c:279
+#: src/safety-calculator.c:319
 msgid "Uses System Services"
 msgstr "Använder systemtjänster"
 
-#: src/safety-calculator.c:280
+#: src/safety-calculator.c:320
 msgid "Can request data from non-portal system services"
 msgstr "Kan begära data från systemtjänster utan portal"
 
-#: src/safety-calculator.c:286
+#: src/safety-calculator.c:326
 msgid "Uses Session Services"
 msgstr "Använder sessionstjänster"
 
-#: src/safety-calculator.c:287
+#: src/safety-calculator.c:327
 msgid "Can request data from non-portal session services"
 msgstr "Kan begära data från sessionstjänster utan portal"
 
-#: src/safety-calculator.c:332
+#: src/safety-calculator.c:372
 msgid "No Service Access"
 msgstr "Ingen tjänsteåtkomst"
 
-#: src/safety-calculator.c:333
+#: src/safety-calculator.c:373
 msgid "Cannot access non-portal session or system services at all"
 msgstr ""
 "Kan överhuvudtaget inte komma åt sessions- eller systemtjänster utan portal"
 
-#: src/safety-calculator.c:372
+#: src/safety-calculator.c:412
 msgid "Verified App Developer"
 msgstr "Verifierad programutvecklare"
 
-#: src/safety-calculator.c:373
+#: src/safety-calculator.c:413
 msgid "The developer of this app has been verified to be who they say they are"
 msgstr "Utvecklaren av detta program har bekräftats vara den de påstår sig vara"
 
-#: src/safety-calculator.c:382
+#: src/safety-calculator.c:422
 msgid "Proprietary Code"
 msgstr "Proprietär kod"
 
-#: src/safety-calculator.c:383
+#: src/safety-calculator.c:423
 msgid ""
 "The source code is not public, so it cannot be independently audited and might "
 "be unsafe"
@@ -3379,11 +3586,11 @@ msgstr ""
 "Källkoden är inte offentlig, så oberoende granskning kan inte utföras och koden "
 "kan vara osäker"
 
-#: src/safety-calculator.c:393
+#: src/safety-calculator.c:433
 msgid "Auditable Code"
 msgstr "Granskningsbar kod"
 
-#: src/safety-calculator.c:394
+#: src/safety-calculator.c:434
 msgid ""
 "The source code is public and can be independently audited, which makes the app "
 "more likely to be safe"
@@ -3391,86 +3598,86 @@ msgstr ""
 "Källkoden är offentlig, så oberoende granskning kan utföras, vilket gör "
 "programmet mer troligt att vara säkert"
 
-#: src/safety-calculator.c:532
+#: src/safety-calculator.c:572
 #, c-format
 msgid "Use the %s System Service"
 msgstr "Använd systemtjänsten %s"
 
-#: src/safety-calculator.c:536
+#: src/safety-calculator.c:576
 #, c-format
 msgid "Use the %s Session Service"
 msgstr "Använd sessionstjänsten %s"
 
-#: src/safety-calculator.c:540
+#: src/safety-calculator.c:580
 #, c-format
 msgid "Use the %s Service"
 msgstr "Använd tjänsten %s"
 
-#: src/safety-calculator.c:550
+#: src/safety-calculator.c:590
 msgid "Can see the non-portal service"
 msgstr "Kan se tjänsten utan portal"
 
-#: src/safety-calculator.c:552
+#: src/safety-calculator.c:592
 msgid "Can talk to the non-portal service"
 msgstr "Kan prata med tjänsten utan portal"
 
-#: src/safety-calculator.c:554
+#: src/safety-calculator.c:594
 msgid "Can own the non-portal service"
 msgstr "Kan äga tjänsten utan portal"
 
-#: src/safety-calculator.c:569
+#: src/safety-calculator.c:609
 msgid "Global Menu Integration"
 msgstr "Global menyintegration"
 
-#: src/safety-calculator.c:570
+#: src/safety-calculator.c:610
 msgid "Can display its menus in a global menu bar"
 msgstr "Kan visa sina menyer i en global menyrad"
 
-#: src/safety-calculator.c:575
+#: src/safety-calculator.c:615
 msgid "KDE Settings Integration"
 msgstr "KDE-inställningsintegration"
 
-#: src/safety-calculator.c:576
+#: src/safety-calculator.c:616
 msgid "Can detect when KDE desktop settings change"
 msgstr "Kan upptäcka när KDE-skrivbordsinställningar ändras"
 
-#: src/safety-calculator.c:581
+#: src/safety-calculator.c:621
 msgid "KDE Global Settings"
 msgstr "Globala KDE-inställningar"
 
-#: src/safety-calculator.c:582
+#: src/safety-calculator.c:622
 msgid "Can read KDE desktop preferences like fonts and colors"
 msgstr "Kan läsa KDE-skrivbordsinställningar som typsnitt och färger"
 
-#: src/safety-calculator.c:587
+#: src/safety-calculator.c:627
 msgid "Secret Storage Service"
 msgstr "Lagringstjänst för hemligheter"
 
-#: src/safety-calculator.c:588
+#: src/safety-calculator.c:628
 msgid "Can store and retrieve its own passwords using the system keyring"
 msgstr "Kan lagra och hämta sina egna lösenord med systemnyckelringen"
 
-#: src/safety-calculator.c:593
+#: src/safety-calculator.c:633
 msgid "Desktop Notifications Service"
 msgstr "Skrivbordsaviseringstjänst"
 
-#: src/safety-calculator.c:594
+#: src/safety-calculator.c:634
 msgid "Can send desktop notifications"
 msgstr "Kan skicka skrivbordsaviseringar"
 
-#: src/safety-calculator.c:600
+#: src/safety-calculator.c:640
 msgid "System Tray Integration"
 msgstr "Aktivitetsfältsintegration"
 
-#: src/safety-calculator.c:601
+#: src/safety-calculator.c:641
 msgid "Can display an icon in the system tray"
 msgstr "Kan visa en ikon i aktivitetsfältet"
 
-#: src/safety-calculator.c:606
+#: src/safety-calculator.c:646
 msgid "KDE Connect Integration"
 msgstr "Integration med KDE-anslut"
 
-#: src/safety-calculator.c:607
+#: src/safety-calculator.c:647
 msgid "Can interact with devices paired via KDE Connect"
 msgstr "Kan interagera med enheter som parats genom KDE-anslut"
 
@@ -3529,6 +3736,12 @@ msgctxt "shortcut window"
 msgid "Quit Bazaar"
 msgstr "Avsluta Bazaar"
 
+#. Translators: The other Linux distributions, in the install statistics
+#: src/stats-types.vala:63
+msgctxt "Distribution"
+msgid "Other"
+msgstr "Andra"
+
 #: src/transaction-notification.c:133
 #, c-format
 msgid "%s Installed"
@@ -3546,27 +3759,39 @@ msgstr "Uppdateringar är inaktuella"
 msgid "Please check for available updates"
 msgstr "Sök efter tillgängliga uppdateringar"
 
-#: src/update-worker.c:535
+#: src/update-worker.c:542
 #, c-format
 msgid "%u App Updated"
 msgid_plural "%u Apps Updated"
 msgstr[0] "%u program uppdaterades"
 msgstr[1] "%u program uppdaterades"
 
-#: src/update-worker.c:538
+#: src/update-worker.c:545
 #, c-format
 msgid "%s has been updated."
 msgstr "%s har uppdaterats."
 
-#: src/update-worker.c:541
+#: src/update-worker.c:548
 #, c-format
 msgid "%s and %s have been updated."
 msgstr "%s och %s har uppdaterats."
 
-#: src/update-worker.c:545
+#: src/update-worker.c:552
 #, c-format
 msgid "Includes %s, %s and %s."
 msgstr "Inkluderar %s, %s och %s."
+
+#, c-format
+#~ msgid "%.2fM Total Installs"
+#~ msgstr "%.2fM installationer totalt"
+
+#, c-format
+#~ msgid "%.2fK Total Installs"
+#~ msgstr "%.2fK installationer totalt"
+
+#, c-format
+#~ msgid "%'d Total Installs"
+#~ msgstr "%'d installationer totalt"
 
 #~ msgid "Set Up System Flathub?"
 #~ msgstr "Konfigurera systemets Flathub?"
