@@ -77,6 +77,30 @@
   </screenshots>
 
   <releases>
+    <release version="0.10.1" date="2026-11-29">
+      <url type="details">https://gitlab.gnome.org/World/bazaar/-/releases/v0.10.1</url>
+      <description translate="no">
+        <p>
+          <em>Changes</em>
+        </p>
+        <ul>
+          <li>Added a distributions page to the download statistics</li>
+          <li>GNOME Shell search results now respect your blocklists and filters</li>
+          <li>Added support for more app permissions</li>
+        </ul>
+        <p>
+          <em>Bug Fixes</em>
+        </p>
+        <ul>
+          <li>Fixed installs failing on some non Systemd systems</li>
+          <li>Fixed the issue where updates could be installed when permission checks failed</li>
+          <li>Fixed several memory leaks and refcounting bugs</li>
+        </ul>
+        <p>
+          Thanks for reading, and have a great day!
+        </p>
+      </description>
+    </release>
     <release version="0.10.0" date="2026-11-09">
       <url type="details">https://gitlab.gnome.org/World/bazaar/-/releases/v0.10.0</url>
       <description translate="no">
