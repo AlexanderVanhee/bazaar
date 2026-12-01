@@ -2,16 +2,16 @@
 # Copyright (C) 2025-2026 io.github.kolunmi.Bazaar's COPYRIGHT HOLDER
 # This file is distributed under the same license as the io.github.kolunmi.Bazaar package.
 #
+# Muhammet Kara <muhammetk@gmail.com>, 2026.
 # Sabri Ünal <yakushabb@gmail.com>, 2025-2026.
 # Emin Tufan Çetin <etcetin@gmail.com>, 2026.
-# Muhammet Kara <muhammetk@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: io.github.kolunmi.Bazaar master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/bazaar/-/work_items\n"
-"POT-Creation-Date: 2026-10-19 20:52+0000\n"
-"PO-Revision-Date: 2026-10-22 08:00+0300\n"
+"POT-Creation-Date: 2026-11-28 23:10+0000\n"
+"PO-Revision-Date: 2026-12-01 08:00+0300\n"
 "Last-Translator: Emin Tufan Çetin <etcetin@gmail.com>\n"
 "Language-Team: Turkish <takim@gnome.org.tr>\n"
 "Language: tr\n"
@@ -19,12 +19,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #. Translators: Please treat "Bazaar" as a brand name and avoid translating.
 #: data/io.github.kolunmi.Bazaar.desktop.in:3
 #: data/io.github.kolunmi.Bazaar.metainfo.xml.in:8 src/bz-window.blp:55
-#: src/bz-window.blp:193 src/bz-window.c:435 src/bz-window.c:436
+#: src/bz-window.blp:192 src/bz-window.c:435 src/bz-window.c:436
 msgid "Bazaar"
 msgstr "Bazaar"
 
@@ -73,7 +73,7 @@ msgid "Search apps directly from GNOME Shell"
 msgstr "Uygulamaları GNOME Shell üstünden ara"
 
 #. Translators: Please treat "Bazaar" as a brand name and avoid translating.
-#: data/io.github.kolunmi.Bazaar.metainfo.xml.in:34 src/bz-application.c:818
+#: data/io.github.kolunmi.Bazaar.metainfo.xml.in:34 src/bz-application.c:897
 msgid "The Bazaar Contributors"
 msgstr "Bazaar Katkıcıları"
 
@@ -97,8 +97,8 @@ msgstr "Arama sayfası"
 msgid "Category page"
 msgstr "Kategori sayfası"
 
-#: src/bz-addon-tile.blp:63 src/bz-installed-tile.blp:54
-#: src/bz-rich-app-tile.blp:143
+#: src/bz-addon-tile.blp:62 src/bz-installed-tile.blp:53
+#: src/bz-rich-app-tile.blp:142
 msgid "Stopped Receiving Updates"
 msgstr "Güncellemelerin Alınması Durduruldu"
 
@@ -109,7 +109,7 @@ msgstr "Kaldır"
 
 #: src/bz-addon-tile.c:170 src/bz-bundle-install-dialog.blp:148
 #: src/bz-bundle-install-dialog.blp:162 src/bz-favorites-tile.c:157
-#: src/bz-install-controls.blp:44
+#: src/bz-install-controls.blp:49
 msgctxt "Install Controls"
 msgid "Install"
 msgstr "Kur"
@@ -119,7 +119,7 @@ msgid "Add-on"
 msgstr "Eklenti"
 
 #: src/bz-addons-dialog.blp:15 src/bz-addons-dialog.blp:22
-#: src/bz-addons-dialog.blp:71 src/bz-installed-tile.blp:94
+#: src/bz-addons-dialog.blp:71 src/bz-installed-tile.blp:93
 msgid "Manage Add-Ons"
 msgstr "Eklentileri Yönet"
 
@@ -145,8 +145,8 @@ msgid "Download"
 msgstr "İndirme Boyutu"
 
 #. Translators: As in 'The app is installed'.
-#: src/bz-addons-dialog.blp:187 src/bz-app-tile.c:356 src/bz-full-view.blp:281
-#: src/bz-releases-list.c:204
+#: src/bz-addons-dialog.blp:187 src/bz-app-tile.c:361 src/bz-full-view.blp:281
+#: src/bz-releases-list.c:203
 msgid "Installed"
 msgstr "Kurulu"
 
@@ -170,20 +170,20 @@ msgstr ""
 msgid "Other Sources"
 msgstr "Diğer Kaynaklar"
 
-#: src/bz-addons-dialog.c:349
+#: src/bz-addons-dialog.c:331
 #, c-format
 msgid "Add-on for %s"
 msgstr "%s Eklentisi"
 
-#: src/bz-addons-dialog.c:363 src/bz-full-view.c:610
+#: src/bz-addons-dialog.c:345 src/bz-full-view.c:608
 msgid "Show Less"
 msgstr "Daha Az Göster"
 
-#: src/bz-addons-dialog.c:363 src/bz-full-view.c:610 src/bz-section-view.blp:72
+#: src/bz-addons-dialog.c:345 src/bz-full-view.c:608 src/bz-section-view.blp:72
 msgid "Show More"
 msgstr "Daha Çok Göster"
 
-#: src/bz-addons-dialog.c:413
+#: src/bz-addons-dialog.c:395
 msgid "Download Stats"
 msgstr "İndirme İstatistikleri"
 
@@ -566,129 +566,129 @@ msgstr "%s, %s için uygundur"
 msgid "%s • %s"
 msgstr "%s • %s"
 
-#: src/bz-app-permissions.c:175
+#: src/bz-app-permissions.vala:54
 #, c-format
 msgid "System folder %s"
 msgstr "Sistem klasörü %s"
 
-#: src/bz-app-permissions.c:177
+#: src/bz-app-permissions.vala:56
 #, c-format
 msgid "Home subfolder %s"
 msgstr "Ev alt klasörü %s"
 
-#: src/bz-app-permissions.c:179
+#: src/bz-app-permissions.vala:58
 msgid "Host system folders"
 msgstr "Ana makine sistem klasörleri"
 
-#: src/bz-app-permissions.c:181
+#: src/bz-app-permissions.vala:60
 msgid "Host system configuration from /etc"
 msgstr "/etc dizininden ana makine sistem yapılandırması"
 
-#: src/bz-app-permissions.c:184
+#: src/bz-app-permissions.vala:62
+msgid "Desktop folder"
+msgstr "Masaüstü klasörü"
+
+#: src/bz-app-permissions.vala:62
 #, c-format
 msgid "Desktop subfolder %s"
 msgstr "Masaüstü alt klasörü %s"
 
-#: src/bz-app-permissions.c:185
-msgid "Desktop folder"
-msgstr "Masaüstü klasörü"
+#: src/bz-app-permissions.vala:64
+msgid "Documents folder"
+msgstr "Belgeler klasörü"
 
-#: src/bz-app-permissions.c:188
+#: src/bz-app-permissions.vala:64
 #, c-format
 msgid "Documents subfolder %s"
 msgstr "Belgeler alt klasörü %s"
 
-#: src/bz-app-permissions.c:189
-msgid "Documents folder"
-msgstr "Belgeler klasörü"
+#: src/bz-app-permissions.vala:66
+msgid "Music folder"
+msgstr "Müzik klasörü"
 
-#: src/bz-app-permissions.c:192
+#: src/bz-app-permissions.vala:66
 #, c-format
 msgid "Music subfolder %s"
 msgstr "Müzik alt klasörü %s"
 
-#: src/bz-app-permissions.c:193
-msgid "Music folder"
-msgstr "Müzik klasörü"
+#: src/bz-app-permissions.vala:68
+msgid "Pictures folder"
+msgstr "Resimler klasörü"
 
-#: src/bz-app-permissions.c:196
+#: src/bz-app-permissions.vala:68
 #, c-format
 msgid "Pictures subfolder %s"
 msgstr "Resimler alt klasörü %s"
 
-#: src/bz-app-permissions.c:197
-msgid "Pictures folder"
-msgstr "Resimler klasörü"
+#: src/bz-app-permissions.vala:70
+msgid "Public Share folder"
+msgstr "Paylaşılanlar klasörü"
 
-#: src/bz-app-permissions.c:200
+#: src/bz-app-permissions.vala:70
 #, c-format
 msgid "Public Share subfolder %s"
 msgstr "Paylaşılanlar alt klasörü %s"
 
-#: src/bz-app-permissions.c:201
-msgid "Public Share folder"
-msgstr "Paylaşılanlar klasörü"
+#: src/bz-app-permissions.vala:72
+msgid "Videos folder"
+msgstr "Videolar klasörü"
 
-#: src/bz-app-permissions.c:204
+#: src/bz-app-permissions.vala:72
 #, c-format
 msgid "Videos subfolder %s"
 msgstr "Videolar alt klasörü %s"
 
-#: src/bz-app-permissions.c:205
-msgid "Videos folder"
-msgstr "Videolar klasörü"
+#: src/bz-app-permissions.vala:74
+msgid "Templates folder"
+msgstr "Şablonlar klasörü"
 
-#: src/bz-app-permissions.c:208
+#: src/bz-app-permissions.vala:74
 #, c-format
 msgid "Templates subfolder %s"
 msgstr "Şablonlar alt klasörü %s"
 
-#: src/bz-app-permissions.c:209
-msgid "Templates folder"
-msgstr "Şablonlar klasörü"
+#: src/bz-app-permissions.vala:76
+msgid "User cache folder"
+msgstr "Kullanıcı ön bellek klasörü"
 
-#: src/bz-app-permissions.c:212
+#: src/bz-app-permissions.vala:76
 #, c-format
 msgid "User cache subfolder %s"
 msgstr "Kullanıcı ön bellek alt klasörü %s"
 
-#: src/bz-app-permissions.c:213
-msgid "User cache folder"
-msgstr "Kullanıcı ön bellek klasörü"
+#: src/bz-app-permissions.vala:78
+msgid "User configuration folder"
+msgstr "Kullanıcı yapılandırma klasörü"
 
-#: src/bz-app-permissions.c:216
+#: src/bz-app-permissions.vala:78
 #, c-format
 msgid "User configuration subfolder %s"
 msgstr "Kullanıcı yapılandırma alt klasörü %s"
 
-#: src/bz-app-permissions.c:217
-msgid "User configuration folder"
-msgstr "Kullanıcı yapılandırma klasörü"
+#: src/bz-app-permissions.vala:80
+msgid "User data folder"
+msgstr "Kullanıcı veri klasörü"
 
-#: src/bz-app-permissions.c:220
+#: src/bz-app-permissions.vala:80
 #, c-format
 msgid "User data subfolder %s"
 msgstr "Kullanıcı verisi alt klasörü %s"
 
-#: src/bz-app-permissions.c:221
-msgid "User data folder"
-msgstr "Kullanıcı veri klasörü"
+#: src/bz-app-permissions.vala:82
+msgid "User runtime folder"
+msgstr "Kullanıcı çalışma zamanı klasörü"
 
-#: src/bz-app-permissions.c:224
+#: src/bz-app-permissions.vala:82
 #, c-format
 msgid "User runtime subfolder %s"
 msgstr "Kullanıcı çalışma zamanı alt klasörü %s"
 
-#: src/bz-app-permissions.c:225
-msgid "User runtime folder"
-msgstr "Kullanıcı çalışma zamanı klasörü"
-
-#: src/bz-app-permissions.c:227
+#: src/bz-app-permissions.vala:84
 #, c-format
 msgid "Filesystem access to %s"
 msgstr "Dosya sistemi erişimi %s"
 
-#: src/bz-app-permissions.c:229
+#: src/bz-app-permissions.vala:86
 msgid "Unknown filesystem path"
 msgstr "Bilinmeyen dosya sistemi yolu"
 
@@ -741,7 +741,7 @@ msgstr "Çalışma Zamanı Kurulum Boyutu"
 msgid "Runtime Download Size"
 msgstr "Çalışma Zamanı İndirme Boyutu"
 
-#: src/bz-app-size-dialog.c:111 src/bz-bundle-install-dialog.c:183
+#: src/bz-app-size-dialog.c:111 src/bz-bundle-install-dialog.c:182
 #: src/context-tile-callbacks.c:104 src/context-tile-callbacks.c:401
 #: src/context-tile-callbacks.c:423
 msgid "N/A"
@@ -752,52 +752,34 @@ msgid "Storage"
 msgstr "Depolama"
 
 #: src/bz-app-tile.blp:55 src/bz-developer-badge.c:98
-#: src/bz-rich-app-tile.blp:107 src/bz-rich-app-tile.c:444
+#: src/bz-rich-app-tile.blp:106 src/bz-rich-app-tile.c:448
 msgid "Verified"
 msgstr "Doğrulanmış"
 
 #. Translators: Put one translator per line, in the form NAME <EMAIL>, YEAR1, YEAR2
-#: src/bz-application.c:821
+#: src/bz-application.c:900
 msgid "translator-credits"
 msgstr ""
-"Sabri Ünal <yakushabb@gmail.com>, 2025-2026\n"
+"Sabri Ünal <yakushabb@gmail.com>\n"
 "Emin Tufan Çetin <etcetin@gmail.com>"
 
-#: src/bz-application.c:831
+#: src/bz-application.c:910
 msgid "Special Thanks"
 msgstr "Özel Teşekkürler"
 
-#: src/bz-application.c:901
+#: src/bz-application.c:980
 msgid "Logged Out Successfully!"
 msgstr "Oturum Kapatıldı!"
 
-#: src/bz-application.c:1073
+#: src/bz-application.c:1153
 msgid "Performing setup…"
 msgstr "Kurulum gerçekleştiriliyor…"
 
-#: src/bz-application.c:1116
-msgid "Set Up System Flathub?"
-msgstr "Sistem Flathubʼı Kurulsun Mu?"
-
-#: src/bz-application.c:1119
-msgid ""
-"The system Flathub remote is not set up. Bazaar requires Flathub to be "
-"configured on the system Flatpak installation to browse and install "
-"applications.\n"
-"\n"
-"You can still use Bazaar to browse and remove already installed apps."
-msgstr ""
-"Flathub sistem uzağı kurulmamış. Bazaar, uygulamalara göz atmak ve kurmak "
-"için Flatpak kurulumunda Flathubʼın sistem geneli olarak yapılandırılmasını "
-"gerektirir. \n"
-"Yine de Bazaarʼı kullanarak zaten kurulmuş uygulamalara göz atabilir ve "
-"kaldırabilirsiniz."
-
-#: src/bz-application.c:1126
+#: src/bz-application.c:1195
 msgid "Set Up Flathub?"
 msgstr "Flathub Kurulsun Mu?"
 
-#: src/bz-application.c:1129
+#: src/bz-application.c:1198
 msgid ""
 "Flathub is not set up on this system. You will not be able to browse and "
 "install applications in Bazaar if its unavailable.\n"
@@ -810,60 +792,68 @@ msgstr ""
 "Yine de Bazaarʼı kullanarak zaten kurulmuş uygulamalara göz atabilir ve "
 "kaldırabilirsiniz."
 
-#: src/bz-application.c:1135
+#: src/bz-application.c:1203
 msgid "Later"
 msgstr "Sonra"
 
-#: src/bz-application.c:1136
+#: src/bz-application.c:1204
 msgid "Set Up Flathub"
 msgstr "Flathubʼı Kur"
 
-#: src/bz-application.c:1758
+#: src/bz-application.c:1844
 msgid "A backend error occurred"
 msgstr "Arka uç hatası oluştu"
 
-#: src/bz-application.c:1965 src/bz-application.c:4373
+#: src/bz-application.c:2051 src/bz-application.c:4506
 msgid "Refreshing…"
 msgstr "Yenileniyor…"
 
-#: src/bz-application.c:2126
+#: src/bz-application.c:2217
 #, c-format
 msgid "Loading %d apps…"
 msgstr "%d uygulama yükleniyor…"
 
-#: src/bz-application.c:2187 src/bz-application.c:2264
+#: src/bz-application.c:2278 src/bz-application.c:2355
 msgid "Failed to open file"
 msgstr "Dosya açılamadı"
 
-#: src/bz-application.c:2278
+#: src/bz-application.c:2369
 msgid "Failed to load metainfo"
 msgstr "Metainfo yüklenemedi"
 
-#: src/bz-application.c:2403
+#: src/bz-application.c:2495
 msgid "An initialization error occurred"
 msgstr "İlklendirme hatası oluştu"
 
-#: src/bz-application.c:2811
+#: src/bz-application.c:2936
 msgid "Checking for updates…"
 msgstr "Güncellemeler denetleniyor…"
 
-#: src/bz-application.c:2926
+#: src/bz-application.c:3051
 msgid "Failed to check for updates"
 msgstr "Güncellemeler denetlenemedi"
 
-#: src/bz-application.c:4146
+#: src/bz-application.c:4275
 msgid "Could not find app"
 msgstr "Uygulama bulunamadı"
 
-#: src/bz-application.c:4368
+#: src/bz-application.c:4501
 #, c-format
 msgid "Loading %d app…"
 msgid_plural "Loading %d apps…"
 msgstr[0] "%d uygulama yükleniyor…"
 
-#: src/bz-application.c:4375
+#: src/bz-application.c:4508
 msgid "Writing to cache…"
 msgstr "Ön belleğe yazılıyor…"
+
+#: src/bz-application.c:4542
+msgid "Removing remote…"
+msgstr "Uzak kaldırılıyor…"
+
+#: src/bz-application.c:4559
+msgid "Could not remove remote"
+msgstr "Uzak kaldırılamadı"
 
 #: src/bz-apps-page.blp:97 src/bz-full-view.c:214
 msgid "Show All"
@@ -912,8 +902,8 @@ msgstr "%d eklenti kurulacak."
 msgid "Additionally, addons will be installed."
 msgstr "Ayrıca, uzantılar kurulacak."
 
-#: src/bz-bulk-install-dialog.c:117 src/bz-transaction-dialog.c:199
-#: src/bz-transaction-dialog.c:244
+#: src/bz-bulk-install-dialog.c:117 src/bz-remotes-dialog.vala:179
+#: src/bz-transaction-dialog.c:199 src/bz-transaction-dialog.c:244
 msgid "_Cancel"
 msgstr "İ_ptal"
 
@@ -947,7 +937,7 @@ msgstr "Kuruldu!"
 
 #. TRANSLATORS: Button to launch an installed app
 #: src/bz-bundle-install-dialog.blp:440 src/bz-bundle-install-dialog.blp:526
-#: src/bz-rich-app-tile.blp:200 src/bz-transaction-tile.blp:328
+#: src/bz-rich-app-tile.blp:199 src/bz-transaction-tile.blp:328
 msgid "Open"
 msgstr "Aç"
 
@@ -963,18 +953,18 @@ msgstr "Zaten Kurulu"
 msgid "Installation Failed"
 msgstr "Kurulamadı"
 
-#: src/bz-bundle-install-dialog.c:166
+#: src/bz-bundle-install-dialog.c:165
 msgid "Unknown install size"
 msgstr "Kurulum boyutu bilinmiyor"
 
 # size_str = g_format_size (installed_size);
 #  return g_strdup_printf (_ ("About %s to install"), size_str);
-#: src/bz-bundle-install-dialog.c:169
+#: src/bz-bundle-install-dialog.c:168
 #, c-format
 msgid "About %s to install"
 msgstr "Yaklaşık kurulum boyutu: %s"
 
-#: src/bz-bundle-install-dialog.c:212
+#: src/bz-bundle-install-dialog.c:211
 msgid "No special permissions"
 msgstr "Özel izin yok"
 
@@ -987,7 +977,7 @@ msgid "Choose where to add this applet."
 msgstr "Bu uygulamacığı nereye ekleyeceğinizi seçin."
 
 #: src/bz-cosmic-place-applet-dialog.vala:29 src/bz-entry-group-util.c:80
-#: src/bz-rich-app-tile.blp:232
+#: src/bz-rich-app-tile.blp:231
 msgid "Cancel"
 msgstr "İptal"
 
@@ -1018,6 +1008,23 @@ msgstr "Flathubʼa Göz At"
 #: src/bz-curated-view.blp:49
 msgid "Offline"
 msgstr "Çevrim Dışı"
+
+#. TRANSLATORS: accessible description of the installs graph, like "14 May to 31 Oct, highest on 30 Oct with 4,600"
+#: src/bz-data-graph.vala:44
+#, c-format
+msgid "%s to %s, highest on %s with %s"
+msgstr "%s -%s arası, %s tarihinde %s ile en yüksek"
+
+#. Translators: K is the suffix for thousands
+#: src/bz-data-graph.vala:243 src/context-tile-callbacks.c:82
+#, c-format
+msgid "%.*fK"
+msgstr "%.*fK"
+
+#. TRANSLATORS: label prefix shown in graph tooltips, for example: "Installs: 42"
+#: src/bz-data-graph.vala:481
+msgid "Installs:"
+msgstr "Kurulum Sayısı:"
 
 #: src/bz-developer-badge.c:94 src/bz-developer-badge.c:98
 msgid "Not Verified"
@@ -1062,6 +1069,23 @@ msgstr "%1$s uygulama kimliğinin sahipliği %2$s kullanılarak doğrulandı."
 #, c-format
 msgid "The ownership of the %s app ID has been verified."
 msgstr "%s uygulama kimliğinin sahipliği doğrulandı."
+
+#. Translators: A row of the install statistics, for example: Fedora, 28%
+#: src/bz-distro-chart.vala:40
+#, c-format
+msgid "%s, %s"
+msgstr "%s, %s"
+
+#. Translators: Shown for values smaller than 1 percent
+#: src/bz-distro-chart.vala:161
+msgid "<1%"
+msgstr "<%1"
+
+#. Translators: A percentage, for example: 42%
+#: src/bz-distro-chart.vala:163
+#, c-format
+msgid "%.0f%%"
+msgstr "%%%.0f"
 
 #. Translators: Please treat "Bazaar" as a brand name and avoid translating.
 #: src/bz-donations-dialog.blp:8
@@ -1113,7 +1137,7 @@ msgstr ""
 "Bu uygulamanın birden çok sürümü kurulu. Hangisiyle devam etmek istersiniz?"
 
 #: src/bz-error-dialog.blp:36 src/bz-safety-dialog.blp:100 src/error.c:69
-#: src/error.c:88 src/update-worker.c:473
+#: src/error.c:88 src/update-worker.c:502
 msgid "Details"
 msgstr "Ayrıntılar"
 
@@ -1122,8 +1146,8 @@ msgstr "Ayrıntılar"
 msgid "Copy"
 msgstr "Kopyala"
 
-#: src/bz-error-dialog.c:56 src/bz-screenshot-page.vala:526
-#: src/bz-share-list.c:364
+#: src/bz-error-dialog.c:56 src/bz-screenshot-page.vala:532
+#: src/bz-share-list.vala:58
 msgid "Copied!"
 msgstr "Kopyalandı!"
 
@@ -1143,7 +1167,7 @@ msgstr "Gözdeleri yönetmek için Flathub ile oturum aç"
 msgid "Log In"
 msgstr "Oturum Aç"
 
-#: src/bz-favorites-page.blp:5 src/bz-window.blp:322
+#: src/bz-favorites-page.blp:5 src/bz-window.blp:327
 msgid "Favorites"
 msgstr "Gözdeler"
 
@@ -1160,11 +1184,11 @@ msgid "Applications you mark as favorite will appear here"
 msgstr "Gözde olarak imlediğiniz uygulamalar burada görünecek"
 
 # "Bu Uygulamayı Destekle" diye de çevirmek mümkün fakat bağış daha doğru ve yerelleştirilmiş çeviri olacaktır. İşin içinde zaten para var.
-#: src/bz-favorites-tile.blp:58
+#: src/bz-favorites-tile.blp:57
 msgid "Support This Application"
 msgstr "Bağış Yap"
 
-#: src/bz-favorites-tile.blp:105
+#: src/bz-favorites-tile.blp:104
 msgid "Remove From Favorites"
 msgstr "Gözdelerden Kaldır"
 
@@ -1745,22 +1769,22 @@ msgstr "Diğer %s Uygulamaları"
 msgid "%s is not installed, but it still has <b>%s</b> of data present."
 msgstr "%s kurulmamış, ancak yine de <b>%s</b> verisi var."
 
-#: src/bz-full-view.c:306
+#: src/bz-full-view.c:305
 #, c-format
 msgid "Apps by %s"
 msgstr "%s Uygulamaları"
 
-#: src/bz-full-view.c:308
+#: src/bz-full-view.c:307
 msgid "Apps by This Developer"
 msgstr "Bu Geliştiricinin Uygulamaları"
 
-#: src/bz-full-view.c:310
+#: src/bz-full-view.c:309
 #, c-format
 msgid "%d Application"
 msgid_plural "%d Applications"
 msgstr[0] "%d Uygulama"
 
-#: src/bz-full-view.c:465 src/bz-user-data-tile.c:160
+#: src/bz-full-view.c:463 src/bz-user-data-tile.c:160
 msgid "Failed to Remove User Data"
 msgstr "Kullanıcı Verisi Kaldırılamadı"
 
@@ -1858,48 +1882,49 @@ msgstr "%s belirli donanımlarda daha iyi çalışır"
 msgid "%s works on most devices"
 msgstr "%s çoğu aygıtta çalışır"
 
-#: src/bz-install-controls.blp:52
+#: src/bz-install-controls.blp:57
 msgctxt "Install Controls"
 msgid "Cancel"
 msgstr "İptal"
 
-#: src/bz-install-controls.blp:60
+#: src/bz-install-controls.blp:65
 msgctxt "Install Controls"
 msgid "Cancelling"
 msgstr "İptal ediliyor"
 
-#: src/bz-install-controls.blp:89
+#: src/bz-install-controls.blp:94
 msgid "_Open"
 msgstr "_Aç"
 
-#: src/bz-install-controls.blp:102 src/bz-install-controls.blp:155
+#: src/bz-install-controls.blp:107 src/bz-install-controls.blp:160
 msgid "Uninstall Application"
 msgstr "Uygulamayı Kaldır"
 
-#: src/bz-install-controls.blp:112 src/bz-transaction-dialog.c:200
+#: src/bz-install-controls.blp:117 src/bz-remotes-dialog.blp:123
+#: src/bz-remotes-dialog.vala:180 src/bz-transaction-dialog.c:200
 msgid "_Remove"
 msgstr "_Kaldır"
 
-#: src/bz-install-controls.blp:143 src/bz-updates-card.vala:178
-#: src/bz-updates-card.vala:201
+#: src/bz-install-controls.blp:148 src/bz-updates-card.vala:180
+#: src/bz-updates-card.vala:203
 msgid "Update"
 msgstr "Güncelle"
 
-#: src/bz-install-controls.blp:165 src/bz-installed-tile.blp:107
+#: src/bz-install-controls.blp:170 src/bz-installed-tile.blp:106
 msgid "Remove"
 msgstr "Kaldır"
 
-#: src/bz-install-controls.vala:283
+#: src/bz-install-controls.vala:306
 #, c-format
 msgid "Install %s from %s"
 msgstr "%s, %s kaynağıdan kur"
 
-#: src/bz-install-controls.vala:283
+#: src/bz-install-controls.vala:306
 #, c-format
 msgid "Install %s"
 msgstr "%s kur"
 
-#: src/bz-installed-tile.blp:78
+#: src/bz-installed-tile.blp:77
 msgid "Donate"
 msgstr "Bağış Yap"
 
@@ -1952,7 +1977,7 @@ msgstr "Boyut"
 msgid "No matches found for \"%s\" in the list of installed apps"
 msgstr "Kurulu uygulamalar listesinde \"%s\" ile eşleşen hiçbir öge bulunamadı"
 
-#: src/bz-library-page.c:197 src/bz-updates-card.vala:51
+#: src/bz-library-page.c:197 src/bz-updates-card.vala:53
 #, c-format
 msgid "%u Available Update"
 msgid_plural "%u Available Updates"
@@ -1964,11 +1989,11 @@ msgid "%u Installed App"
 msgid_plural "%u Installed Apps"
 msgstr[0] "%u Uygulama Kurulu"
 
-#: src/bz-library-page.c:664 src/bz-search-page.c:821
+#: src/bz-library-page.c:664 src/bz-search-page.c:858
 msgid "No applications found"
 msgstr "Hiçbir uygulama bulunamadı"
 
-#: src/bz-library-page.c:664 src/bz-search-page.c:824
+#: src/bz-library-page.c:664 src/bz-search-page.c:861
 #, c-format
 msgid "One application found"
 msgid_plural "%u applications found"
@@ -2133,7 +2158,7 @@ msgid "End-Of-Life"
 msgstr "Ömür Sonu"
 
 #. Translators: As in, "1 Install" / "100 Installs"
-#: src/bz-other-sources-list.vala:78 src/bz-world-map.c:603
+#: src/bz-other-sources-list.vala:78 src/bz-world-map.vala:203
 msgid "Install"
 msgid_plural "Installs"
 msgstr[0] "Kurulum"
@@ -2148,7 +2173,7 @@ msgstr ""
 "Ağ bağlantısı ölçülü — kendiliğinden mağaza verilerinin yenilenmesi "
 "duraklatıldı"
 
-#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:226 src/bz-window.blp:237
+#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:225 src/bz-window.blp:236
 msgid "Refresh Manually"
 msgstr "Elle Yenile"
 
@@ -2325,43 +2350,43 @@ msgid "Bazaar needs to run in the background to check for app updates"
 msgstr ""
 "Bazaar, uygulama güncellemelerini denetlemek için arka planda çalışmalıdır"
 
-#: src/bz-releases-dialog.blp:5 src/bz-updates-card.vala:167
+#: src/bz-releases-dialog.blp:5 src/bz-updates-card.vala:169
 msgid "Version History"
 msgstr "Sürüm Geçmişi"
 
 #. Translators: something happened less than a day ago
-#: src/bz-releases-list.c:120
+#: src/bz-releases-list.c:119
 msgid "Today"
 msgstr "Bugün"
 
 #. Translators: something happened more than a day ago but less than 2 days ago
-#: src/bz-releases-list.c:123
+#: src/bz-releases-list.c:122
 msgid "Yesterday"
 msgstr "Dün"
 
 #. Translators: something happened days ago
-#: src/bz-releases-list.c:126
+#: src/bz-releases-list.c:125
 #, c-format
 msgid "%d day ago"
 msgid_plural "%d days ago"
 msgstr[0] "%d gün önce"
 
 #. Translators: something happened weeks ago
-#: src/bz-releases-list.c:129
+#: src/bz-releases-list.c:128
 #, c-format
 msgid "%d week ago"
 msgid_plural "%d weeks ago"
 msgstr[0] "%d hafta önce"
 
 #. Translators: something happened months ago
-#: src/bz-releases-list.c:132
+#: src/bz-releases-list.c:131
 #, c-format
 msgid "%d month ago"
 msgid_plural "%d months ago"
 msgstr[0] "%d ay önce"
 
 #. Translators: something happened years ago
-#: src/bz-releases-list.c:135
+#: src/bz-releases-list.c:134
 #, c-format
 msgid "%d year ago"
 msgid_plural "%d years ago"
@@ -2369,20 +2394,20 @@ msgstr[0] "%d yıl önce"
 
 #. TRANSLATORS: This is the date string with: day number, month name, year.
 #. i.e. "22 March 2026"
-#: src/bz-releases-list.c:153
+#: src/bz-releases-list.c:152
 msgid "%e %B %Y"
 msgstr "%e %B %Y"
 
-#: src/bz-releases-list.c:194
+#: src/bz-releases-list.c:193
 #, c-format
 msgid "Version %s"
 msgstr "Sürüm %s"
 
-#: src/bz-releases-list.c:249
+#: src/bz-releases-list.c:248
 msgid "No details for this release"
 msgstr "Bu sürüm için ayrıntı yok"
 
-#: src/bz-releases-list.c:262
+#: src/bz-releases-list.c:261
 msgid "Get More Information"
 msgstr "Daha Çok Bilgi"
 
@@ -2390,21 +2415,101 @@ msgstr "Daha Çok Bilgi"
 msgid "_Version History"
 msgstr "_Sürüm Geçmişi"
 
-#: src/bz-rich-app-tile.blp:218
+#: src/bz-remotes-dialog.blp:5 src/bz-remotes-dialog.blp:24
+msgid "Remotes"
+msgstr "Uzaklar"
+
+#: src/bz-remotes-dialog.blp:49
+msgid "System Installation"
+msgstr "Sistem Kurulumu"
+
+#: src/bz-remotes-dialog.blp:50
+msgid "Available to all users on this computer"
+msgstr "Bilgisayardaki tüm kullanıcılar kullanabilir"
+
+#: src/bz-remotes-dialog.blp:55
+msgid "User Installation"
+msgstr "Kullanıcı Kurulumu"
+
+#: src/bz-remotes-dialog.blp:56
+msgid "Only available to you"
+msgstr "Yalnızca siz kullanabilirsiniz"
+
+#: src/bz-remotes-dialog.blp:65
+msgid "Remove Remote"
+msgstr "Uzağı Kaldır"
+
+#: src/bz-remotes-dialog.vala:31
+#, c-format
+msgid "Remove %s"
+msgstr "%s Kaldırılsın"
+
+#: src/bz-remotes-dialog.vala:42
+msgid "Unused"
+msgstr "Kullanılmamış"
+
+#: src/bz-remotes-dialog.vala:42
+#, c-format
+msgid "%u app installed"
+msgid_plural "%u apps installed"
+msgstr[0] "%u uygulama kurulu"
+
+#: src/bz-remotes-dialog.vala:174 src/bz-remotes-dialog.vala:193
+#, c-format
+msgid "Remove “%s”?"
+msgstr "“%s” Kaldırılsın Mı?"
+
+#: src/bz-remotes-dialog.vala:176
+msgid "You will no longer be able to install apps from this user remote."
+msgstr "Artık bu kullanıcı uzağından uygulama kuramayacaksınız."
+
+#: src/bz-remotes-dialog.vala:177
+msgid "You will no longer be able to install apps from this system remote."
+msgstr "Artık bu sistem uzağından uygulama kuramayacaksınız."
+
+#: src/bz-remotes-dialog.vala:194
+#, c-format
+msgid "%u App to Remove"
+msgid_plural "%u Apps to Remove"
+msgstr[0] "%u Uygulama Kaldırıldı"
+
+#: src/bz-remotes-dialog.vala:197
+msgid ""
+"The app below was installed from this remote and will be removed from your "
+"account along with it."
+msgid_plural ""
+"These apps were installed from this remote and will be removed from your "
+"account along with it."
+msgstr[0] ""
+"Aşağıdaki uygulama(lar) bu uzaktan kurulmuş ve bu uzakla birlikte "
+"hesabınızdan kaldırılacak."
+
+#: src/bz-remotes-dialog.vala:201
+msgid ""
+"The app below was installed from this remote and will be removed for all "
+"users along with it."
+msgid_plural ""
+"These apps were installed from this remote and will be removed for all users "
+"along with it."
+msgstr[0] ""
+"Aşağıdaki uygulama(lar) bu uzaktan kurulmuş ve bu uzakla birlikte tüm "
+"kullanıcılar için kaldırılacak."
+
+#: src/bz-rich-app-tile.blp:217
 msgid "Uninstall"
 msgstr "Kaldır"
 
 #. Translators: If you can't find a short enough translation, use "/" to use an icon instead.
-#: src/bz-rich-app-tile.c:384
+#: src/bz-rich-app-tile.c:386
 msgid "Get"
 msgstr "Al"
 
-#: src/bz-safety-dialog.blp:32 src/bz-safety-dialog.c:322
-#: src/safety-calculator.c:158
+#: src/bz-safety-dialog.blp:30 src/bz-safety-dialog.c:236
+#: src/safety-calculator.c:191
 msgid "Arbitrary Permissions"
 msgstr "İsteğe Bağlı İzinler"
 
-#: src/bz-safety-dialog.blp:49
+#: src/bz-safety-dialog.blp:47
 msgid ""
 "This app has a permission that indirectly allows it to grant itself <b>any "
 "other permission it wants</b>, bypassing the Flatpak sandbox.\n"
@@ -2424,7 +2529,7 @@ msgstr ""
 "Diğer izinleri görüntülemek uygulamanın yapabilecekleriyle ilgili daha iyi "
 "fikir verebilir."
 
-#: src/bz-safety-dialog.blp:53
+#: src/bz-safety-dialog.blp:51
 msgid "View Other Permissions"
 msgstr "Diğer İzinleri Görüntüle"
 
@@ -2450,31 +2555,31 @@ msgstr ""
 "Bu uygulama, çalışma ortamının eski sürümünü kullanıyor ve düzeltilmeyecek "
 "hatalar ya da güvenlik açıkları içerebilir."
 
-#: src/bz-safety-dialog.c:308 src/bz-safety-dialog.c:341
+#: src/bz-safety-dialog.c:227 src/bz-safety-dialog.c:255
 msgid "Safety"
 msgstr "Güvenlik"
 
-#: src/bz-safety-dialog.c:401
+#: src/bz-safety-dialog.c:315
 #, c-format
 msgid "%s is Safe"
 msgstr "%s Güvenilir"
 
-#: src/bz-safety-dialog.c:406
+#: src/bz-safety-dialog.c:320
 #, c-format
 msgid "%s has no Unsafe Permissions"
 msgstr "%s Güvenli Olmayan İzinleri Yok"
 
-#: src/bz-safety-dialog.c:411
+#: src/bz-safety-dialog.c:325
 #, c-format
 msgid "%s is Probably Safe"
 msgstr "%s Muhtemelen Güvenli"
 
-#: src/bz-safety-dialog.c:416
+#: src/bz-safety-dialog.c:330
 #, c-format
 msgid "%s is Possibly Unsafe"
 msgstr "%s Güvenilir Olmayabilir"
 
-#: src/bz-safety-dialog.c:421
+#: src/bz-safety-dialog.c:335
 #, c-format
 msgid "%s is Unsafe"
 msgstr "%s Güvenilir Değil"
@@ -2507,7 +2612,7 @@ msgstr "Uzaklaştır"
 msgid "Zoom In"
 msgstr "Yakınlaştır"
 
-#: src/bz-runtime-updates-entry.vala:30 src/bz-updates-card.vala:199
+#: src/bz-runtime-updates-entry.vala:30 src/bz-updates-card.vala:201
 #, c-format
 msgid "%u Runtime Update"
 msgid_plural "%u Runtime Updates"
@@ -2521,17 +2626,17 @@ msgstr "Ekran Görüntüsü Sergisi"
 msgid "No Screenshots"
 msgstr "Ekran Görüntüsü Yok"
 
-#: src/bz-screenshots-carousel.c:306
+#: src/bz-screenshots-carousel.c:304
 #, c-format
 msgid "Screenshot %u %s"
 msgstr "Ekran görüntüsü %u %s"
 
-#: src/bz-screenshots-carousel.c:308
+#: src/bz-screenshots-carousel.c:306
 #, c-format
 msgid "Screenshot %u"
 msgstr "Ekran görüntüsü %u"
 
-#: src/bz-search-bar.blp:47 src/bz-search-bar.blp:57
+#: src/bz-search-bar.blp:41 src/bz-search-bar.blp:51
 msgid "Clear Search"
 msgstr "Aramayı Temizle"
 
@@ -2571,23 +2676,23 @@ msgstr "Uygulamaları, Oyunları, Yazılımları Ara"
 msgid "Search Filters"
 msgstr "Arama Süzgeçleri"
 
-#: src/bz-search-page.blp:174
+#: src/bz-search-page.blp:171
 msgid "Browse Categories"
 msgstr "Kategorilere Göz At"
 
-#: src/bz-search-page.blp:210
+#: src/bz-search-page.blp:207
 msgid "Categories Unavailable"
 msgstr "Kategoriler Kullanılamıyor"
 
-#: src/bz-search-page.blp:211
+#: src/bz-search-page.blp:208
 msgid "Search for apps using the search bar above."
 msgstr "Yukarıdaki arama çubuğunu kullanarak uygulamaları ara."
 
-#: src/bz-search-page.blp:329
+#: src/bz-search-page.blp:326
 msgid "No Applications Found"
 msgstr "Uygulama Bulunamadı."
 
-#: src/bz-search-page.c:252
+#: src/bz-search-page.c:269
 #, c-format
 msgid "No results found for \"%s\" in Flathub"
 msgstr "Flathubʼda \"%s\" için sonuç bulunamadı"
@@ -2672,101 +2777,115 @@ msgstr "Torrent"
 msgid "Emulator"
 msgstr "Öykünücü"
 
-#: src/bz-share-list.c:58
+#: src/bz-share-list.vala:53
+msgid "Copy Link"
+msgstr "Bağlantıyı Kopyala"
+
+#: src/bz-share-list.vala:101
 msgctxt "Project URL Type"
 msgid "Flathub Page"
 msgstr "Flathub Sayfası"
 
-#: src/bz-share-list.c:59
+#: src/bz-share-list.vala:102
 msgctxt "Project URL Type"
 msgid "Project Website"
 msgstr "Proje Web Sitesi"
 
-#: src/bz-share-list.c:60
+#: src/bz-share-list.vala:103
 msgctxt "Project URL Type"
 msgid "Issue Tracker"
 msgstr "Sorun İzleyici"
 
-#: src/bz-share-list.c:61
+#: src/bz-share-list.vala:104
 msgctxt "Project URL Type"
 msgid "FAQ"
 msgstr "SSS"
 
-#: src/bz-share-list.c:62
+#: src/bz-share-list.vala:105
 msgctxt "Project URL Type"
 msgid "Help"
 msgstr "Yardım"
 
-#: src/bz-share-list.c:63
+#: src/bz-share-list.vala:106
 msgctxt "Project URL Type"
 msgid "Donate"
 msgstr "Bağış"
 
-#: src/bz-share-list.c:64
+#: src/bz-share-list.vala:107
 msgctxt "Project URL Type"
 msgid "Translate"
 msgstr "Çevir"
 
-#: src/bz-share-list.c:65
+#: src/bz-share-list.vala:108
 msgctxt "Project URL Type"
 msgid "Contact"
 msgstr "İletişim"
 
-#: src/bz-share-list.c:66
+#: src/bz-share-list.vala:109
 msgctxt "Project URL Type"
 msgid "Source Code"
 msgstr "Kaynak Kodu"
 
-#: src/bz-share-list.c:67
+#: src/bz-share-list.vala:110
 msgctxt "Project URL Type"
 msgid "Contribute"
 msgstr "Katkı Ver"
 
-#: src/bz-share-list.c:68
+#: src/bz-share-list.vala:111
 msgctxt "Project URL Type"
 msgid "Manifest"
 msgstr "Manifesto"
 
-#: src/bz-share-list.c:326
-msgid "Copy Link"
-msgstr "Bağlantıyı Kopyala"
-
 # Konumu gereği başlık düzeni kullanıldı. Ayrıca Zaman Çizgisi yerine Zaman Çizelgesi çevirisi yeğlendi.
 #. TRANSLATORS: page in the statistics dialog
-#: src/bz-stats-dialog.blp:28
+#: src/bz-stats-dialog.blp:30
 msgid "Timeline"
 msgstr "Zaman Çizelgesi"
 
-#. TRANSLATORS: label prefix shown in graph tooltips, for example: "Installs: 42"
-#: src/bz-stats-dialog.blp:48
-msgid "Installs:"
-msgstr "Kurulum Sayısı:"
+#. TRANSLATORS: total number of installs of an app, shown in the statistics dialog
+#: src/bz-stats-dialog.blp:49
+msgid "Total"
+msgstr "Toplam"
+
+#. TRANSLATORS: installs in the last 7 days, shown in the statistics dialog
+#: src/bz-stats-dialog.blp:80
+msgid "This Week"
+msgstr "Bu Hafta"
+
+#: src/bz-stats-dialog.blp:117
+msgid "Installs per day"
+msgstr "Günlük kurulum"
 
 #. TRANSLATORS: page in the statistics dialog
-#: src/bz-stats-dialog.blp:58
+#: src/bz-stats-dialog.blp:126
 msgid "World"
 msgstr "Dünya"
 
-#: src/bz-stats-dialog.blp:72
+#: src/bz-stats-dialog.blp:139
+msgid "Installs per country"
+msgstr "Ülke başına kurulum"
+
+#: src/bz-stats-dialog.blp:144
 msgid "Since 4/15/2024"
 msgstr "15 Nisan 2024 tarihinden beri"
 
-#. Translators: M is the suffix for millions
-#: src/bz-stats-dialog.c:126
-#, c-format
-msgid "%.2fM Total Installs"
-msgstr "%.2fM Toplam Kurulum"
+#: src/bz-stats-dialog.blp:157
+msgid "Distros"
+msgstr "Dağıtımlar"
 
-#. Translators: K is the suffix for thousands
-#: src/bz-stats-dialog.c:129
-#, c-format
-msgid "%.2fK Total Installs"
-msgstr "%.2fK Toplam Kurulum"
+#: src/bz-stats-dialog.blp:183
+msgid "Installs per distro"
+msgstr "Dağıtım başına kurulum"
 
-#: src/bz-stats-dialog.c:131
+#: src/bz-stats-dialog.vala:106
+msgid "Last 30 days"
+msgstr "Son 30 gün"
+
+#. Translators: Shown below the install statistics, for example: Last 30 days, 42% of installs don't yet report a distro
+#: src/bz-stats-dialog.vala:108
 #, c-format
-msgid "%'d Total Installs"
-msgstr "%'d Toplam Kurulum"
+msgid "Last 30 days, %.0f%% of installs don't yet report a distro"
+msgstr "Son 30 günde, %%%.0f kurulum dağıtım bildirmemiştir"
 
 #: src/bz-subcategory-list.c:77
 msgid "No Results Found"
@@ -2933,7 +3052,7 @@ msgstr "Sürüm Bilgisi Yok"
 msgid "_Update All"
 msgstr "Tümünü _Güncelle"
 
-#: src/bz-updates-card.vala:159
+#: src/bz-updates-card.vala:161
 msgid "This update requests new permissions"
 msgstr "Bu güncelleme yeni izinler istiyor"
 
@@ -2969,86 +3088,90 @@ msgstr "Kullanıcı Veri Klasörünü Aç"
 msgid "Trash User Data"
 msgstr "Kullanıcı Verisini Çöpe Taşı"
 
-#: src/bz-window.blp:80
+#: src/bz-window.blp:79
 msgid "Refreshing"
 msgstr "Yenileniyor"
 
-#: src/bz-window.blp:98
+#: src/bz-window.blp:97
 msgid "Curated"
 msgstr "Özelleştirilmiş"
 
-#: src/bz-window.blp:110
+#: src/bz-window.blp:109
 msgid "Explore"
 msgstr "Keşfet"
 
 #. Translators: .
-#: src/bz-window.blp:122
+#: src/bz-window.blp:121
 msgid "Library"
 msgstr "Kitaplık"
 
-#: src/bz-window.blp:137
+#: src/bz-window.blp:136
 msgid "Search"
 msgstr "Ara"
 
-#: src/bz-window.blp:205
+#: src/bz-window.blp:204
 msgid "Main Menu"
 msgstr "Ana Menü"
 
 #. Translators: Please treat "Bazaar" as a brand name and avoid translating.
-#: src/bz-window.blp:217
+#: src/bz-window.blp:216
 msgid "You are running a new version of Bazaar!"
 msgstr "Bazaarʼın yeni bir sürümünü kullanıyorsunuz!"
 
-#: src/bz-window.blp:218
+#: src/bz-window.blp:217
 msgid "See What's New"
 msgstr "Neler Yeni Gör"
 
-#: src/bz-window.blp:225
+#: src/bz-window.blp:224
 msgid ""
 "You have a network connection but are viewing a cached version of Flathub"
 msgstr ""
 "Ağ bağlantınız var ancak Flathubʼın önbelleklenmiş sürümünü görüntülüyorsunuz"
 
-#: src/bz-window.blp:236
+#: src/bz-window.blp:235
 msgid "Network connection is metered — automatic refreshes disabled"
 msgstr "Ağ bağlantısı ölçülü — kendiliğinden yenilenmeler devre dışı bırakıldı"
 
 #. Translators: Please treat "Bazaar" as a brand name and avoid translating.
-#: src/bz-window.blp:273
+#: src/bz-window.blp:272
 msgid "_Donate to Bazaar"
 msgstr "Bazaarʼa _Bağış Yap"
 
-#: src/bz-window.blp:279
+#: src/bz-window.blp:278
 msgid "_Refresh"
 msgstr "_Yenile"
 
-#: src/bz-window.blp:283
+#: src/bz-window.blp:282
 msgid "_Login With Flathub"
 msgstr "Flathub İle _Oturum Aç"
 
-#: src/bz-window.blp:289
+#: src/bz-window.blp:288
 msgid "_Manage Leftover User Data"
 msgstr "Artık Kullanıcı Verisini _Yönet"
 
-#: src/bz-window.blp:295
+#: src/bz-window.blp:293
+msgid "Manage R_emotes"
+msgstr "U_zakları Yönet"
+
+#: src/bz-window.blp:300
 msgid "_Preferences"
 msgstr "_Tercihler"
 
-#: src/bz-window.blp:300
+#: src/bz-window.blp:305
 msgid "_Keyboard Shortcuts"
 msgstr "_Klavye Kısayolları"
 
 #. Translators: Please treat "Bazaar" as a brand name and avoid translating.
-#: src/bz-window.blp:306
+#: src/bz-window.blp:311
 msgid "_About Bazaar"
 msgstr "Bazaar _Hakkında"
 
 #. Translators: Please treat "Bazaar" as a brand name and avoid translating.
-#: src/bz-window.blp:313
+#: src/bz-window.blp:318
 msgid "_Quit Bazaar"
 msgstr "Bazaarʼdan Çı_k"
 
-#: src/bz-window.blp:329
+#: src/bz-window.blp:334
 msgid "Log Out"
 msgstr "Oturumu Kapat"
 
@@ -3058,22 +3181,34 @@ msgstr "Oturumu Kapat"
 msgid "Bazaar — %s"
 msgstr "Bazaar — %s"
 
-#: src/bz-window.c:718 src/bz-window.c:767
+#: src/bz-window.c:726 src/bz-window.c:775
 msgid "Failed to launch application"
 msgstr "Uygulama başlatılamadı"
 
-#: src/bz-window.c:846
+#: src/bz-window.c:854
 msgid "Could not open link"
 msgstr "Bağlantı açılamadı"
 
 #. Translators: Please treat "Bazaar" as a brand name and avoid translating.
-#: src/bz-window.c:1055
+#: src/bz-window.c:1074
 msgid "You can't remove Bazaar from Bazaar!"
 msgstr "Bazaarʼı Bazaar ile kaldıramazsınız!"
 
-#: src/bz-window.c:1439 src/bz-window.c:1473
+#: src/bz-window.c:1463 src/bz-window.c:1497
 msgid "Can't do that right now!"
 msgstr "Şimdi yapma!"
+
+#: src/bz-world-map.vala:51
+#, c-format
+msgid "%s, %'u install"
+msgid_plural "%s, %'u installs"
+msgstr[0] "%s, %'u kurulum"
+
+#. Translators: accessible description of the world map, like. "Most installs from Germany, 1,200 installs, France, 800 installs"
+#: src/bz-world-map.vala:55
+#, c-format
+msgid "Most installs from %s"
+msgstr "En çok kurulum: %s"
 
 #: src/context-tile-callbacks.c:68
 msgid "---"
@@ -3084,12 +3219,6 @@ msgstr "---"
 #, c-format
 msgid "%.*fM"
 msgstr "%.*fM"
-
-#. Translators: K is the suffix for thousands
-#: src/context-tile-callbacks.c:82
-#, c-format
-msgid "%.*fK"
-msgstr "%.*fK"
 
 #: src/context-tile-callbacks.c:92
 #, c-format
@@ -3190,207 +3319,255 @@ msgstr "Orta Risk"
 msgid "High Risk"
 msgstr "Yüksek Risk"
 
-#: src/safety-calculator.c:80
+#: src/safety-calculator.c:78
 msgid "Unknown Permissions"
 msgstr "Bilinmeyen İzinler"
 
-#: src/safety-calculator.c:81
+#: src/safety-calculator.c:79
 msgid "Permissions are missing for this app."
 msgstr "Bu uygulama için izinler eksik."
 
-#: src/safety-calculator.c:95
+#: src/safety-calculator.c:93
 msgid "No Permissions"
 msgstr "İzin Yok"
 
-#: src/safety-calculator.c:96
+#: src/safety-calculator.c:94
 msgid "App is fully sandboxed"
 msgstr "Uygulama tümüyle yalıtılmış alandadır"
 
-#: src/safety-calculator.c:103
+#: src/safety-calculator.c:101
 msgid "Network Access"
 msgstr "Ağ Erişimi"
 
-#: src/safety-calculator.c:104
+#: src/safety-calculator.c:102
 msgid "Can access the internet"
 msgstr "İnternete erişebilir"
 
-#: src/safety-calculator.c:106
+#: src/safety-calculator.c:104
 msgid "No Network Access"
 msgstr "Ağ Erişimi Yok"
 
-#: src/safety-calculator.c:107
+#: src/safety-calculator.c:105
 msgid "Cannot access the internet"
 msgstr "İnternete erişemez"
 
-#: src/safety-calculator.c:114
+#: src/safety-calculator.c:112
 msgid "User Device Access"
 msgstr "Kullanıcı Aygıtı Erişimi"
 
-#: src/safety-calculator.c:115
+#: src/safety-calculator.c:113
 msgid "Can access devices such as webcams or gaming controllers"
 msgstr "Web kameraları veya oyun denetçileri gibi aygıtlara erişebilir"
 
-#: src/safety-calculator.c:117
+#: src/safety-calculator.c:115
 msgid "No User Device Access"
 msgstr "Kullanıcı Aygıtı Erişimi Yok"
 
-#: src/safety-calculator.c:118
+#: src/safety-calculator.c:116
 msgid "Cannot access devices such as webcams or gaming controllers"
 msgstr "Web kameraları veya oyun denetçileri gibi aygıtlara erişemez"
 
-#: src/safety-calculator.c:123
+#: src/safety-calculator.c:121
 msgid "Input Device Access"
 msgstr "Girdi Aygıtı Erişimi"
 
-#: src/safety-calculator.c:124
+#: src/safety-calculator.c:122
 msgid "Can access input devices"
 msgstr "Girdi aygıtlarına erişebilir"
 
-#: src/safety-calculator.c:130
+#: src/safety-calculator.c:128
 msgid "Microphone Access and Audio Playback"
 msgstr "Mikrofon Erişimi ve Ses Oynatımı"
 
-#: src/safety-calculator.c:131
+#: src/safety-calculator.c:129
 msgid "Can listen using microphones and play audio without asking permission"
 msgstr "İzin istemeden mikrofonlarla dinleyebilir ve sesleri oynatabilir"
 
-#: src/safety-calculator.c:137
+#: src/safety-calculator.c:135
 msgid "System Device Access"
 msgstr "Sistem Aygıtı Erişimi"
 
-#: src/safety-calculator.c:138
+#: src/safety-calculator.c:136
 msgid "Can access system devices which require elevated permissions"
 msgstr "Yükseltilmiş izinler gerektiren sistem aygıtlarına erişebilir"
 
-#: src/safety-calculator.c:144
+#: src/safety-calculator.c:142
+msgid "Printer Access"
+msgstr "Yazıcı Erişimi"
+
+#: src/safety-calculator.c:143
+msgid "Can print and manage print jobs without asking"
+msgstr "Sormadan yazdırabilir ve yazdırma işlerini yönetebilir"
+
+#: src/safety-calculator.c:149
+msgid "Smart Card Access"
+msgstr "Akıllı Kart Erişimi"
+
+#: src/safety-calculator.c:150
+msgid "Can use smart cards and security keys"
+msgstr "Akıllı kartları ve güvenlik anahtarlarını kullanabilir"
+
+#: src/safety-calculator.c:156
+msgid "Bluetooth Access"
+msgstr "Bluetooth Erişimi"
+
+#: src/safety-calculator.c:157
+msgid "Can communicate with Bluetooth devices directly"
+msgstr "Bluetooth aygıtlarıyla doğrudan iletişim kurabilir"
+
+#: src/safety-calculator.c:163
+msgid "CAN Bus Access"
+msgstr "CAN Veri Yolu Erişimi"
+
+#: src/safety-calculator.c:164
+msgid "Can communicate with devices on a CAN bus network"
+msgstr "CAN veri yolu ağındaki aygıtlarla iletişim kurabilir"
+
+#: src/safety-calculator.c:170
+msgid "Development Tools"
+msgstr "Geliştirme Araçları"
+
+#: src/safety-calculator.c:171
+msgid "Can use debugging and profiling tools on processes in its sandbox"
+msgstr "Kendi yalıtık alanındaki süreçlerde hata ayıklama ve profilleme araçlarını kullanabilir"
+
+#: src/safety-calculator.c:177
 msgid "Screen Contents Access"
 msgstr "Ekran İçerikleri Erişimi"
 
-#: src/safety-calculator.c:145
+#: src/safety-calculator.c:178
 msgid "Can access the contents of the screen or other windows"
 msgstr "Ekranın ya da diğer pencerelerin içeriklerine erişebilir"
 
-#: src/safety-calculator.c:151
+#: src/safety-calculator.c:184
 msgid "Legacy Windowing System"
 msgstr "Eski Pencereleme Sistemi"
 
-#: src/safety-calculator.c:152
+#: src/safety-calculator.c:185
 msgid "Always uses a legacy windowing system (X11)"
-msgstr "Daima eski pencereleme sistemi kullanır (X11)"
+msgstr "Hep eski pencereleme sistemi kullanır (X11)"
 
-#: src/safety-calculator.c:159
+#: src/safety-calculator.c:192
 msgid "Can acquire arbitrary permissions"
 msgstr "İsteğe bağlı izinler edinir"
 
-#: src/safety-calculator.c:165
+#: src/safety-calculator.c:198
+msgid "SSH Key Access"
+msgstr "SSH Anahtarı Erişimi"
+
+#: src/safety-calculator.c:199
+msgid "Can use your SSH keys to log into other computers"
+msgstr "Diğer bilgisayarlarda oturum açmak için SSH anahtarlarınızı kullanabilir"
+
+#: src/safety-calculator.c:205
 msgid "User Settings"
 msgstr "Kullanıcı Ayarları"
 
-#: src/safety-calculator.c:166
+#: src/safety-calculator.c:206
 msgid "Can access and change user settings"
 msgstr "Kullanıcı ayarlarına erişebilir ve değiştirebilir"
 
-#: src/safety-calculator.c:172
+#: src/safety-calculator.c:212
 msgid "Full File System Read/Write Access"
 msgstr "Tüm Dosya Sistemini Okuma/Yazma Erişimi"
 
-#: src/safety-calculator.c:173
+#: src/safety-calculator.c:213
 msgid "Can read and write all data on the file system"
 msgstr "Dosya sistemindeki tüm veriyi okuyabilir ve yazabilir"
 
-#: src/safety-calculator.c:180
+#: src/safety-calculator.c:220
 msgid "Home Folder Read/Write Access"
 msgstr "Ev Klasörü Okuma/Yazma Erişimi"
 
-#: src/safety-calculator.c:181
+#: src/safety-calculator.c:221
 msgid "Can read and write all data in your home directory"
 msgstr "Ev dizininizdeki tüm veriyi okuyabilir ve yazabilir"
 
-#: src/safety-calculator.c:188
+#: src/safety-calculator.c:228
 msgid "Full File System Read Access"
 msgstr "Tüm Dosya Sistemini Okuma Erişimi"
 
-#: src/safety-calculator.c:189
+#: src/safety-calculator.c:229
 msgid "Can read all data on the file system"
 msgstr "Dosya sistemindeki tüm veriyi okuyabilir"
 
-#: src/safety-calculator.c:197
+#: src/safety-calculator.c:237
 msgid "Home Folder Read Access"
 msgstr "Ev Klasörü Okuma Erişimi"
 
-#: src/safety-calculator.c:198
+#: src/safety-calculator.c:238
 msgid "Can read all data in your home directory"
 msgstr "Ev dizininizdeki tüm verinizi okuyabilir"
 
-#: src/safety-calculator.c:206
+#: src/safety-calculator.c:246
 msgid "Download Folder Read/Write Access"
 msgstr "İndirilenler Klasörü Okuma/Yazma Erişimi"
 
-#: src/safety-calculator.c:207
+#: src/safety-calculator.c:247
 msgid "Can read and write all data in your downloads directory"
 msgstr "İndirilenler dizininizdeki tüm veriyi okuyabilir ve yazabilir"
 
-#: src/safety-calculator.c:217
+#: src/safety-calculator.c:257
 msgid "Download Folder Read Access"
 msgstr "İndirilenler Klasörü Okuma Erişimi"
 
-#: src/safety-calculator.c:218
+#: src/safety-calculator.c:258
 msgid "Can read all data in your downloads directory"
 msgstr "İndirilenler dizininizdeki tüm veriyi okuyabilir"
 
-#: src/safety-calculator.c:235
+#: src/safety-calculator.c:275
 msgid "Can read and write all data in the directory"
 msgstr "Dizindeki tüm veriyi okuyabilir ve yazabilir"
 
-#: src/safety-calculator.c:255
+#: src/safety-calculator.c:295
 msgid "Can read all data in the directory"
 msgstr "Dizindeki tüm veriyi okuyabilir"
 
-#: src/safety-calculator.c:271
+#: src/safety-calculator.c:311
 msgid "No File System Access"
 msgstr "Dosya Sistemi Erişimi Yok"
 
-#: src/safety-calculator.c:272
+#: src/safety-calculator.c:312
 msgid "Cannot access the file system at all"
 msgstr "Dosya sistemine asla erişemez"
 
-#: src/safety-calculator.c:279
+#: src/safety-calculator.c:319
 msgid "Uses System Services"
 msgstr "Sistem Hizmetlerini Kullanır"
 
-#: src/safety-calculator.c:280
+#: src/safety-calculator.c:320
 msgid "Can request data from non-portal system services"
 msgstr "Kapı dışı sistem hizmetlerinden veri isteyebilir"
 
-#: src/safety-calculator.c:286
+#: src/safety-calculator.c:326
 msgid "Uses Session Services"
 msgstr "Oturum Hizmetlerini Kullanır"
 
-#: src/safety-calculator.c:287
+#: src/safety-calculator.c:327
 msgid "Can request data from non-portal session services"
 msgstr "Kapı dışı oturum hizmetlerinden veri isteyebilir"
 
-#: src/safety-calculator.c:332
+#: src/safety-calculator.c:372
 msgid "No Service Access"
 msgstr "Hizmet Erişimi Yok"
 
-#: src/safety-calculator.c:333
+#: src/safety-calculator.c:373
 msgid "Cannot access non-portal session or system services at all"
 msgstr "Kapı dışı oturum ya da sistem hizmetlerine asla erişemez"
 
-#: src/safety-calculator.c:372
+#: src/safety-calculator.c:412
 msgid "Verified App Developer"
 msgstr "Doğrulanmış Uygulama Geliştiricileri"
 
-#: src/safety-calculator.c:373
+#: src/safety-calculator.c:413
 msgid "The developer of this app has been verified to be who they say they are"
 msgstr "Bu uygulamanın geliştiricisinin söylediği kişi olduğu doğrulandı"
 
-#: src/safety-calculator.c:382
+#: src/safety-calculator.c:422
 msgid "Proprietary Code"
 msgstr "Sahipli Kod"
 
-#: src/safety-calculator.c:383
+#: src/safety-calculator.c:423
 msgid ""
 "The source code is not public, so it cannot be independently audited and "
 "might be unsafe"
@@ -3398,11 +3575,11 @@ msgstr ""
 "Kaynak kod halka açık değildir, bu nedenle bağımsızca denetlenemez ve "
 "güvenilir olmayabilir"
 
-#: src/safety-calculator.c:393
+#: src/safety-calculator.c:433
 msgid "Auditable Code"
 msgstr "Denetlenebilir Kod"
 
-#: src/safety-calculator.c:394
+#: src/safety-calculator.c:434
 msgid ""
 "The source code is public and can be independently audited, which makes the "
 "app more likely to be safe"
@@ -3410,88 +3587,88 @@ msgstr ""
 "Kaynak kod halka açıktır ve bağımsızca denetlenebilir, bu uygulamayı daha "
 "güvenilir kılar"
 
-#: src/safety-calculator.c:532
+#: src/safety-calculator.c:572
 #, c-format
 msgid "Use the %s System Service"
 msgstr "%s Sistem Hizmetini Kullan"
 
-#: src/safety-calculator.c:536
+#: src/safety-calculator.c:576
 #, c-format
 msgid "Use the %s Session Service"
 msgstr "%s Oturum Hizmetini Kullan"
 
-#: src/safety-calculator.c:540
+#: src/safety-calculator.c:580
 #, c-format
 msgid "Use the %s Service"
 msgstr "%s Hizmetini Kullan"
 
-#: src/safety-calculator.c:550
+#: src/safety-calculator.c:590
 msgid "Can see the non-portal service"
 msgstr "Kapı dışı hizmetleri görebilir"
 
-#: src/safety-calculator.c:552
+#: src/safety-calculator.c:592
 msgid "Can talk to the non-portal service"
 msgstr "Kapı dışı hizmetlere konuşabilir"
 
-#: src/safety-calculator.c:554
+#: src/safety-calculator.c:594
 msgid "Can own the non-portal service"
 msgstr "Kapı dışı hizmet edinebilir"
 
-#: src/safety-calculator.c:569
+#: src/safety-calculator.c:609
 msgid "Global Menu Integration"
 msgstr "Küresel Menü Tümleşimi"
 
-#: src/safety-calculator.c:570
+#: src/safety-calculator.c:610
 msgid "Can display its menus in a global menu bar"
 msgstr "Menülerini genel menü çubuğunda görüntüleyebilir"
 
-#: src/safety-calculator.c:575
+#: src/safety-calculator.c:615
 msgid "KDE Settings Integration"
 msgstr "KDE Ayarları Tümleşimi"
 
-#: src/safety-calculator.c:576
+#: src/safety-calculator.c:616
 msgid "Can detect when KDE desktop settings change"
 msgstr "KDE masaüstü ayarları değiştiğinde algılayabilir"
 
-#: src/safety-calculator.c:581
+#: src/safety-calculator.c:621
 msgid "KDE Global Settings"
 msgstr "KDE Genel Ayarlar"
 
-#: src/safety-calculator.c:582
+#: src/safety-calculator.c:622
 msgid "Can read KDE desktop preferences like fonts and colors"
 msgstr "KDE masaüstü tercihlerini (yazı tipleri ve renkler gibi) okuyabilir"
 
-#: src/safety-calculator.c:587
+#: src/safety-calculator.c:627
 msgid "Secret Storage Service"
 msgstr "Gizli Depolama Hizmeti"
 
-#: src/safety-calculator.c:588
+#: src/safety-calculator.c:628
 msgid "Can store and retrieve its own passwords using the system keyring"
 msgstr ""
 "Sistem anahtarlığı kullanarak kendi parolalarını saklayabilir ve geri "
 "getirebilir"
 
-#: src/safety-calculator.c:593
+#: src/safety-calculator.c:633
 msgid "Desktop Notifications Service"
 msgstr "Masaüstü Bildirim Hizmeti"
 
-#: src/safety-calculator.c:594
+#: src/safety-calculator.c:634
 msgid "Can send desktop notifications"
 msgstr "Masaüstü bildirimleri gönderebilir"
 
-#: src/safety-calculator.c:600
+#: src/safety-calculator.c:640
 msgid "System Tray Integration"
 msgstr "Sistem Tepsisi Tümleşimi"
 
-#: src/safety-calculator.c:601
+#: src/safety-calculator.c:641
 msgid "Can display an icon in the system tray"
 msgstr "Sistem tepsisinde simge gösterebilir"
 
-#: src/safety-calculator.c:606
+#: src/safety-calculator.c:646
 msgid "KDE Connect Integration"
 msgstr "KDE Connect Tümleşimi"
 
-#: src/safety-calculator.c:607
+#: src/safety-calculator.c:647
 msgid "Can interact with devices paired via KDE Connect"
 msgstr "KDE Connect aracılığıyla eşleştirilen aygıtlarla etkileşebilir"
 
@@ -3550,6 +3727,12 @@ msgctxt "shortcut window"
 msgid "Quit Bazaar"
 msgstr "Bazaarʼdan Çık"
 
+#. Translators: The other Linux distributions, in the install statistics
+#: src/stats-types.vala:63
+msgctxt "Distribution"
+msgid "Other"
+msgstr "Diğer"
+
 #: src/transaction-notification.c:133
 #, c-format
 msgid "%s Installed"
@@ -3559,65 +3742,31 @@ msgstr "%s Kuruldu"
 msgid "The app is ready to be used"
 msgstr "Uygulama kullanıma hazır"
 
-#: src/update-worker.c:266
+#: src/update-worker.c:278
 msgid "Updates Are Out of Date"
 msgstr "Güncellemeler Eski"
 
-#: src/update-worker.c:267
+#: src/update-worker.c:279
 msgid "Please check for available updates"
 msgstr "Lütfen uygun güncellemeleri denetleyin"
 
-#: src/update-worker.c:513
+#: src/update-worker.c:542
 #, c-format
 msgid "%u App Updated"
 msgid_plural "%u Apps Updated"
 msgstr[0] "%u Uygulama Güncellendi"
 
-#: src/update-worker.c:516
+#: src/update-worker.c:545
 #, c-format
 msgid "%s has been updated."
 msgstr "%s güncellendi."
 
-#: src/update-worker.c:519
+#: src/update-worker.c:548
 #, c-format
 msgid "%s and %s have been updated."
 msgstr "%s ve %s güncellendi."
 
-#: src/update-worker.c:523
+#: src/update-worker.c:552
 #, c-format
 msgid "Includes %s, %s and %s."
 msgstr "%s, %s ve %s içerir."
-
-#~ msgid "Notice for Ubuntu Users"
-#~ msgstr "Ubuntu Kullanıcıları İçin Uyarı"
-
-#~ msgid ""
-#~ "Ubuntu 25.10 and newer have changed default security rules in a way that "
-#~ "makes it <b>impossible to install apps</b> from the Flatpak version of "
-#~ "Bazaar. For the time being, please use the apt package instead. Install "
-#~ "it with\n"
-#~ "\n"
-#~ "<tt>sudo apt install bazaar</tt>\n"
-#~ "\n"
-#~ "You can then remove this Flatpak version with\n"
-#~ "\n"
-#~ "<tt>flatpak uninstall io.github.kolunmi.Bazaar</tt>"
-#~ msgstr ""
-#~ "Ubuntu 25.10 ve yenilerinde öntanımlı güvenlik kuralları Bazaarʼın "
-#~ "Flatpak sürümünden <b>uygulama kurmayı olanaksızlaştıracak</b> biçimde "
-#~ "değiştirilmiştir. Lütfen şimdilik apt paketini kullanın. Şununla kurun:\n"
-#~ "\n"
-#~ "<tt>sudo apt install bazaar</tt>\n"
-#~ "\n"
-#~ "Ardından bu Flatpak sürümünü şununla kaldırabilirsiniz:\n"
-#~ "\n"
-#~ "<tt>flatpak uninstall io.github.kolunmi.Bazaar</tt>"
-
-#~ msgid "Continue Anyway"
-#~ msgstr "Yine De Sürdür"
-
-#~ msgid "Inspector Menu"
-#~ msgstr "İnceleyiciyi Menüsü"
-
-#~ msgid "Open Screenshot Viewer"
-#~ msgstr "Ekran Görüntüsü Görüntüleyiciyi Aç"
