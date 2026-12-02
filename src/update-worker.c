@@ -148,6 +148,7 @@ run_update_worker (int   argc,
 
   now = g_date_time_new_now_local ();
   g_settings_set_int64 (settings, "last-update-check", g_date_time_to_unix (now));
+  g_settings_set_int64 (settings, "last-auto-update", g_date_time_to_unix (now));
 
   if (history->len == 0)
     {
@@ -180,7 +181,7 @@ due_for_daily_check (GSettings *settings)
   gint      year = 0, month = 0, day = 0;
   GTimeSpan day_interval = 0;
 
-  last_check_unix = g_settings_get_int64 (settings, "last-update-check");
+  last_check_unix = g_settings_get_int64 (settings, "last-auto-update");
   hour_offset     = g_settings_get_int (settings, "update-check-hour-offset");
 
   if (hour_offset < 0)
