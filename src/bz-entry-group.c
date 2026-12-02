@@ -1914,6 +1914,9 @@ bz_entry_group_deserialize (BzEntryGroup *self,
           g_autoptr (GVariantIter) ids_iter = NULL;
           const char *uid                   = NULL;
 
+          if (!g_variant_is_of_type (value, G_VARIANT_TYPE_STRING_ARRAY))
+            return FALSE;
+
           ids_iter = g_variant_iter_new (value);
           while (g_variant_iter_next (ids_iter, "&s", &uid))
             gtk_string_list_append (self->unique_ids, uid);
@@ -1922,6 +1925,9 @@ bz_entry_group_deserialize (BzEntryGroup *self,
         {
           g_autoptr (GVariantIter) iv_iter = NULL;
           const char *iv                   = NULL;
+
+          if (!g_variant_is_of_type (value, G_VARIANT_TYPE_STRING_ARRAY))
+            return FALSE;
 
           iv_iter = g_variant_iter_new (value);
           while (g_variant_iter_next (iv_iter, "&s", &iv))
@@ -1932,6 +1938,9 @@ bz_entry_group_deserialize (BzEntryGroup *self,
           g_autoptr (GVariantIter) sf_iter = NULL;
           gint32 flags                     = 0;
 
+          if (!g_variant_is_of_type (value, G_VARIANT_TYPE ("ai")))
+            return FALSE;
+
           sf_iter = g_variant_iter_new (value);
           while (g_variant_iter_next (sf_iter, "i", &flags))
             g_array_append_val (self->state_flags, flags);
@@ -1941,6 +1950,9 @@ bz_entry_group_deserialize (BzEntryGroup *self,
           g_autoptr (GVariantIter) addon_iter = NULL;
           const char *addon_id                = NULL;
 
+          if (!g_variant_is_of_type (value, G_VARIANT_TYPE_STRING_ARRAY))
+            return FALSE;
+
           addon_iter = g_variant_iter_new (value);
           while (g_variant_iter_next (addon_iter, "&s", &addon_id))
             bz_entry_group_append_addon_group_id (self, addon_id);
@@ -1948,6 +1960,12 @@ bz_entry_group_deserialize (BzEntryGroup *self,
       else if (g_strcmp0 (key, "mini-icon") == 0)
         self->mini_icon = g_icon_deserialize (value);
     }
+
+  if (g_list_model_get_n_items (G_LIST_MODEL (self->unique_ids)) !=
+          g_list_model_get_n_items (G_LIST_MODEL (self->installed_versions)) ||
+      g_list_model_get_n_items (G_LIST_MODEL (self->unique_ids)) !=
+          self->state_flags->len)
+    return FALSE;
 
   if (self->id != NULL)
     self->read_only = g_strcmp0 (
