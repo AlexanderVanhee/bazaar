@@ -782,6 +782,8 @@ parse_object (BzYamlParser  *self,
       g_autofree char *property = NULL;
       GParamSpec      *spec     = NULL;
 
+      value = NULL;
+
       NEXT_EVENT ();
 
       if (event->type == YAML_MAPPING_END_EVENT)
@@ -840,6 +842,8 @@ parse_object (BzYamlParser  *self,
                   yaml_event_delete (event);
                   return FALSE;
                 }
+
+              destroy_gvalue (value);
             }
           else
             {
