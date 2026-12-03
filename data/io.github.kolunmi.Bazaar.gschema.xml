@@ -80,6 +80,11 @@
       <summary>Last Update Check</summary>
       <description>Unix timestamp of the last update check</description>
     </key>
+    <key name="last-auto-update" type="x">
+      <default>0</default>
+      <summary>Last Automatic Update</summary>
+      <description>Unix timestamp of the last successful background update run</description>
+    </key>
     <key name="update-check-hour-offset" type="i">
       <default>-1</default>
       <summary>Update Check Hour Offset</summary>
