@@ -580,7 +580,10 @@ parse (BzYamlParser   *self,
                   copy_gvalue_alloc (value));
           }
 
-        g_hash_table_replace (output, join_path_stack (path_stack), value);
+        g_hash_table_replace (
+            output,
+            join_path_stack (path_stack),
+            g_steal_pointer (&value));
       }
       break;
     case KIND_OBJECT:
@@ -608,7 +611,10 @@ parse (BzYamlParser   *self,
             g_value_set_object (value, object);
           }
 
-        g_hash_table_replace (output, join_path_stack (path_stack), value);
+        g_hash_table_replace (
+            output,
+            join_path_stack (path_stack),
+            g_steal_pointer (&value));
       }
       break;
     case KIND_LIST:
@@ -671,7 +677,10 @@ parse (BzYamlParser   *self,
                   copy_gvalue_alloc (value));
           }
 
-        g_hash_table_replace (output, join_path_stack (path_stack), value);
+        g_hash_table_replace (
+            output,
+            join_path_stack (path_stack),
+            g_steal_pointer (&value));
       }
       break;
     case KIND_MAPPINGS:
@@ -840,6 +849,8 @@ parse_object (BzYamlParser  *self,
                   yaml_event_delete (event);
                   return FALSE;
                 }
+
+              g_clear_pointer (&value, destroy_gvalue);
             }
           else
             {
@@ -905,7 +916,7 @@ parse_object (BzYamlParser  *self,
                   g_hash_table_replace (
                       anchors,
                       g_steal_pointer (&anchor),
-                      value);
+                      g_steal_pointer (&value));
                 }
             }
 
@@ -943,7 +954,7 @@ parse_object (BzYamlParser  *self,
           if (value != NULL)
             {
               g_object_set_property (object, property, value);
-              destroy_gvalue (value);
+              g_clear_pointer (&value, destroy_gvalue);
             }
           else
             {
@@ -984,7 +995,7 @@ parse_object (BzYamlParser  *self,
                   g_hash_table_replace (
                       anchors,
                       g_steal_pointer (&anchor),
-                      value);
+                      g_steal_pointer (&value));
                 }
 
               g_object_set (object, property, enum_value->value, NULL);
@@ -1000,7 +1011,7 @@ parse_object (BzYamlParser  *self,
           if (value != NULL)
             {
               g_object_set_property (object, property, value);
-              destroy_gvalue (value);
+              g_clear_pointer (&value, destroy_gvalue);
             }
           else
             {
@@ -1148,7 +1159,7 @@ parse_object (BzYamlParser  *self,
                 g_hash_table_replace (
                     anchors,
                     g_steal_pointer (&anchor),
-                    value);
+                    g_steal_pointer (&value));
             }
         }
     }
@@ -1161,7 +1172,7 @@ parse_object (BzYamlParser  *self,
       g_hash_table_replace (
           anchors,
           g_steal_pointer (&object_anchor),
-          value);
+          g_steal_pointer (&value));
     }
 
   return g_steal_pointer (&object);
