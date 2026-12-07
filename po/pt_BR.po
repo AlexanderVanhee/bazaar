@@ -11,8 +11,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bazaar\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/bazaar/-/work_items\n"
-"POT-Creation-Date: 2026-11-23 18:56+0000\n"
-"PO-Revision-Date: 2026-11-24 12:01-0300\n"
+"POT-Creation-Date: 2026-12-03 13:59+0000\n"
+"PO-Revision-Date: 2026-12-06 21:09-0300\n"
 "Last-Translator: Álvaro Burns <\n"
 "Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
 "Language: pt_BR\n"
@@ -1151,7 +1151,7 @@ msgstr ""
 "de prosseguir?"
 
 #: src/bz-error-dialog.blp:36 src/bz-safety-dialog.blp:100 src/error.c:69
-#: src/error.c:88 src/update-worker.c:502
+#: src/error.c:88 src/update-worker.c:503
 msgid "Details"
 msgstr "Detalhes"
 
@@ -1307,7 +1307,7 @@ msgstr "Simulação"
 
 #: src/bz-flathub-category.c:120
 msgid "Sports"
-msgstr "Estportes"
+msgstr "Esportes"
 
 #: src/bz-flathub-category.c:121
 msgid "Strategy"
@@ -1920,8 +1920,8 @@ msgstr "Desinstalar Aplicativo"
 msgid "_Remove"
 msgstr "_Remover"
 
-#: src/bz-install-controls.blp:148 src/bz-updates-card.vala:178
-#: src/bz-updates-card.vala:201
+#: src/bz-install-controls.blp:148 src/bz-updates-card.vala:180
+#: src/bz-updates-card.vala:203
 msgid "Update"
 msgstr "Atualizar"
 
@@ -1993,7 +1993,7 @@ msgid "No matches found for \"%s\" in the list of installed apps"
 msgstr ""
 "Nenhum resultado encontrado para \"%s\" na lista de aplicativos instalados"
 
-#: src/bz-library-page.c:197 src/bz-updates-card.vala:51
+#: src/bz-library-page.c:197 src/bz-updates-card.vala:53
 #, c-format
 msgid "%u Available Update"
 msgid_plural "%u Available Updates"
@@ -2374,7 +2374,7 @@ msgstr ""
 "Bazaar precisa rodar em segundo plano para procurar por atualizações de "
 "aplicativos"
 
-#: src/bz-releases-dialog.blp:5 src/bz-updates-card.vala:167
+#: src/bz-releases-dialog.blp:5 src/bz-updates-card.vala:169
 msgid "Version History"
 msgstr "Histórico de Versão"
 
@@ -2650,7 +2650,7 @@ msgstr "Diminuir Zoom"
 msgid "Zoom In"
 msgstr "Aumentar Zoom"
 
-#: src/bz-runtime-updates-entry.vala:30 src/bz-updates-card.vala:199
+#: src/bz-runtime-updates-entry.vala:30 src/bz-updates-card.vala:201
 #, c-format
 msgid "%u Runtime Update"
 msgid_plural "%u Runtime Updates"
@@ -3091,7 +3091,7 @@ msgstr "Sem informação de lançamento"
 msgid "_Update All"
 msgstr "_Atualizar Todos"
 
-#: src/bz-updates-card.vala:159
+#: src/bz-updates-card.vala:161
 msgid "This update requests new permissions"
 msgstr "Esta atualização pede por novas permissões"
 
@@ -3779,32 +3779,32 @@ msgstr "%s Instalado"
 msgid "The app is ready to be used"
 msgstr "O aplicativo está pronto para ser usado"
 
-#: src/update-worker.c:278
+#: src/update-worker.c:279
 msgid "Updates Are Out of Date"
 msgstr "Atualizações estão desatualizadas"
 
-#: src/update-worker.c:279
+#: src/update-worker.c:280
 msgid "Please check for available updates"
 msgstr "Por favor, procure por atualizações disponíveis"
 
-#: src/update-worker.c:542
+#: src/update-worker.c:543
 #, c-format
 msgid "%u App Updated"
 msgid_plural "%u Apps Updated"
 msgstr[0] "%u aplicativo atualizado"
 msgstr[1] "%u aplicativos atualizados"
 
-#: src/update-worker.c:545
+#: src/update-worker.c:546
 #, c-format
 msgid "%s has been updated."
 msgstr "%s foi atualizado."
 
-#: src/update-worker.c:548
+#: src/update-worker.c:549
 #, c-format
 msgid "%s and %s have been updated."
 msgstr "%s e %s foram atualizados."
 
-#: src/update-worker.c:552
+#: src/update-worker.c:553
 #, c-format
 msgid "Includes %s, %s and %s."
 msgstr "Incluídos %s, %s e %s."
