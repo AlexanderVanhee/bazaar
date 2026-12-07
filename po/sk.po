@@ -1,0 +1,3794 @@
+# Slovak translation for bazaar.
+# Copyright (C) 2026 bazaar's COPYRIGHT HOLDER
+# This file is distributed under the same license as the bazaar package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: bazaar main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/bazaar/-/work_items\n"
+"POT-Creation-Date: 2026-12-03 13:59+0000\n"
+"PO-Revision-Date: 2026-12-07 16:19+0100\n"
+"Last-Translator: Jose Riha <jose1711@gmail.com>\n"
+"Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 1 : (n>=2 && n<=4) ? 2 : 0;\n"
+
+#. Translators: Please treat "Bazaar" as a brand name and avoid translating.
+#: data/io.github.kolunmi.Bazaar.desktop.in:3
+#: data/io.github.kolunmi.Bazaar.metainfo.xml.in:8 src/bz-window.blp:55
+#: src/bz-window.blp:192 src/bz-window.c:435 src/bz-window.c:436
+msgid "Bazaar"
+msgstr "Bazaar"
+
+#: data/io.github.kolunmi.Bazaar.desktop.in:4
+msgid "App Store"
+msgstr "Obchod s aplikáciami"
+
+#: data/io.github.kolunmi.Bazaar.desktop.in:5
+msgid "Add, remove or update flatpak software on this computer"
+msgstr ""
+"Pridávajte, odstraňujte alebo aktualizujte softvér vo formáte Flatpak na "
+"tomto počítači"
+
+#: data/io.github.kolunmi.Bazaar.desktop.in:11
+msgid "System;Package;Manager;Discover;Flatpak;Software;App;Store;"
+msgstr ""
+"System;Package;Manager;Discover;Flatpak;Software;App;Store;Systém;Správca;Balík;Balíček;Softvér;Aplikácia;Aplikácie;Obchod;"
+
+#: data/io.github.kolunmi.Bazaar.desktop.in:18
+msgid "New Window"
+msgstr "Nové okno"
+
+#: data/io.github.kolunmi.Bazaar.metainfo.xml.in:9
+msgid "Discover and install apps"
+msgstr "Objavujte a inštalujte aplikácie"
+
+#: data/io.github.kolunmi.Bazaar.metainfo.xml.in:11
+msgid ""
+"A fast and modern app store for Linux with a focus on discovering and "
+"installing Flatpak apps and add-ons, particularly from Flathub."
+msgstr ""
+"Rýchly a moderný obchod s aplikáciami pre Linux so zameraním na objavovanie a"
+" inštaláciu aplikácií a doplnkov Flatpak, najmä z Flathubu."
+
+#: data/io.github.kolunmi.Bazaar.metainfo.xml.in:16
+msgid "Queue multiple installs and keep browsing"
+msgstr "Spustite viacero inštalácií naraz a pokračujte v prehliadaní"
+
+#: data/io.github.kolunmi.Bazaar.metainfo.xml.in:17
+msgid "Easily view app permissions"
+msgstr "Jednoducho si zobrazte oprávnenia aplikácií"
+
+#: data/io.github.kolunmi.Bazaar.metainfo.xml.in:18
+msgid "Sign in to Flathub to view and manage your favorites"
+msgstr "Prihláste sa do Flathubu na zobrazenie a správu obľúbených aplikácií"
+
+#: data/io.github.kolunmi.Bazaar.metainfo.xml.in:19
+msgid "Search apps directly from GNOME Shell"
+msgstr "Vyhľadávajte aplikácie priamo z GNOME Shellu"
+
+#. Translators: Please treat "Bazaar" as a brand name and avoid translating.
+#: data/io.github.kolunmi.Bazaar.metainfo.xml.in:34 src/bz-application.c:897
+msgid "The Bazaar Contributors"
+msgstr "Prispievatelia aplikácie Bazaar"
+
+#: data/io.github.kolunmi.Bazaar.metainfo.xml.in:59
+msgid "The home page displaying Flathub apps"
+msgstr "Domovská stránka zobrazujúca aplikácie z Flathubu"
+
+#: data/io.github.kolunmi.Bazaar.metainfo.xml.in:63
+msgid "App page for Exhibit"
+msgstr "Stránka aplikácie Exhibit"
+
+#: data/io.github.kolunmi.Bazaar.metainfo.xml.in:67
+msgid "Library page"
+msgstr "Stránka knižnice"
+
+#: data/io.github.kolunmi.Bazaar.metainfo.xml.in:71
+msgid "Search page"
+msgstr "Stránka vyhľadávania"
+
+#: data/io.github.kolunmi.Bazaar.metainfo.xml.in:75
+msgid "Category page"
+msgstr "Stránka kategórie"
+
+#: src/bz-addon-tile.blp:62 src/bz-installed-tile.blp:53
+#: src/bz-rich-app-tile.blp:142
+msgid "Stopped Receiving Updates"
+msgstr "Už nedostáva aktualizácie"
+
+#: src/bz-addon-tile.c:168 src/bz-favorites-tile.c:155
+msgctxt "Install Controls"
+msgid "Uninstall"
+msgstr "Odinštalovať"
+
+#: src/bz-addon-tile.c:170 src/bz-bundle-install-dialog.blp:148
+#: src/bz-bundle-install-dialog.blp:162 src/bz-favorites-tile.c:157
+#: src/bz-install-controls.blp:49
+msgctxt "Install Controls"
+msgid "Install"
+msgstr "Inštalovať"
+
+#: src/bz-addons-dialog.blp:7
+msgid "Add-on"
+msgstr "Doplnok"
+
+#: src/bz-addons-dialog.blp:15 src/bz-addons-dialog.blp:22
+#: src/bz-addons-dialog.blp:71 src/bz-installed-tile.blp:93
+msgid "Manage Add-Ons"
+msgstr "Spravovať doplnky"
+
+#: src/bz-addons-dialog.blp:81
+msgid "No Add-Ons Visible"
+msgstr "Žiadne viditeľné doplnky"
+
+#: src/bz-addons-dialog.blp:82
+msgid ""
+"Your current filter preferences are hiding all known add-ons. Try adjusting "
+"them."
+msgstr ""
+"Vaše aktuálne nastavenia filtrov skrývajú všetky známe doplnky. Skúste ich "
+"upraviť."
+
+#: src/bz-addons-dialog.blp:89
+msgid "Add-on Page"
+msgstr "Stránka doplnku"
+
+#: src/bz-addons-dialog.blp:172 src/bz-full-view.blp:266
+#: src/context-tile-callbacks.c:142
+msgid "Download"
+msgstr "Stiahnuť"
+
+#. Translators: As in 'The app is installed'.
+#: src/bz-addons-dialog.blp:187 src/bz-app-tile.c:361 src/bz-full-view.blp:281
+#: src/bz-releases-list.c:203
+msgid "Installed"
+msgstr "Nainštalované"
+
+#: src/bz-addons-dialog.blp:221 src/bz-full-view.blp:405
+msgid "Downloads/Month"
+msgstr "Stiahnutia/mesiac"
+
+#: src/bz-addons-dialog.blp:247 src/bz-full-view.blp:438
+msgid "Stopped Receiving Core Updates"
+msgstr "Už nedostáva základné aktualizácie"
+
+#: src/bz-addons-dialog.blp:261
+msgid ""
+"This add-on uses a runtime that no longer receives updates or security fixes."
+" It may become unsafe to use."
+msgstr ""
+"Tento doplnok používa prostredie, ktoré už nedostáva aktualizácie ani "
+"bezpečnostné opravy. Jeho používanie sa môže stať nebezpečným."
+
+#: src/bz-addons-dialog.blp:344 src/bz-full-view.blp:599
+msgid "Other Sources"
+msgstr "Ďalšie zdroje"
+
+#: src/bz-addons-dialog.c:331
+#, c-format
+msgid "Add-on for %s"
+msgstr "Doplnok pre %s"
+
+#: src/bz-addons-dialog.c:345 src/bz-full-view.c:608
+msgid "Show Less"
+msgstr "Zobraziť menej"
+
+#: src/bz-addons-dialog.c:345 src/bz-full-view.c:608 src/bz-section-view.blp:72
+msgid "Show More"
+msgstr "Zobraziť viac"
+
+#: src/bz-addons-dialog.c:395
+msgid "Download Stats"
+msgstr "Štatistiky sťahovania"
+
+#: src/bz-age-rating-dialog.blp:7 src/bz-age-rating-dialog.blp:31
+#: src/bz-age-rating-dialog.c:737 src/context-tile-callbacks.c:194
+#: src/context-tile-callbacks.c:201
+msgid "Age Rating"
+msgstr "Vekové hodnotenie"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:88
+msgid "Cartoon Violence"
+msgstr "Kreslené násilie"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:90
+msgid "No information regarding cartoon violence"
+msgstr "Žiadne informácie o kreslenom násilí"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:94
+msgid "Fantasy Violence"
+msgstr "Fantasy násilie"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:96
+msgid "No information regarding fantasy violence"
+msgstr "Žiadne informácie o fantasy násilí"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:100
+msgid "Realistic Violence"
+msgstr "Realistické násilie"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:102
+msgid "No information regarding realistic violence"
+msgstr "Žiadne informácie o realistickom násilí"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:106
+msgid "Violence Depicting Bloodshed"
+msgstr "Násilie zobrazujúce krviprelievanie"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:108
+msgid "No information regarding bloodshed"
+msgstr "Žiadne informácie o krviprelievaní"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:112
+msgid "Sexual Violence"
+msgstr "Sexuálne násilie"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:114
+msgid "No information regarding sexual violence"
+msgstr "Žiadne informácie o sexuálnom násilí"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:118
+msgid "Alcohol"
+msgstr "Alkohol"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:120
+msgid "No information regarding references to alcohol"
+msgstr "Žiadne informácie o zmienkach o alkohole"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:124
+msgid "Narcotics"
+msgstr "Narkotiká"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:126
+msgid "No information regarding references to illicit drugs"
+msgstr "Žiadne informácie o zmienkach o nelegálnych drogách"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:130
+msgid "Tobacco"
+msgstr "Tabak"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:132
+msgid "No information regarding references to tobacco products"
+msgstr "Žiadne informácie o zmienkach o tabakových výrobkoch"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:136 src/bz-age-rating-dialog.c:475
+msgid "Nudity"
+msgstr "Nahota"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:138
+msgid "No information regarding nudity of any sort"
+msgstr "Žiadne informácie o akomkoľvek druhu nahoty"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:142
+msgid "Sexual Themes"
+msgstr "Sexuálne témy"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:144
+msgid "No information regarding references to or depictions of sexual nature"
+msgstr "Žiadne informácie o zmienkach alebo zobrazeniach sexuálnej povahy"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:148
+msgid "Profanity"
+msgstr "Vulgarizmy"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:150
+msgid "No information regarding profanity of any kind"
+msgstr "Žiadne informácie o akomkoľvek druhu vulgarizmov"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:154
+msgid "Inappropriate Humor"
+msgstr "Nevhodný humor"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:156
+msgid "No information regarding inappropriate humor"
+msgstr "Žiadne informácie o nevhodnom humore"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:160
+msgid "Discrimination"
+msgstr "Diskriminácia"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:162
+msgid "No information regarding discriminatory language of any kind"
+msgstr "Žiadne informácie o akomkoľvek druhu diskriminačného jazyka"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:166
+msgid "Advertising"
+msgstr "Reklama"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:168
+msgid "No information regarding advertising of any kind"
+msgstr "Žiadne informácie o akomkoľvek druhu reklamy"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:172
+msgid "Gambling"
+msgstr "Hazardné hry"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:174
+msgid "No information regarding gambling of any kind"
+msgstr "Žiadne informácie o akomkoľvek druhu hazardných hier"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:178
+msgid "Purchasing"
+msgstr "Nakupovanie"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:180
+msgid "No information regarding the ability to spend money"
+msgstr "Žiadne informácie o možnosti míňať peniaze"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:184
+msgid "Chat Between Users"
+msgstr "Konverzácia medzi používateľmi"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:186
+msgid "No information regarding ways to chat with other users"
+msgstr "Žiadne informácie o spôsoboch konverzácie s inými používateľmi"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:190
+msgid "Audio Chat Between Users"
+msgstr "Hlasová konverzácia medzi používateľmi"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:192
+msgid "No information regarding ways to talk with other users"
+msgstr "Žiadne informácie o spôsoboch hovorenia s inými používateľmi"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:196
+msgid "Contact Details"
+msgstr "Kontaktné údaje"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:198
+msgid ""
+"No information regarding sharing of social network usernames or email "
+"addresses"
+msgstr ""
+"Žiadne informácie o zdieľaní používateľských mien zo sociálnych sietí alebo "
+"e-mailových adries"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:202
+msgid "Identifying Information"
+msgstr "Identifikačné údaje"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:204
+msgid "No information regarding sharing of user information with third parties"
+msgstr "Žiadne informácie o zdieľaní údajov o používateľoch s tretími stranami"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:208
+msgid "Location Sharing"
+msgstr "Zdieľanie polohy"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:210
+msgid "No information regarding sharing of physical location with other users"
+msgstr "Žiadne informácie o zdieľaní fyzickej polohy s inými používateľmi"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:214
+msgid "Prostitution"
+msgstr "Prostitúcia"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:216
+msgid "No information regarding references to prostitution"
+msgstr "Žiadne informácie o zmienkach o prostitúcii"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:220
+msgid "Adultery"
+msgstr "Cudzoložstvo"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:222
+msgid "No information regarding references to adultery"
+msgstr "Žiadne informácie o zmienkach o cudzoložstve"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:226
+msgid "Sexualized Characters"
+msgstr "Sexualizované postavy"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:228
+msgid "No information regarding sexualized characters"
+msgstr "Žiadne informácie o sexualizovaných postavách"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:232
+msgid "Desecration"
+msgstr "Znesvätenie"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:234
+msgid "No information regarding references to desecration"
+msgstr "Žiadne informácie o zmienkach o znesvätení"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:238
+msgid "Human Remains"
+msgstr "Ľudské pozostatky"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:240
+msgid "No information regarding visible dead human remains"
+msgstr "Žiadne informácie o viditeľných pozostatkoch mŕtvych ľudí"
+
+#. TRANSLATORS: content rating title, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:244
+msgid "Slavery"
+msgstr "Otroctvo"
+
+#. TRANSLATORS: content rating description, see https://hughsie.github.io/oars/
+#: src/bz-age-rating-dialog.c:246
+msgid "No information regarding references to slavery"
+msgstr "Žiadne informácie o zmienkach o otroctve"
+
+#: src/bz-age-rating-dialog.c:424
+msgid "Does not include references to drugs"
+msgstr "Neobsahuje zmienky o drogách"
+
+#: src/bz-age-rating-dialog.c:426
+msgid ""
+"Does not include swearing, profanity, and other kinds of strong language"
+msgstr "Neobsahuje nadávky, vulgarizmy ani iné hrubé výrazy"
+
+#: src/bz-age-rating-dialog.c:428
+msgid "Does not include ads or monetary transactions"
+msgstr "Neobsahuje reklamy ani peňažné transakcie"
+
+#: src/bz-age-rating-dialog.c:430
+msgid "Does not include sex or nudity"
+msgstr "Neobsahuje sex ani nahotu"
+
+#: src/bz-age-rating-dialog.c:432
+msgid "Does not include uncontrolled chat functionality"
+msgstr "Neobsahuje nekontrolovanú konverzáciu"
+
+#: src/bz-age-rating-dialog.c:434
+msgid "Does not include violence"
+msgstr "Neobsahuje násilie"
+
+#: src/bz-age-rating-dialog.c:469
+msgid "Drugs"
+msgstr "Drogy"
+
+#: src/bz-age-rating-dialog.c:471
+msgid "Strong Language"
+msgstr "Hrubé výrazy"
+
+#: src/bz-age-rating-dialog.c:473
+msgid "Money"
+msgstr "Peniaze"
+
+#: src/bz-age-rating-dialog.c:477
+msgid "Social"
+msgstr "Komunikácia"
+
+#: src/bz-age-rating-dialog.c:479
+msgid "Violence"
+msgstr "Násilie"
+
+#. Translators: Age rating format, e.g. "12+" for ages 12 and up
+#: src/bz-age-rating-dialog.c:686 src/context-tile-callbacks.c:184
+#, c-format
+msgid "%d+"
+msgstr "%d+"
+
+#: src/bz-age-rating-dialog.c:712
+msgctxt "Age rating"
+msgid "All"
+msgstr "Všetky"
+
+#: src/bz-age-rating-dialog.c:748
+#, c-format
+msgid "%s has an unknown age rating"
+msgstr "Aplikácia %s má neznáme vekové hodnotenie"
+
+#: src/bz-age-rating-dialog.c:754
+#, c-format
+msgid "%s is suitable for everyone"
+msgstr "Aplikácia %s je vhodná pre všetkých"
+
+#: src/bz-age-rating-dialog.c:757
+#, c-format
+msgid "%s is suitable for young children"
+msgstr "Aplikácia %s je vhodná pre malé deti"
+
+#: src/bz-age-rating-dialog.c:760
+#, c-format
+msgid "%s is suitable for children"
+msgstr "Aplikácia %s je vhodná pre deti"
+
+#: src/bz-age-rating-dialog.c:763
+#, c-format
+msgid "%s is suitable for teenagers"
+msgstr "Aplikácia %s je vhodná pre dospievajúcich"
+
+#: src/bz-age-rating-dialog.c:766
+#, c-format
+msgid "%s is suitable for adults"
+msgstr "Aplikácia %s je vhodná pre dospelých"
+
+#: src/bz-age-rating-dialog.c:769
+#, c-format
+msgid "%s is suitable for %s"
+msgstr "Aplikácia %s je vhodná pre %s"
+
+#: src/bz-age-rating-dialog.c:868
+#, c-format
+msgid "%s • %s"
+msgstr "%s • %s"
+
+#: src/bz-app-permissions.vala:54
+#, c-format
+msgid "System folder %s"
+msgstr "Systémový priečinok %s"
+
+#: src/bz-app-permissions.vala:56
+#, c-format
+msgid "Home subfolder %s"
+msgstr "Podpriečinok %s v domovskom priečinku"
+
+#: src/bz-app-permissions.vala:58
+msgid "Host system folders"
+msgstr "Priečinky hostiteľského systému"
+
+#: src/bz-app-permissions.vala:60
+msgid "Host system configuration from /etc"
+msgstr "Konfigurácia hostiteľského systému z /etc"
+
+#: src/bz-app-permissions.vala:62
+msgid "Desktop folder"
+msgstr "Priečinok plochy"
+
+#: src/bz-app-permissions.vala:62
+#, c-format
+msgid "Desktop subfolder %s"
+msgstr "Podpriečinok %s v priečinku plochy"
+
+#: src/bz-app-permissions.vala:64
+msgid "Documents folder"
+msgstr "Priečinok dokumentov"
+
+#: src/bz-app-permissions.vala:64
+#, c-format
+msgid "Documents subfolder %s"
+msgstr "Podpriečinok %s v priečinku dokumentov"
+
+#: src/bz-app-permissions.vala:66
+msgid "Music folder"
+msgstr "Priečinok hudby"
+
+#: src/bz-app-permissions.vala:66
+#, c-format
+msgid "Music subfolder %s"
+msgstr "Podpriečinok %s v priečinku hudby"
+
+#: src/bz-app-permissions.vala:68
+msgid "Pictures folder"
+msgstr "Priečinok obrázkov"
+
+#: src/bz-app-permissions.vala:68
+#, c-format
+msgid "Pictures subfolder %s"
+msgstr "Podpriečinok %s v priečinku obrázkov"
+
+#: src/bz-app-permissions.vala:70
+msgid "Public Share folder"
+msgstr "Priečinok verejne zdieľaných"
+
+#: src/bz-app-permissions.vala:70
+#, c-format
+msgid "Public Share subfolder %s"
+msgstr "Podpriečinok %s v priečinku verejne zdieľaných"
+
+#: src/bz-app-permissions.vala:72
+msgid "Videos folder"
+msgstr "Priečinok videí"
+
+#: src/bz-app-permissions.vala:72
+#, c-format
+msgid "Videos subfolder %s"
+msgstr "Podpriečinok %s v priečinku videí"
+
+#: src/bz-app-permissions.vala:74
+msgid "Templates folder"
+msgstr "Priečinok šablón"
+
+#: src/bz-app-permissions.vala:74
+#, c-format
+msgid "Templates subfolder %s"
+msgstr "Podpriečinok %s v priečinku šablón"
+
+#: src/bz-app-permissions.vala:76
+msgid "User cache folder"
+msgstr "Priečinok používateľskej vyrovnávacej pamäte"
+
+#: src/bz-app-permissions.vala:76
+#, c-format
+msgid "User cache subfolder %s"
+msgstr "Podpriečinok %s v priečinku používateľskej vyrovnávacej pamäte"
+
+#: src/bz-app-permissions.vala:78
+msgid "User configuration folder"
+msgstr "Priečinok používateľskej konfigurácie"
+
+#: src/bz-app-permissions.vala:78
+#, c-format
+msgid "User configuration subfolder %s"
+msgstr "Podpriečinok %s v priečinku používateľskej konfigurácie"
+
+#: src/bz-app-permissions.vala:80
+msgid "User data folder"
+msgstr "Priečinok používateľských údajov"
+
+#: src/bz-app-permissions.vala:80
+#, c-format
+msgid "User data subfolder %s"
+msgstr "Podpriečinok %s v priečinku používateľských údajov"
+
+#: src/bz-app-permissions.vala:82
+msgid "User runtime folder"
+msgstr "Používateľský priečinok pre beh aplikácií"
+
+#: src/bz-app-permissions.vala:82
+#, c-format
+msgid "User runtime subfolder %s"
+msgstr "Podpriečinok %s v používateľskom priečinku pre beh aplikácií"
+
+#: src/bz-app-permissions.vala:84
+#, c-format
+msgid "Filesystem access to %s"
+msgstr "Prístup k systému súborov v %s"
+
+#: src/bz-app-permissions.vala:86
+msgid "Unknown filesystem path"
+msgstr "Neznáma cesta v systéme súborov"
+
+#: src/bz-app-size-dialog.blp:30 src/bz-app-size-dialog.blp:71
+msgid "Download Size"
+msgstr "Veľkosť na stiahnutie"
+
+#: src/bz-app-size-dialog.blp:40 src/bz-app-size-dialog.blp:99
+msgid "Installed Size"
+msgstr "Veľkosť po inštalácii"
+
+#: src/bz-app-size-dialog.blp:72
+msgid "Amount to download from the internet"
+msgstr "Množstvo údajov na stiahnutie z internetu"
+
+#: src/bz-app-size-dialog.blp:100
+msgid "Size on Disk"
+msgstr "Veľkosť na disku"
+
+#: src/bz-app-size-dialog.blp:202
+msgid "Open user data folder"
+msgstr "Otvoriť priečinok používateľských údajov"
+
+#: src/bz-app-size-dialog.blp:212
+msgid "Your User Data"
+msgstr "Vaše používateľské údaje"
+
+#: src/bz-app-size-dialog.blp:213
+msgid "Caches, settings, and other app data"
+msgstr "Vyrovnávacie pamäte, nastavenia a ďalšie údaje aplikácie"
+
+#: src/bz-app-size-dialog.blp:233
+msgid "Cache"
+msgstr "Vyrovnávacia pamäť"
+
+#: src/bz-app-size-dialog.blp:234
+msgid "Temporary cached data"
+msgstr "Dočasné údaje vo vyrovnávacej pamäti"
+
+#: src/bz-app-size-dialog.blp:246
+msgid "Clear Cache"
+msgstr "Vymazať vyrovnávaciu pamäť"
+
+#: src/bz-app-size-dialog.c:99
+msgid "Installed Runtime Size"
+msgstr "Veľkosť nainštalovaného prostredia"
+
+#: src/bz-app-size-dialog.c:99
+msgid "Runtime Download Size"
+msgstr "Veľkosť prostredia na stiahnutie"
+
+#: src/bz-app-size-dialog.c:111 src/bz-bundle-install-dialog.c:182
+#: src/context-tile-callbacks.c:104 src/context-tile-callbacks.c:401
+#: src/context-tile-callbacks.c:423
+msgid "N/A"
+msgstr "Nedostupné"
+
+#: src/bz-app-size-dialog.c:195 src/bz-app-size-dialog.c:208
+msgid "Storage"
+msgstr "Úložisko"
+
+#: src/bz-app-tile.blp:55 src/bz-developer-badge.c:98
+#: src/bz-rich-app-tile.blp:106 src/bz-rich-app-tile.c:448
+msgid "Verified"
+msgstr "Overené"
+
+#. Translators: Put one translator per line, in the form NAME <EMAIL>, YEAR1,
+#. YEAR2
+#: src/bz-application.c:900
+msgid "translator-credits"
+msgstr "Jose Riha <jose1711@gmail.com>, 2026."
+
+#: src/bz-application.c:910
+msgid "Special Thanks"
+msgstr "Osobitné poďakovanie"
+
+#: src/bz-application.c:980
+msgid "Logged Out Successfully!"
+msgstr "Odhlásenie prebehlo úspešne!"
+
+#: src/bz-application.c:1153
+msgid "Performing setup…"
+msgstr "Vykonáva sa nastavenie…"
+
+#: src/bz-application.c:1195
+msgid "Set Up Flathub?"
+msgstr "Nastaviť Flathub?"
+
+#: src/bz-application.c:1198
+msgid ""
+"Flathub is not set up on this system. You will not be able to browse and install applications in Bazaar if its unavailable.\n"
+"\n"
+"You can still use Bazaar to browse and remove already installed apps."
+msgstr ""
+"Flathub nie je v tomto systéme nastavený. Ak nebude dostupný, nebudete môcť v aplikácii Bazaar prehliadať a inštalovať aplikácie.\n"
+"\n"
+"Aplikáciu Bazaar budete môcť naďalej používať na prehliadanie a odstraňovanie už nainštalovaných aplikácií."
+
+#: src/bz-application.c:1203
+msgid "Later"
+msgstr "Neskôr"
+
+#: src/bz-application.c:1204
+msgid "Set Up Flathub"
+msgstr "Nastaviť Flathub"
+
+#: src/bz-application.c:1844
+msgid "A backend error occurred"
+msgstr "Vyskytla sa chyba backendu"
+
+#: src/bz-application.c:2051 src/bz-application.c:4506
+msgid "Refreshing…"
+msgstr "Obnovuje sa…"
+
+#: src/bz-application.c:2217
+#, c-format
+msgid "Loading %d apps…"
+msgstr "Načítavajú sa aplikácie (%d)…"
+
+#: src/bz-application.c:2278 src/bz-application.c:2355
+msgid "Failed to open file"
+msgstr "Zlyhalo otvorenie súboru"
+
+#: src/bz-application.c:2369
+msgid "Failed to load metainfo"
+msgstr "Zlyhalo načítanie metainformácií"
+
+#: src/bz-application.c:2495
+msgid "An initialization error occurred"
+msgstr "Vyskytla sa chyba pri inicializácii"
+
+#: src/bz-application.c:2936
+msgid "Checking for updates…"
+msgstr "Kontrolujú sa aktualizácie…"
+
+#: src/bz-application.c:3051
+msgid "Failed to check for updates"
+msgstr "Zlyhala kontrola aktualizácií"
+
+#: src/bz-application.c:4275
+msgid "Could not find app"
+msgstr "Nepodarilo sa nájsť aplikáciu"
+
+#: src/bz-application.c:4501
+#, c-format
+msgid "Loading %d app…"
+msgid_plural "Loading %d apps…"
+msgstr[0] "Načítava sa %d aplikácií…"
+msgstr[1] "Načítava sa %d aplikácia…"
+msgstr[2] "Načítavajú sa %d aplikácie…"
+
+#: src/bz-application.c:4508
+msgid "Writing to cache…"
+msgstr "Zapisuje sa do vyrovnávacej pamäte…"
+
+#: src/bz-application.c:4542
+msgid "Removing remote…"
+msgstr "Odstraňuje sa vzdialený repozitár…"
+
+#: src/bz-application.c:4559
+msgid "Could not remove remote"
+msgstr "Nepodarilo sa odstrániť vzdialený repozitár"
+
+#: src/bz-apps-page.blp:97 src/bz-full-view.c:214
+msgid "Show All"
+msgstr "Zobraziť všetko"
+
+#: src/bz-apps-page.c:214
+#, c-format
+msgid "All \"%s\""
+msgstr "Všetko z kategórie „%s“"
+
+#: src/bz-apps-page.c:462 src/bz-subcategory-list.c:88
+#, c-format
+msgid "%d Applications"
+msgstr "Aplikácie: %d"
+
+#: src/bz-article.blp:86
+msgid "Failed to Load Article"
+msgstr "Zlyhalo načítanie článku"
+
+#: src/bz-bulk-install-dialog.c:88
+msgid "All apps are already installed"
+msgstr "Všetky aplikácie sú už nainštalované"
+
+#: src/bz-bulk-install-dialog.c:90
+msgid "_OK"
+msgstr "_OK"
+
+#: src/bz-bulk-install-dialog.c:106
+#, c-format
+msgid "Install %u App?"
+msgid_plural "Install %u Apps?"
+msgstr[0] "Nainštalovať %u aplikácií?"
+msgstr[1] "Nainštalovať %u aplikáciu?"
+msgstr[2] "Nainštalovať %u aplikácie?"
+
+#: src/bz-bulk-install-dialog.c:114
+msgid ""
+"The following will be installed. Additional shared components may also be "
+"installed"
+msgstr ""
+"Nainštalujú sa nasledujúce položky. Môžu sa nainštalovať aj ďalšie zdieľané "
+"súčasti"
+
+#: src/bz-bulk-install-dialog.c:115
+#, c-format
+msgid "%d addons will be installed."
+msgstr "Počet doplnkov, ktoré sa nainštalujú: %d."
+
+#: src/bz-bulk-install-dialog.c:116
+msgid "Additionally, addons will be installed."
+msgstr "Okrem toho sa nainštalujú doplnky."
+
+#: src/bz-bulk-install-dialog.c:117 src/bz-remotes-dialog.vala:179
+#: src/bz-transaction-dialog.c:199 src/bz-transaction-dialog.c:244
+msgid "_Cancel"
+msgstr "_Zrušiť"
+
+#: src/bz-bulk-install-dialog.c:118
+msgid "_Install All"
+msgstr "_Inštalovať všetko"
+
+#: src/bz-bundle-install-dialog.blp:20 src/bz-bundle-install-dialog.blp:26
+msgid "Bundle Installation"
+msgstr "Inštalácia balíka"
+
+#: src/bz-bundle-install-dialog.blp:198
+msgid "Additional dependencies may take extra space"
+msgstr "Ďalšie závislosti môžu zabrať dodatočné miesto"
+
+#: src/bz-bundle-install-dialog.blp:232
+msgid ""
+"Installing this app may require adding a new software source. Other apps from this source will show up in Bazaar.\n"
+"\n"
+"Only add this source if you're sure you trust it."
+msgstr ""
+"Inštalácia tejto aplikácie môže vyžadovať pridanie nového zdroja softvéru. Ďalšie aplikácie z tohto zdroja sa zobrazia v aplikácii Bazaar.\n"
+"\n"
+"Tento zdroj pridajte, iba ak mu skutočne dôverujete."
+
+#: src/bz-bundle-install-dialog.blp:414
+msgid "Successfully Installed!"
+msgstr "Úspešne nainštalované!"
+
+#. TRANSLATORS: Button to launch an installed app
+#: src/bz-bundle-install-dialog.blp:440 src/bz-bundle-install-dialog.blp:526
+#: src/bz-rich-app-tile.blp:199 src/bz-transaction-tile.blp:328
+msgid "Open"
+msgstr "Otvoriť"
+
+#: src/bz-bundle-install-dialog.blp:450 src/bz-bundle-install-dialog.blp:536
+msgid "Show App Details"
+msgstr "Zobraziť podrobnosti o aplikácii"
+
+#: src/bz-bundle-install-dialog.blp:501
+msgid "Already Installed"
+msgstr "Už nainštalované"
+
+#: src/bz-bundle-install-dialog.blp:548
+msgid "Installation Failed"
+msgstr "Inštalácia zlyhala"
+
+#: src/bz-bundle-install-dialog.c:165
+msgid "Unknown install size"
+msgstr "Neznáma veľkosť inštalácie"
+
+#: src/bz-bundle-install-dialog.c:168
+#, c-format
+msgid "About %s to install"
+msgstr "Na inštaláciu približne %s"
+
+#: src/bz-bundle-install-dialog.c:211
+msgid "No special permissions"
+msgstr "Žiadne špeciálne oprávnenia"
+
+#: src/bz-cosmic-place-applet-dialog.vala:25
+msgid "Place Applet"
+msgstr "Umiestniť applet"
+
+#: src/bz-cosmic-place-applet-dialog.vala:26
+msgid "Choose where to add this applet."
+msgstr "Vyberte, kam pridať tento applet."
+
+#: src/bz-cosmic-place-applet-dialog.vala:29 src/bz-entry-group-util.c:80
+#: src/bz-rich-app-tile.blp:231
+msgid "Cancel"
+msgstr "Zrušiť"
+
+#: src/bz-cosmic-place-applet-dialog.vala:30
+msgid "Panel"
+msgstr "Panel"
+
+#: src/bz-cosmic-place-applet-dialog.vala:31
+msgid "Dock"
+msgstr "Dok"
+
+#: src/bz-curated-view.blp:27
+msgid "No Curation"
+msgstr "Žiadne vybrané aplikácie"
+
+#: src/bz-curated-view.blp:29
+msgid ""
+"There is no curation information provided on this system. You can still "
+"browse apps on Flathub"
+msgstr ""
+"V tomto systéme nie sú dostupné žiadne informácie o vybraných aplikáciách. "
+"Aplikácie však stále môžete prehliadať na Flathube"
+
+#: src/bz-curated-view.blp:33
+msgid "Browse Flathub"
+msgstr "Prehliadať Flathub"
+
+#: src/bz-curated-view.blp:49
+msgid "Offline"
+msgstr "Offline"
+
+#. TRANSLATORS: accessible description of the installs graph, like "14 May to
+#. 31 Oct, highest on 30 Oct with 4,600"
+#: src/bz-data-graph.vala:44
+#, c-format
+msgid "%s to %s, highest on %s with %s"
+msgstr "%s až %s, najviac %s s počtom %s"
+
+#. Translators: K is the suffix for thousands
+#: src/bz-data-graph.vala:243 src/context-tile-callbacks.c:82
+#, c-format
+msgid "%.*fK"
+msgstr "%.*f tis."
+
+#. TRANSLATORS: label prefix shown in graph tooltips, for example: "Installs:
+#. 42"
+#: src/bz-data-graph.vala:481
+msgid "Installs:"
+msgstr "Inštalácie:"
+
+#: src/bz-developer-badge.c:94 src/bz-developer-badge.c:98
+msgid "Not Verified"
+msgstr "Neoverené"
+
+#: src/bz-developer-badge.c:213
+msgid "Developer information not available."
+msgstr "Informácie o vývojárovi nie sú dostupné."
+
+#: src/bz-developer-badge.c:219 src/bz-developer-badge.c:233
+#, c-format
+msgid ""
+"The ownership of the %s app ID has not been verified and it may be a "
+"community package."
+msgstr ""
+"Vlastníctvo ID aplikácie %s nebolo overené a môže ísť o komunitný balík."
+
+#: src/bz-developer-badge.c:237
+#, c-format
+msgid ""
+"The ownership of the %s app ID has been manually verified by the Flathub "
+"team."
+msgstr "Vlastníctvo ID aplikácie %s bolo manuálne overené tímom Flathubu."
+
+#: src/bz-developer-badge.c:253
+#, c-format
+msgid ""
+"The ownership of the %1$s app ID has been verified by <b>%2$s</b> on "
+"<b>%3$s</b>."
+msgstr ""
+"Vlastníctvo ID aplikácie %1$s overil používateľ <b>%2$s</b> (<b>%3$s</b>)."
+
+#: src/bz-developer-badge.c:260
+#, c-format
+msgid "The ownership of the %1$s app ID has been verified using %2$s."
+msgstr "Vlastníctvo ID aplikácie %1$s bolo overené pomocou %2$s."
+
+#: src/bz-developer-badge.c:264
+#, c-format
+msgid "The ownership of the %s app ID has been verified."
+msgstr "Vlastníctvo ID aplikácie %s bolo overené."
+
+#. Translators: A row of the install statistics, for example: Fedora, 28%
+#: src/bz-distro-chart.vala:40
+#, c-format
+msgid "%s, %s"
+msgstr "%s, %s"
+
+#. Translators: Shown for values smaller than 1 percent
+#: src/bz-distro-chart.vala:161
+msgid "<1%"
+msgstr "<1 %"
+
+#. Translators: A percentage, for example: 42%
+#: src/bz-distro-chart.vala:163
+#, c-format
+msgid "%.0f%%"
+msgstr "%.0f %%"
+
+#. Translators: Please treat "Bazaar" as a brand name and avoid translating.
+#: src/bz-donations-dialog.blp:8
+msgid "Bazaar Release"
+msgstr "Vydanie aplikácie Bazaar"
+
+#: src/bz-donations-dialog.blp:77
+msgid "Full Release Notes"
+msgstr "Úplné poznámky k vydaniu"
+
+#: src/bz-donations-dialog.blp:112
+msgid "This release was made possible by users like you!"
+msgstr "Toto vydanie bolo možné vďaka používateľom, ako ste vy!"
+
+#. Translators: Please treat "Bazaar" as a brand name and avoid translating.
+#: src/bz-donations-dialog.blp:122
+msgid ""
+"I love making Bazaar, but I cannot do it alone. Help support further "
+"development by donating on Ko-Fi."
+msgstr ""
+"Tvorba aplikácie Bazaar ma veľmi baví, ale sám to nezvládnem. Podporte ďalší "
+"vývoj darom cez Ko-Fi."
+
+#. Translators: Please treat "Bazaar" as a brand name and avoid translating.
+#: src/bz-donations-dialog.blp:137
+msgid "Donate to Bazaar"
+msgstr "Podporiť Bazaar"
+
+#. Translators: the %s format specifier will be something along the lines of
+#. "0.7.6" etc
+#: src/bz-donations-dialog.c:227
+#, c-format
+msgid "What's New in %s?"
+msgstr "Čo je nové vo verzii %s?"
+
+#. Translators: this is a release date label, like "Released February 9, 2026"
+#: src/bz-donations-dialog.c:243
+msgid "Released %B %-e, %Y"
+msgstr "Vydané %-e. %-m. %Y"
+
+#: src/bz-entry-group-util.c:73
+msgid "Choose an Installation"
+msgstr "Vyberte inštaláciu"
+
+#: src/bz-entry-group-util.c:76
+msgid ""
+"You have multiple versions of this app installed. Which one would you like to"
+" proceed with?"
+msgstr ""
+"Máte nainštalovaných viacero verzií tejto aplikácie. S ktorou chcete "
+"pokračovať?"
+
+#: src/bz-error-dialog.blp:36 src/bz-safety-dialog.blp:100 src/error.c:69
+#: src/error.c:88 src/update-worker.c:503
+msgid "Details"
+msgstr "Podrobnosti"
+
+#. TRANSLATORS: tooltip for a button that copies text to the clipboard
+#: src/bz-error-dialog.blp:48
+msgid "Copy"
+msgstr "Kopírovať"
+
+#: src/bz-error-dialog.c:56 src/bz-screenshot-page.vala:532
+#: src/bz-share-list.vala:58
+msgid "Copied!"
+msgstr "Skopírované!"
+
+#: src/bz-favorite-button.blp:13
+msgid "Favorite Count"
+msgstr "Počet obľúbení"
+
+#: src/bz-favorite-button.c:391
+msgid "Failed to update favorite"
+msgstr "Zlyhala aktualizácia obľúbených"
+
+#: src/bz-favorite-button.c:438
+msgid "Log in with Flathub to manage favorites"
+msgstr "Prihláste sa do Flathubu na správu obľúbených"
+
+#: src/bz-favorite-button.c:444
+msgid "Log In"
+msgstr "Prihlásiť sa"
+
+#: src/bz-favorites-page.blp:5 src/bz-window.blp:327
+msgid "Favorites"
+msgstr "Obľúbené"
+
+#: src/bz-favorites-page.blp:16 src/bz-section-view.blp:87
+msgid "Install All"
+msgstr "Inštalovať všetko"
+
+#: src/bz-favorites-page.blp:46
+msgid "No Favorites"
+msgstr "Žiadne obľúbené"
+
+#: src/bz-favorites-page.blp:47
+msgid "Applications you mark as favorite will appear here"
+msgstr "Aplikácie, ktoré označíte ako obľúbené, sa zobrazia tu"
+
+#: src/bz-favorites-tile.blp:57
+msgid "Support This Application"
+msgstr "Podporiť túto aplikáciu"
+
+#: src/bz-favorites-tile.blp:104
+msgid "Remove From Favorites"
+msgstr "Odstrániť z obľúbených"
+
+#: src/bz-favorites-tile.c:353
+msgid "Failed to remove favorite"
+msgstr "Zlyhalo odstránenie z obľúbených"
+
+#: src/bz-featured-carousel.blp:33
+msgid "Previous"
+msgstr "Predchádzajúce"
+
+#: src/bz-featured-carousel.blp:57
+msgid "Next"
+msgstr "Ďalšie"
+
+#: src/bz-flathub-category.c:95
+msgid "Editing"
+msgstr "Úpravy"
+
+#: src/bz-flathub-category.c:96
+msgid "Midi"
+msgstr "MIDI"
+
+#: src/bz-flathub-category.c:97
+msgid "Mixer"
+msgstr "Mixér"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-flathub-category.c:98 src/bz-search-pill-list.c:77
+msgid "Music"
+msgstr "Hudba"
+
+#: src/bz-flathub-category.c:99
+msgid "Player"
+msgstr "Prehrávač"
+
+#: src/bz-flathub-category.c:100
+msgid "Recorder"
+msgstr "Nahrávač"
+
+#: src/bz-flathub-category.c:101
+msgid "Sequencer"
+msgstr "Sekvencer"
+
+#: src/bz-flathub-category.c:102
+msgid "Tuner"
+msgstr "Ladička"
+
+#: src/bz-flathub-category.c:103
+msgid "TV"
+msgstr "TV"
+
+#: src/bz-flathub-category.c:108
+msgid "Emulation"
+msgstr "Emulácia"
+
+#: src/bz-flathub-category.c:109
+msgid "Action"
+msgstr "Akčné"
+
+#: src/bz-flathub-category.c:110
+msgid "Adventure"
+msgstr "Adventúry"
+
+#: src/bz-flathub-category.c:111
+msgid "Arcade"
+msgstr "Arkádové"
+
+#: src/bz-flathub-category.c:112
+msgid "Blocks"
+msgstr "Kockové"
+
+#: src/bz-flathub-category.c:113
+msgid "Board"
+msgstr "Stolové"
+
+#: src/bz-flathub-category.c:114
+msgid "Card"
+msgstr "Kartové"
+
+#: src/bz-flathub-category.c:115
+msgid "Kids"
+msgstr "Pre deti"
+
+#: src/bz-flathub-category.c:116
+msgid "Logic"
+msgstr "Logické"
+
+#: src/bz-flathub-category.c:117
+msgid "Role Playing"
+msgstr "RPG"
+
+#: src/bz-flathub-category.c:118
+msgid "Shooter"
+msgstr "Strieľačky"
+
+#: src/bz-flathub-category.c:119
+msgid "Simulation"
+msgstr "Simulácie"
+
+#: src/bz-flathub-category.c:120
+msgid "Sports"
+msgstr "Športové"
+
+#: src/bz-flathub-category.c:121
+msgid "Strategy"
+msgstr "Strategické"
+
+#: src/bz-flathub-category.c:126
+msgid "Browsers"
+msgstr "Prehliadače"
+
+#: src/bz-flathub-category.c:127
+msgid "Chat"
+msgstr "Konverzácia"
+
+#: src/bz-flathub-category.c:128
+msgid "Mail"
+msgstr "Pošta"
+
+#: src/bz-flathub-category.c:129
+msgid "File Sharing"
+msgstr "Zdieľanie súborov"
+
+#: src/bz-flathub-category.c:134
+msgid "Audio & Video"
+msgstr "Zvuk a video"
+
+#: src/bz-flathub-category.c:134
+msgid "Media"
+msgstr "Multimédiá"
+
+#: src/bz-flathub-category.c:134
+msgid "More Audio & Video"
+msgstr "Viac zo zvuku a videa"
+
+#: src/bz-flathub-category.c:135
+msgid "Developer Tools"
+msgstr "Nástroje pre vývojárov"
+
+#: src/bz-flathub-category.c:135
+msgid "Develop"
+msgstr "Vývoj"
+
+#: src/bz-flathub-category.c:135
+msgid "More Developer Tools"
+msgstr "Viac nástrojov pre vývojárov"
+
+#: src/bz-flathub-category.c:136
+msgid "Education"
+msgstr "Vzdelávanie"
+
+#: src/bz-flathub-category.c:136
+msgid "Learn"
+msgstr "Učenie"
+
+#: src/bz-flathub-category.c:136
+msgid "More Education"
+msgstr "Viac zo vzdelávania"
+
+#: src/bz-flathub-category.c:137
+msgid "Gaming"
+msgstr "Hranie hier"
+
+#: src/bz-flathub-category.c:137
+msgid "Play"
+msgstr "Hry"
+
+#: src/bz-flathub-category.c:137
+msgid "More Gaming"
+msgstr "Viac z hrania hier"
+
+#: src/bz-flathub-category.c:138
+msgid "Graphics & Photography"
+msgstr "Grafika a fotografia"
+
+#: src/bz-flathub-category.c:138
+msgid "Create"
+msgstr "Tvorba"
+
+#: src/bz-flathub-category.c:138
+msgid "More Graphics & Photography"
+msgstr "Viac z grafiky a fotografie"
+
+#: src/bz-flathub-category.c:139
+msgid "Networking"
+msgstr "Sieť"
+
+#: src/bz-flathub-category.c:139
+msgid "Internet"
+msgstr "Internet"
+
+#: src/bz-flathub-category.c:139
+msgid "More Networking"
+msgstr "Viac zo siete"
+
+#: src/bz-flathub-category.c:140
+msgid "Productivity"
+msgstr "Produktivita"
+
+#: src/bz-flathub-category.c:140
+msgid "Work"
+msgstr "Práca"
+
+#: src/bz-flathub-category.c:140
+msgid "More Productivity"
+msgstr "Viac z produktivity"
+
+#: src/bz-flathub-category.c:141
+msgid "Science"
+msgstr "Veda"
+
+#: src/bz-flathub-category.c:141
+msgid "More Science"
+msgstr "Viac z vedy"
+
+#: src/bz-flathub-category.c:142
+msgid "System"
+msgstr "Systém"
+
+#: src/bz-flathub-category.c:142
+msgid "More System"
+msgstr "Viac zo systému"
+
+#: src/bz-flathub-category.c:143
+msgid "Utilities"
+msgstr "Pomôcky"
+
+#: src/bz-flathub-category.c:143 src/bz-flathub-page.blp:434
+msgid "Tools"
+msgstr "Nástroje"
+
+#: src/bz-flathub-category.c:143
+msgid "More Utilities"
+msgstr "Viac pomôcok"
+
+#: src/bz-flathub-category.c:144 src/bz-flathub-page.blp:106
+#: src/bz-flathub-page.blp:138
+msgid "Trending"
+msgstr "Trendy"
+
+#: src/bz-flathub-category.c:144
+msgid "More Trending"
+msgstr "Viac z trendov"
+
+#: src/bz-flathub-category.c:145 src/bz-flathub-page.blp:112
+#: src/bz-flathub-page.blp:173
+msgid "Popular"
+msgstr "Populárne"
+
+#: src/bz-flathub-category.c:145
+msgid "More Popular"
+msgstr "Viac populárnych"
+
+#: src/bz-flathub-category.c:146 src/bz-flathub-page.blp:161
+msgid "Recently Added"
+msgstr "Nedávno pridané"
+
+#: src/bz-flathub-category.c:146 src/bz-flathub-page.blp:118
+msgid "New"
+msgstr "Nové"
+
+#: src/bz-flathub-category.c:146
+msgid "More New"
+msgstr "Viac nových"
+
+#: src/bz-flathub-category.c:147 src/bz-flathub-page.blp:149
+msgid "Recently Updated"
+msgstr "Nedávno aktualizované"
+
+#: src/bz-flathub-category.c:147 src/bz-flathub-page.blp:124
+msgid "Updated"
+msgstr "Aktualizované"
+
+#: src/bz-flathub-category.c:147
+msgid "More Updated"
+msgstr "Viac aktualizovaných"
+
+#: src/bz-flathub-category.c:148
+msgid "Mobile"
+msgstr "Mobilné"
+
+#: src/bz-flathub-category.c:148
+msgid "More Mobile"
+msgstr "Viac mobilných"
+
+#: src/bz-flathub-category.c:149
+msgid "Adwaita"
+msgstr "Adwaita"
+
+#: src/bz-flathub-category.c:149
+msgid "More Adwaita"
+msgstr "Viac z Adwaita"
+
+#: src/bz-flathub-category.c:150
+msgid "KDE Apps"
+msgstr "Aplikácie KDE"
+
+#: src/bz-flathub-category.c:150
+msgid "More KDE Apps"
+msgstr "Viac aplikácií KDE"
+
+#: src/bz-flathub-category.c:151
+msgid "Made for COSMIC™"
+msgstr "Vytvorené pre COSMIC™"
+
+#: src/bz-flathub-category.c:151
+msgid "For COSMIC™"
+msgstr "Pre COSMIC™"
+
+#: src/bz-flathub-category.c:151
+msgid "More COSMIC Apps"
+msgstr "Viac aplikácií COSMIC"
+
+#: src/bz-flathub-category.c:152 src/bz-flathub-page.blp:416
+msgid "Games"
+msgstr "Hry"
+
+#: src/bz-flathub-category.c:152 src/bz-flathub-page.blp:461
+msgid "More Games"
+msgstr "Viac hier"
+
+#: src/bz-flathub-category.c:153 src/bz-flathub-page.blp:422
+msgid "Emulators"
+msgstr "Emulátory"
+
+#: src/bz-flathub-category.c:153
+msgid "More Emulators"
+msgstr "Viac emulátorov"
+
+#: src/bz-flathub-category.c:154 src/bz-flathub-page.blp:428
+msgid "Launchers"
+msgstr "Spúšťače"
+
+#: src/bz-flathub-category.c:154
+msgid "More Game Launchers"
+msgstr "Viac herných spúšťačov"
+
+#: src/bz-flathub-category.c:155
+msgid "Game Tools"
+msgstr "Herné nástroje"
+
+#: src/bz-flathub-category.c:155
+msgid "More Game Tools"
+msgstr "Viac herných nástrojov"
+
+#: src/bz-flathub-curated-section.vala:41
+msgid "New Year, New Workflows"
+msgstr "Nový rok, nové postupy"
+
+#: src/bz-flathub-curated-section.vala:41
+msgid "Apps to take notes, track tasks, and make plans"
+msgstr "Aplikácie na písanie poznámok, sledovanie úloh a plánovanie"
+
+#: src/bz-flathub-curated-section.vala:42
+msgid "Staff Picks"
+msgstr "Naše tipy"
+
+#: src/bz-flathub-curated-section.vala:42
+msgid "Apps we love right now"
+msgstr "Aplikácie, ktoré si práve teraz obľubujeme"
+
+#: src/bz-flathub-curated-section.vala:43
+msgid "Get Creative"
+msgstr "Buďte kreatívni"
+
+#: src/bz-flathub-curated-section.vala:43
+msgid "Essential apps for drawing, editing photos, and digital design"
+msgstr ""
+"Nevyhnutné aplikácie na kreslenie, úpravu fotografií a digitálny dizajn"
+
+#: src/bz-flathub-curated-section.vala:44
+msgid "Build Native Apps"
+msgstr "Vytvárajte natívne aplikácie"
+
+#: src/bz-flathub-curated-section.vala:44
+msgid "Develop apps that feel at home on your system"
+msgstr "Vyvíjajte aplikácie, ktoré dobre zapadnú do vášho systému"
+
+#: src/bz-flathub-curated-section.vala:45
+msgid "Stay in Touch"
+msgstr "Zostaňte v kontakte"
+
+#: src/bz-flathub-curated-section.vala:45
+msgid "Essential collaboration and communication apps"
+msgstr "Nevyhnutné aplikácie na spoluprácu a komunikáciu"
+
+#: src/bz-flathub-curated-section.vala:46
+msgid "Ready for Vacations"
+msgstr "Pripravení na dovolenku"
+
+#: src/bz-flathub-curated-section.vala:46
+msgid "Maps, transit, weather, and trip planning apps"
+msgstr "Aplikácie pre mapy, dopravu, počasie a plánovanie výletov"
+
+#: src/bz-flathub-curated-section.vala:47
+msgid "Smarter Every Day"
+msgstr "Učte sa každý deň"
+
+#: src/bz-flathub-curated-section.vala:47
+msgid "Apps to help you study, research, and write"
+msgstr "Aplikácie, ktoré vám pomôžu so štúdiom, výskumom a písaním"
+
+#: src/bz-flathub-curated-section.vala:48
+msgid "Get Cozy"
+msgstr "Urobte si pohodlie"
+
+#: src/bz-flathub-curated-section.vala:48
+msgid "Great apps for reading, watching movies, and playing games"
+msgstr "Skvelé aplikácie na čítanie, sledovanie filmov a hranie hier"
+
+#: src/bz-flathub-curated-section.vala:49
+msgid "Web Developer Essentials"
+msgstr "Nevyhnutnosti pre webových vývojárov"
+
+#: src/bz-flathub-curated-section.vala:49
+msgid "Making websites is more fun with these apps"
+msgstr "S týmito aplikáciami je tvorba webových stránok zábavnejšia"
+
+#: src/bz-flathub-curated-section.vala:50
+msgid "Take Better Notes"
+msgstr "Robte si lepšie poznámky"
+
+#: src/bz-flathub-curated-section.vala:50
+msgid "Find your new favorite note taking tool"
+msgstr "Nájdite si svoj nový obľúbený nástroj na poznámky"
+
+#: src/bz-flathub-curated-section.vala:51
+msgid "Get Focused"
+msgstr "Sústreďte sa"
+
+#: src/bz-flathub-curated-section.vala:51
+msgid "Great apps for task management"
+msgstr "Skvelé aplikácie na správu úloh"
+
+#: src/bz-flathub-curated-section.vala:52
+msgid "Make Some Noise"
+msgstr "Urobte trochu hluku"
+
+#: src/bz-flathub-curated-section.vala:52
+msgid "Apps for creating and producing music"
+msgstr "Aplikácie na tvorbu a produkciu hudby"
+
+#: src/bz-flathub-curated-section.vala:53
+msgid "Get To Work"
+msgstr "Poďme do práce"
+
+#: src/bz-flathub-curated-section.vala:53
+msgid "Essential office apps"
+msgstr "Nevyhnutné kancelárske aplikácie"
+
+#: src/bz-flathub-page.blp:22
+msgid "Flathub Not Added"
+msgstr "Flathub nie je pridaný"
+
+#: src/bz-flathub-page.blp:23
+msgid "The Flathub remote was not found on any of your Flatpak installations"
+msgstr ""
+"Vzdialený repozitár Flathub sa nenašiel v žiadnej z vašich inštalácií Flatpak"
+
+#: src/bz-flathub-page.blp:32
+msgid "Can't Reach Flathub"
+msgstr "Nedá sa pripojiť k Flathubu"
+
+#: src/bz-flathub-page.blp:33
+msgid "You can still manage and search for apps."
+msgstr "Aplikácie však stále môžete spravovať a vyhľadávať."
+
+#: src/bz-flathub-page.blp:39
+msgid "Search Apps"
+msgstr "Hľadať aplikácie"
+
+#: src/bz-flathub-page.blp:50
+msgid "Reconnect"
+msgstr "Znova pripojiť"
+
+#: src/bz-flathub-page.blp:207
+msgid "App of the Day"
+msgstr "Aplikácia dňa"
+
+#: src/bz-flathub-page.blp:272
+msgid "On the Go"
+msgstr "Na cestách"
+
+#: src/bz-flathub-page.blp:284
+msgid "Apps for your Linux phones and tablets"
+msgstr "Aplikácie pre vaše linuxové telefóny a tablety"
+
+#: src/bz-flathub-page.blp:295 src/bz-flathub-page.blp:318
+msgid "More Mobile Apps"
+msgstr "Viac mobilných aplikácií"
+
+#: src/bz-flathub-page.blp:378
+msgid "We​ ♥​ Games"
+msgstr "Máme radi hry ♥"
+
+#: src/bz-flathub-page.blp:391
+msgid "Games and apps to run your favorite titles"
+msgstr "Hry a aplikácie na spúšťanie vašich obľúbených titulov"
+
+#: src/bz-full-view.blp:94
+msgid ""
+"This is a local preview, some details may differ from the published listing"
+msgstr ""
+"Toto je miestny náhľad, niektoré podrobnosti sa môžu líšiť od zverejnenej "
+"verzie"
+
+#: src/bz-full-view.blp:97
+msgid "Preview Store Appearance"
+msgstr "Náhľad vzhľadu v obchode"
+
+#: src/bz-full-view.blp:223
+msgid "_Support"
+msgstr "_Podporiť"
+
+#: src/bz-full-view.blp:452
+msgid ""
+"This app uses a runtime that no longer receives updates or security fixes. It"
+" may become unsafe to use."
+msgstr ""
+"Táto aplikácia používa prostredie, ktoré už nedostáva aktualizácie ani "
+"bezpečnostné opravy. Jej používanie sa môže stať nebezpečným."
+
+#: src/bz-full-view.blp:530
+msgid "Trash Data"
+msgstr "Vyhodiť údaje do koša"
+
+#: src/bz-full-view.blp:627
+msgid "Add-ons"
+msgstr "Doplnky"
+
+#: src/bz-full-view.blp:662
+msgid "More Add-Ons"
+msgstr "Viac doplnkov"
+
+#: src/bz-full-view.blp:673
+msgid "Links"
+msgstr "Odkazy"
+
+#: src/bz-full-view.blp:704
+msgid "Similar Apps"
+msgstr "Podobné aplikácie"
+
+#: src/bz-full-view.c:181
+msgid "No URL"
+msgstr "Žiadna URL"
+
+#: src/bz-full-view.c:199
+msgid ""
+"This app has a FLOSS license, meaning the source code can be audited for "
+"safety."
+msgstr ""
+"Táto aplikácia má licenciu FLOSS, čo znamená, že jej zdrojový kód je možné "
+"preveriť z hľadiska bezpečnosti."
+
+#: src/bz-full-view.c:200
+msgid ""
+"This app has a proprietary license, meaning the source code is developed "
+"privately and cannot be audited by an independent third party."
+msgstr ""
+"Táto aplikácia má proprietárnu licenciu, čo znamená, že jej zdrojový kód sa "
+"vyvíja neverejne a nezávislá tretia strana ho nemôže preveriť."
+
+#: src/bz-full-view.c:207
+msgid "Other Apps From This Developer"
+msgstr "Ďalšie aplikácie od tohto vývojára"
+
+#: src/bz-full-view.c:208
+#, c-format
+msgid "Other Apps From %s"
+msgstr "Ďalšie aplikácie: %s"
+
+#: src/bz-full-view.c:223
+#, c-format
+msgid "%s is not installed, but it still has <b>%s</b> of data present."
+msgstr "Aplikácia %s nie je nainštalovaná, ale stále má <b>%s</b> údajov."
+
+#: src/bz-full-view.c:305
+#, c-format
+msgid "Apps by %s"
+msgstr "Aplikácie: %s"
+
+#: src/bz-full-view.c:307
+msgid "Apps by This Developer"
+msgstr "Aplikácie od tohto vývojára"
+
+#: src/bz-full-view.c:309
+#, c-format
+msgid "%d Application"
+msgid_plural "%d Applications"
+msgstr[0] "%d aplikácií"
+msgstr[1] "%d aplikácia"
+msgstr[2] "%d aplikácie"
+
+#: src/bz-full-view.c:463 src/bz-user-data-tile.c:160
+msgid "Failed to Remove User Data"
+msgstr "Zlyhalo odstránenie používateľských údajov"
+
+#: src/bz-hardware-support-dialog.blp:7 src/bz-hardware-support-dialog.blp:31
+msgid "Hardware Support"
+msgstr "Podpora hardvéru"
+
+#: src/bz-hardware-support-dialog.c:62
+msgid "Keyboard support"
+msgstr "Podpora klávesnice"
+
+#: src/bz-hardware-support-dialog.c:64
+msgid "Requires keyboards"
+msgstr "Vyžaduje klávesnicu"
+
+#: src/bz-hardware-support-dialog.c:65
+msgid "Recommends keyboards"
+msgstr "Odporúča klávesnicu"
+
+#: src/bz-hardware-support-dialog.c:66
+msgid "Supports keyboards"
+msgstr "Podporuje klávesnicu"
+
+#: src/bz-hardware-support-dialog.c:67
+msgid "Unknown support for keyboards"
+msgstr "Neznáma podpora klávesnice"
+
+#: src/bz-hardware-support-dialog.c:69
+msgid "Mouse support"
+msgstr "Podpora myši"
+
+#: src/bz-hardware-support-dialog.c:71
+msgid "Requires mice or pointing devices"
+msgstr "Vyžaduje myš alebo ukazovacie zariadenie"
+
+#: src/bz-hardware-support-dialog.c:72
+msgid "Recommends mice or pointing devices"
+msgstr "Odporúča myš alebo ukazovacie zariadenie"
+
+#: src/bz-hardware-support-dialog.c:73
+msgid "Supports mice or pointing devices"
+msgstr "Podporuje myš alebo ukazovacie zariadenie"
+
+#: src/bz-hardware-support-dialog.c:74
+msgid "Unknown support for mice or pointing devices"
+msgstr "Neznáma podpora myši alebo ukazovacieho zariadenia"
+
+#: src/bz-hardware-support-dialog.c:76
+msgid "Touchscreen support"
+msgstr "Podpora dotykovej obrazovky"
+
+#: src/bz-hardware-support-dialog.c:78
+msgid "Requires touchscreens"
+msgstr "Vyžaduje dotykovú obrazovku"
+
+#: src/bz-hardware-support-dialog.c:79
+msgid "Recommends touchscreens"
+msgstr "Odporúča dotykovú obrazovku"
+
+#: src/bz-hardware-support-dialog.c:80
+msgid "Supports touchscreens"
+msgstr "Podporuje dotykovú obrazovku"
+
+#: src/bz-hardware-support-dialog.c:81
+msgid "Unknown support for touchscreens"
+msgstr "Neznáma podpora dotykovej obrazovky"
+
+#: src/bz-hardware-support-dialog.c:160
+msgid "Mobile support"
+msgstr "Podpora mobilných zariadení"
+
+#: src/bz-hardware-support-dialog.c:161
+msgid "Works on mobile devices"
+msgstr "Funguje na mobilných zariadeniach"
+
+#: src/bz-hardware-support-dialog.c:161
+msgid "May not work well on mobile devices"
+msgstr "Nemusí dobre fungovať na mobilných zariadeniach"
+
+#: src/bz-hardware-support-dialog.c:166
+msgid "Desktop support"
+msgstr "Podpora stolných počítačov"
+
+#: src/bz-hardware-support-dialog.c:167
+msgid "Works well on large screens"
+msgstr "Funguje dobre na veľkých obrazovkách"
+
+#: src/bz-hardware-support-dialog.c:201
+#, c-format
+msgid "%s works best on specific hardware"
+msgstr "Aplikácia %s funguje najlepšie na konkrétnom hardvéri"
+
+#: src/bz-hardware-support-dialog.c:209
+#, c-format
+msgid "%s works on most devices"
+msgstr "Aplikácia %s funguje na väčšine zariadení"
+
+#: src/bz-install-controls.blp:57
+msgctxt "Install Controls"
+msgid "Cancel"
+msgstr "Zrušiť"
+
+#: src/bz-install-controls.blp:65
+msgctxt "Install Controls"
+msgid "Cancelling"
+msgstr "Ruší sa"
+
+#: src/bz-install-controls.blp:94
+msgid "_Open"
+msgstr "_Otvoriť"
+
+#: src/bz-install-controls.blp:107 src/bz-install-controls.blp:160
+msgid "Uninstall Application"
+msgstr "Odinštalovať aplikáciu"
+
+#: src/bz-install-controls.blp:117 src/bz-remotes-dialog.blp:123
+#: src/bz-remotes-dialog.vala:180 src/bz-transaction-dialog.c:200
+msgid "_Remove"
+msgstr "Odst_rániť"
+
+#: src/bz-install-controls.blp:148 src/bz-updates-card.vala:180
+#: src/bz-updates-card.vala:203
+msgid "Update"
+msgstr "Aktualizovať"
+
+#: src/bz-install-controls.blp:170 src/bz-installed-tile.blp:106
+msgid "Remove"
+msgstr "Odstrániť"
+
+#: src/bz-install-controls.vala:306
+#, c-format
+msgid "Install %s from %s"
+msgstr "Inštalovať %s (%s)"
+
+#: src/bz-install-controls.vala:306
+#, c-format
+msgid "Install %s"
+msgstr "Inštalovať %s"
+
+#: src/bz-installed-tile.blp:77
+msgid "Donate"
+msgstr "Darovať"
+
+#: src/bz-library-page.blp:17
+msgid "Search installed apps"
+msgstr "Hľadať nainštalované aplikácie"
+
+#: src/bz-library-page.blp:32
+msgid "No Apps Found"
+msgstr "Nenašli sa žiadne aplikácie"
+
+#: src/bz-library-page.blp:49
+msgid "Search Store Instead"
+msgstr "Hľadať radšej v obchode"
+
+#: src/bz-library-page.blp:86
+msgid "Pending Updates"
+msgstr "Čakajúce aktualizácie"
+
+#: src/bz-library-page.blp:113
+msgid "Downloads"
+msgstr "Stiahnutia"
+
+#: src/bz-library-page.blp:156
+msgid "Recently Uninstalled"
+msgstr "Nedávno odinštalované"
+
+#: src/bz-library-page.blp:207
+msgid "Clear Finished Tasks"
+msgstr "Vymazať dokončené úlohy"
+
+#: src/bz-library-page.blp:234
+msgid "Sort Options"
+msgstr "Možnosti zoradenia"
+
+#: src/bz-library-page.blp:298
+msgid "Sort By"
+msgstr "Zoradiť podľa"
+
+#: src/bz-library-page.blp:312
+msgid "Name"
+msgstr "Názov"
+
+#: src/bz-library-page.blp:318
+msgid "Size"
+msgstr "Veľkosť"
+
+#: src/bz-library-page.c:184
+#, c-format
+msgid "No matches found for \"%s\" in the list of installed apps"
+msgstr "Pre „%s“ sa v zozname nainštalovaných aplikácií nenašla žiadna zhoda"
+
+#: src/bz-library-page.c:197 src/bz-updates-card.vala:53
+#, c-format
+msgid "%u Available Update"
+msgid_plural "%u Available Updates"
+msgstr[0] "%u dostupných aktualizácií"
+msgstr[1] "%u dostupná aktualizácia"
+msgstr[2] "%u dostupné aktualizácie"
+
+#: src/bz-library-page.c:207
+#, c-format
+msgid "%u Installed App"
+msgid_plural "%u Installed Apps"
+msgstr[0] "%u nainštalovaných aplikácií"
+msgstr[1] "%u nainštalovaná aplikácia"
+msgstr[2] "%u nainštalované aplikácie"
+
+#: src/bz-library-page.c:664 src/bz-search-page.c:858
+msgid "No applications found"
+msgstr "Nenašli sa žiadne aplikácie"
+
+#: src/bz-library-page.c:664 src/bz-search-page.c:861
+#, c-format
+msgid "One application found"
+msgid_plural "%u applications found"
+msgstr[0] "Našlo sa %u aplikácií"
+msgstr[1] "Našla sa jedna aplikácia"
+msgstr[2] "Našli sa %u aplikácie"
+
+#: src/bz-license-dialog.blp:87
+msgid "Get Involved"
+msgstr "Zapojte sa"
+
+#: src/bz-license-dialog.blp:114
+msgid "Learn More"
+msgstr "Zistiť viac"
+
+#: src/bz-license-dialog.c:127
+msgid "Unknown License"
+msgstr "Neznáma licencia"
+
+#: src/bz-license-dialog.c:130
+msgid "Community Built"
+msgstr "Vytvorené komunitou"
+
+#: src/bz-license-dialog.c:133 src/context-tile-callbacks.c:296
+msgid "Proprietary"
+msgstr "Proprietárne"
+
+#: src/bz-license-dialog.c:135 src/context-tile-callbacks.c:298
+msgid "Special License"
+msgstr "Osobitná licencia"
+
+#: src/bz-license-dialog.c:203
+msgid ""
+"This app is developed in the open by an international community.\n"
+"\n"
+"You can participate and help make it even better."
+msgstr ""
+"Túto aplikáciu otvorene vyvíja medzinárodná komunita.\n"
+"\n"
+"Môžete sa zapojiť a pomôcť ju ešte vylepšiť."
+
+#: src/bz-license-dialog.c:206
+msgid "The license of this app is not known"
+msgstr "Licencia tejto aplikácie nie je známa"
+
+#: src/bz-license-dialog.c:212
+#, c-format
+msgid ""
+"This app is developed in the open by an international community, and released under the %s license.\n"
+"\n"
+"You can participate and help make it even better."
+msgstr ""
+"Túto aplikáciu otvorene vyvíja medzinárodná komunita a je vydaná pod licenciou %s.\n"
+"\n"
+"Môžete sa zapojiť a pomôcť ju ešte vylepšiť."
+
+#: src/bz-license-dialog.c:220
+msgid ""
+"This app is not developed in the open, so only its developers know how it works. It may be insecure in ways that are hard to detect, and it may change without oversight.\n"
+"\n"
+"You may or may not be able to contribute to this app."
+msgstr ""
+"Táto aplikácia sa nevyvíja otvorene, takže iba jej vývojári vedia, ako funguje. Môže byť nezabezpečená spôsobmi, ktoré je ťažké odhaliť, a môže sa meniť bez akéhokoľvek dohľadu.\n"
+"\n"
+"Do tejto aplikácie možno budete, alebo nebudete môcť prispievať."
+
+#: src/bz-license-dialog.c:226
+#, c-format
+msgid ""
+"This app is developed under the special license %s.\n"
+"\n"
+"You may or may not be able to contribute to this app."
+msgstr ""
+"Táto aplikácia sa vyvíja pod osobitnou licenciou %s.\n"
+"\n"
+"Do tejto aplikácie možno budete, alebo nebudete môcť prispievať."
+
+#: src/bz-license-dialog.c:346 src/bz-license-dialog.c:365
+#: src/bz-safety-dialog.blp:103
+msgid "License"
+msgstr "Licencia"
+
+#: src/bz-login-page.blp:6 src/bz-login-page.blp:45
+msgid "Connect to Flathub"
+msgstr "Pripojiť sa k Flathubu"
+
+#: src/bz-login-page.blp:35
+msgid "Something Went Wrong"
+msgstr "Niečo sa pokazilo"
+
+#: src/bz-login-page.blp:46
+msgid "Log in to sync your favorited apps across devices"
+msgstr ""
+"Prihláste sa a synchronizujte svoje obľúbené aplikácie medzi zariadeniami"
+
+#: src/bz-login-page.blp:113
+msgid "Finish"
+msgstr "Dokončiť"
+
+#: src/bz-login-page.c:665
+#, c-format
+msgid "Hello, %s!"
+msgstr "Vitajte, %s!"
+
+#: src/bz-metainfo-preview.c:105
+msgid "Add Icon to Metainfo Preview?"
+msgstr "Pridať ikonu do náhľadu metainformácií?"
+
+#: src/bz-metainfo-preview.c:108
+msgid ""
+"Metainfo files don't include app icons by themselves. Would you like to "
+"select one manually?"
+msgstr ""
+"Súbory metainformácií samy osebe neobsahujú ikony aplikácií. Chcete nejakú "
+"vybrať ručne?"
+
+#: src/bz-metainfo-preview.c:111
+msgid "Skip"
+msgstr "Preskočiť"
+
+#: src/bz-metainfo-preview.c:112 src/bz-metainfo-preview.c:163
+msgid "Select Icon"
+msgstr "Vybrať ikonu"
+
+#: src/bz-metainfo-preview.c:166
+msgid "Image Files"
+msgstr "Súbory obrázkov"
+
+#: src/bz-new-permissions-dialog.vala:30
+msgid "New Permissions"
+msgstr "Nové oprávnenia"
+
+#: src/bz-new-permissions-dialog.vala:51
+msgid "_Accept"
+msgstr "_Prijať"
+
+#: src/bz-new-permissions-dialog.vala:103
+#, c-format
+msgid "New Permission for %s"
+msgid_plural "New Permissions for %s"
+msgstr[0] "Nové oprávnenia pre %s"
+msgstr[1] "Nové oprávnenie pre %s"
+msgstr[2] "Nové oprávnenia pre %s"
+
+#: src/bz-new-permissions-dialog.vala:108
+msgid "This update requires the following additional permission"
+msgid_plural "This update requires the following additional permissions"
+msgstr[0] "Táto aktualizácia vyžaduje nasledujúce ďalšie oprávnenia"
+msgstr[1] "Táto aktualizácia vyžaduje nasledujúce ďalšie oprávnenie"
+msgstr[2] "Táto aktualizácia vyžaduje nasledujúce ďalšie oprávnenia"
+
+#: src/bz-other-sources-list.vala:54
+msgid "User"
+msgstr "Používateľ"
+
+#: src/bz-other-sources-list.vala:57
+msgid "Beta"
+msgstr "Beta"
+
+#: src/bz-other-sources-list.vala:60
+msgid "End-Of-Life"
+msgstr "Ukončená podpora"
+
+#. Translators: As in, "1 Install" / "100 Installs"
+#: src/bz-other-sources-list.vala:78 src/bz-world-map.vala:203
+msgid "Install"
+msgid_plural "Installs"
+msgstr[0] "inštalácií"
+msgstr[1] "inštalácia"
+msgstr[2] "inštalácie"
+
+#: src/bz-preferences-dialog.blp:19
+msgid "Preferences"
+msgstr "Predvoľby"
+
+#: src/bz-preferences-dialog.blp:25
+msgid "Network connection is metered — automatic store data refresh is paused"
+msgstr ""
+"Sieťové pripojenie je merané – automatické obnovovanie údajov obchodu je "
+"pozastavené"
+
+#: src/bz-preferences-dialog.blp:26 src/bz-window.blp:225 src/bz-window.blp:236
+msgid "Refresh Manually"
+msgstr "Obnoviť ručne"
+
+#: src/bz-preferences-dialog.blp:31
+msgid "App Updates"
+msgstr "Aktualizácie aplikácií"
+
+#: src/bz-preferences-dialog.blp:33
+msgid ""
+"Auto-updates will pause on metered networks or when power saving is on to "
+"save data and battery."
+msgstr ""
+"Automatické aktualizácie sa na meraných sieťach alebo pri zapnutom šetrení "
+"energiou pozastavia, aby sa šetrili dáta a batéria."
+
+#: src/bz-preferences-dialog.blp:36
+msgid "_Automatic"
+msgstr "_Automatické"
+
+#: src/bz-preferences-dialog.blp:37
+msgid "Automatically check for and download app updates"
+msgstr "Automaticky kontrolovať a sťahovať aktualizácie aplikácií"
+
+#: src/bz-preferences-dialog.blp:49
+msgid "_Manual"
+msgstr "_Ručné"
+
+#: src/bz-preferences-dialog.blp:50
+msgid "Checking for and downloading app updates must be done manually"
+msgstr ""
+"Kontrolu a sťahovanie aktualizácií aplikácií je potrebné vykonávať ručne"
+
+#: src/bz-preferences-dialog.blp:69
+msgid "Automatic Update _Notifications"
+msgstr "_Oznámenia o automatických aktualizáciách"
+
+#: src/bz-preferences-dialog.blp:70
+msgid "Notify when updates have been automatically installed"
+msgstr "Upozorniť po automatickej inštalácii aktualizácií"
+
+#: src/bz-preferences-dialog.blp:75
+msgid "Content Filters"
+msgstr "Filtre obsahu"
+
+#: src/bz-preferences-dialog.blp:78
+msgid "_Free Software Only"
+msgstr "Iba _slobodný softvér"
+
+#: src/bz-preferences-dialog.blp:79
+msgid "Hide proprietary apps when browsing and searching"
+msgstr "Skryť proprietárne aplikácie pri prehliadaní a vyhľadávaní"
+
+#: src/bz-preferences-dialog.blp:84
+msgid "F_lathub Results Only"
+msgstr "Iba výsledky z F_lathubu"
+
+#: src/bz-preferences-dialog.blp:85
+msgid "Limit search and browse results to apps only available on Flathub"
+msgstr ""
+"Obmedziť výsledky vyhľadávania a prehliadania iba na aplikácie dostupné na "
+"Flathube"
+
+#: src/bz-preferences-dialog.blp:90
+msgid "_Verified Results Only"
+msgstr "Iba o_verené výsledky"
+
+#: src/bz-preferences-dialog.blp:91
+msgid "Hide results that are not verified on Flathub"
+msgstr "Skryť výsledky, ktoré nie sú overené na Flathube"
+
+#: src/bz-preferences-dialog.blp:96
+msgid "Hide _End-of-Life Apps"
+msgstr "Skryť aplikácie s _ukončenou podporou"
+
+#: src/bz-preferences-dialog.blp:97
+msgid "Hide apps which are no longer supported by their developers"
+msgstr "Skryť aplikácie, ktoré ich vývojári už nepodporujú"
+
+#: src/bz-preferences-dialog.blp:103
+msgid "Progress Bar Theme"
+msgstr "Motív indikátora priebehu"
+
+#: src/bz-preferences-dialog.c:43
+msgid "Accent Color"
+msgstr "Farba zvýraznenia"
+
+#: src/bz-preferences-dialog.c:44
+msgid "Pride Colors"
+msgstr "Farby hrdosti"
+
+#: src/bz-preferences-dialog.c:45
+msgid "Lesbian Pride Colors"
+msgstr "Farby lesbickej hrdosti"
+
+#: src/bz-preferences-dialog.c:46
+msgid "Male Homosexual Pride Colors"
+msgstr "Farby gejskej hrdosti"
+
+#: src/bz-preferences-dialog.c:47
+msgid "Transgender Pride Colors"
+msgstr "Farby transrodovej hrdosti"
+
+#: src/bz-preferences-dialog.c:48
+msgid "Nonbinary Pride Colors"
+msgstr "Farby nebinárnej hrdosti"
+
+#: src/bz-preferences-dialog.c:49
+msgid "Bisexual Pride Colors"
+msgstr "Farby bisexuálnej hrdosti"
+
+#: src/bz-preferences-dialog.c:50
+msgid "Asexual Pride Colors"
+msgstr "Farby asexuálnej hrdosti"
+
+#: src/bz-preferences-dialog.c:51
+msgid "Pansexual Pride Colors"
+msgstr "Farby pansexuálnej hrdosti"
+
+#: src/bz-preferences-dialog.c:52
+msgid "Aromantic Pride Colors"
+msgstr "Farby aromantickej hrdosti"
+
+#: src/bz-preferences-dialog.c:53
+msgid "Genderfluid Pride Colors"
+msgstr "Farby genderfluidnej hrdosti"
+
+#: src/bz-preferences-dialog.c:54
+msgid "Polysexual Pride Colors"
+msgstr "Farby polysexuálnej hrdosti"
+
+#: src/bz-preferences-dialog.c:55
+msgid "Omnisexual Pride Colors"
+msgstr "Farby omnisexuálnej hrdosti"
+
+#: src/bz-preferences-dialog.c:56
+msgid "Aroace Pride Colors"
+msgstr "Farby aroace hrdosti"
+
+#: src/bz-preferences-dialog.c:57
+msgid "Agender Pride Colors"
+msgstr "Farby agenderovej hrdosti"
+
+#: src/bz-preferences-dialog.c:58
+msgid "Genderqueer Pride Colors"
+msgstr "Farby genderqueer hrdosti"
+
+#: src/bz-preferences-dialog.c:59
+msgid "Intersex Pride Colors"
+msgstr "Farby intersexuálnej hrdosti"
+
+#: src/bz-preferences-dialog.c:60
+msgid "Demigender Pride Colors"
+msgstr "Farby demigenderovej hrdosti"
+
+#: src/bz-preferences-dialog.c:61
+msgid "Biromantic Pride Colors"
+msgstr "Farby biromantickej hrdosti"
+
+#: src/bz-preferences-dialog.c:62
+msgid "Disability Pride Colors"
+msgstr "Farby hrdosti ľudí so zdravotným postihnutím"
+
+#: src/bz-preferences-dialog.c:63
+msgid "Femboy Pride Colors"
+msgstr "Farby femboy hrdosti"
+
+#: src/bz-preferences-dialog.c:64
+msgid "Neutrois Pride Colors"
+msgstr "Farby neutrois hrdosti"
+
+#. Translators: Please treat "Bazaar" as a brand name and avoid translating.
+#: src/bz-preferences-dialog.c:287
+msgid "Bazaar needs to run in the background to check for app updates"
+msgstr ""
+"Bazaar musí bežať na pozadí, aby mohol kontrolovať aktualizácie aplikácií"
+
+#: src/bz-releases-dialog.blp:5 src/bz-updates-card.vala:169
+msgid "Version History"
+msgstr "História verzií"
+
+#. Translators: something happened less than a day ago
+#: src/bz-releases-list.c:119
+msgid "Today"
+msgstr "Dnes"
+
+#. Translators: something happened more than a day ago but less than 2 days ago
+#: src/bz-releases-list.c:122
+msgid "Yesterday"
+msgstr "Včera"
+
+#. Translators: something happened days ago
+#: src/bz-releases-list.c:125
+#, c-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "pred %d dňami"
+msgstr[1] "pred %d dňom"
+msgstr[2] "pred %d dňami"
+
+#. Translators: something happened weeks ago
+#: src/bz-releases-list.c:128
+#, c-format
+msgid "%d week ago"
+msgid_plural "%d weeks ago"
+msgstr[0] "pred %d týždňami"
+msgstr[1] "pred %d týždňom"
+msgstr[2] "pred %d týždňami"
+
+#. Translators: something happened months ago
+#: src/bz-releases-list.c:131
+#, c-format
+msgid "%d month ago"
+msgid_plural "%d months ago"
+msgstr[0] "pred %d mesiacmi"
+msgstr[1] "pred %d mesiacom"
+msgstr[2] "pred %d mesiacmi"
+
+#. Translators: something happened years ago
+#: src/bz-releases-list.c:134
+#, c-format
+msgid "%d year ago"
+msgid_plural "%d years ago"
+msgstr[0] "pred %d rokmi"
+msgstr[1] "pred %d rokom"
+msgstr[2] "pred %d rokmi"
+
+#. TRANSLATORS: This is the date string with: day number, month name, year.
+#. i.e. "22 March 2026"
+#: src/bz-releases-list.c:152
+msgid "%e %B %Y"
+msgstr "%-e. %-m. %Y"
+
+#: src/bz-releases-list.c:193
+#, c-format
+msgid "Version %s"
+msgstr "Verzia %s"
+
+#: src/bz-releases-list.c:248
+msgid "No details for this release"
+msgstr "Žiadne podrobnosti o tomto vydaní"
+
+#: src/bz-releases-list.c:261
+msgid "Get More Information"
+msgstr "Získať viac informácií"
+
+#: src/bz-releases-preview.blp:30
+msgid "_Version History"
+msgstr "História _verzií"
+
+#: src/bz-remotes-dialog.blp:5 src/bz-remotes-dialog.blp:24
+msgid "Remotes"
+msgstr "Vzdialené repozitáre"
+
+#: src/bz-remotes-dialog.blp:49
+msgid "System Installation"
+msgstr "Systémová inštalácia"
+
+#: src/bz-remotes-dialog.blp:50
+msgid "Available to all users on this computer"
+msgstr "Dostupné všetkým používateľom tohto počítača"
+
+#: src/bz-remotes-dialog.blp:55
+msgid "User Installation"
+msgstr "Používateľská inštalácia"
+
+#: src/bz-remotes-dialog.blp:56
+msgid "Only available to you"
+msgstr "Dostupné iba vám"
+
+#: src/bz-remotes-dialog.blp:65
+msgid "Remove Remote"
+msgstr "Odstrániť vzdialený repozitár"
+
+#: src/bz-remotes-dialog.vala:31
+#, c-format
+msgid "Remove %s"
+msgstr "Odstrániť %s"
+
+#: src/bz-remotes-dialog.vala:42
+msgid "Unused"
+msgstr "Nepoužívaný"
+
+#: src/bz-remotes-dialog.vala:42
+#, c-format
+msgid "%u app installed"
+msgid_plural "%u apps installed"
+msgstr[0] "%u nainštalovaných aplikácií"
+msgstr[1] "%u nainštalovaná aplikácia"
+msgstr[2] "%u nainštalované aplikácie"
+
+#: src/bz-remotes-dialog.vala:174 src/bz-remotes-dialog.vala:193
+#, c-format
+msgid "Remove “%s”?"
+msgstr "Odstrániť „%s“?"
+
+#: src/bz-remotes-dialog.vala:176
+msgid "You will no longer be able to install apps from this user remote."
+msgstr ""
+"Z tohto používateľského vzdialeného repozitára už nebudete môcť inštalovať "
+"aplikácie."
+
+#: src/bz-remotes-dialog.vala:177
+msgid "You will no longer be able to install apps from this system remote."
+msgstr ""
+"Z tohto systémového vzdialeného repozitára už nebudete môcť inštalovať "
+"aplikácie."
+
+#: src/bz-remotes-dialog.vala:194
+#, c-format
+msgid "%u App to Remove"
+msgid_plural "%u Apps to Remove"
+msgstr[0] "%u aplikácií na odstránenie"
+msgstr[1] "%u aplikácia na odstránenie"
+msgstr[2] "%u aplikácie na odstránenie"
+
+#: src/bz-remotes-dialog.vala:197
+msgid ""
+"The app below was installed from this remote and will be removed from your "
+"account along with it."
+msgid_plural ""
+"These apps were installed from this remote and will be removed from your "
+"account along with it."
+msgstr[0] ""
+"Tieto aplikácie boli nainštalované z tohto vzdialeného repozitára a spolu s "
+"ním budú odstránené z vášho účtu."
+msgstr[1] ""
+"Nižšie uvedená aplikácia bola nainštalovaná z tohto vzdialeného repozitára a "
+"spolu s ním bude odstránená z vášho účtu."
+msgstr[2] ""
+"Tieto aplikácie boli nainštalované z tohto vzdialeného repozitára a spolu s "
+"ním budú odstránené z vášho účtu."
+
+#: src/bz-remotes-dialog.vala:201
+msgid ""
+"The app below was installed from this remote and will be removed for all "
+"users along with it."
+msgid_plural ""
+"These apps were installed from this remote and will be removed for all users "
+"along with it."
+msgstr[0] ""
+"Tieto aplikácie boli nainštalované z tohto vzdialeného repozitára a spolu s "
+"ním budú odstránené pre všetkých používateľov."
+msgstr[1] ""
+"Nižšie uvedená aplikácia bola nainštalovaná z tohto vzdialeného repozitára a "
+"spolu s ním bude odstránená pre všetkých používateľov."
+msgstr[2] ""
+"Tieto aplikácie boli nainštalované z tohto vzdialeného repozitára a spolu s "
+"ním budú odstránené pre všetkých používateľov."
+
+#: src/bz-rich-app-tile.blp:217
+msgid "Uninstall"
+msgstr "Odinštalovať"
+
+#. Translators: If you can't find a short enough translation, use "/" to use an
+#. icon instead.
+#: src/bz-rich-app-tile.c:386
+msgid "Get"
+msgstr "Získať"
+
+#: src/bz-safety-dialog.blp:30 src/bz-safety-dialog.c:236
+#: src/safety-calculator.c:191
+msgid "Arbitrary Permissions"
+msgstr "Ľubovoľné oprávnenia"
+
+#: src/bz-safety-dialog.blp:47
+msgid ""
+"This app has a permission that indirectly allows it to grant itself <b>any other permission it wants</b>, bypassing the Flatpak sandbox.\n"
+"\n"
+"It can therefore do anything a privileged, non-sandboxed application can do, such as accessing all your files and connecting to the internet.\n"
+"\n"
+"Viewing the other permissions may still give a better idea of what the app is likely to do."
+msgstr ""
+"Táto aplikácia má oprávnenie, ktoré jej nepriamo umožňuje udeliť si <b>akékoľvek iné oprávnenie</b>, čím obchádza izolované prostredie Flatpak.\n"
+"\n"
+"Môže teda robiť čokoľvek, čo dokáže privilegovaná aplikácia bez izolácie, napríklad pristupovať ku všetkým vašim súborom a pripájať sa na internet.\n"
+"\n"
+"Zobrazenie ostatných oprávnení vám aj tak môže poskytnúť lepšiu predstavu o tom, čo aplikácia pravdepodobne robí."
+
+#: src/bz-safety-dialog.blp:51
+msgid "View Other Permissions"
+msgstr "Zobraziť ostatné oprávnenia"
+
+#. TRANSLATORS: short app safety rating label
+#: src/bz-safety-dialog.blp:81 src/context-tile-callbacks.c:409
+msgid "Safe"
+msgstr "Bezpečné"
+
+#: src/bz-safety-dialog.blp:114
+msgid "App ID"
+msgstr "ID aplikácie"
+
+#: src/bz-safety-dialog.blp:124
+msgid "SDK"
+msgstr "SDK"
+
+#: src/bz-safety-dialog.blp:157
+msgid ""
+"This app uses an outdated version of the software platform (SDK) and might "
+"contain bugs or security vulnerabilities which will not be fixed."
+msgstr ""
+"Táto aplikácia používa zastaranú verziu softvérovej platformy (SDK) a môže "
+"obsahovať chyby alebo bezpečnostné zraniteľnosti, ktoré nebudú opravené."
+
+#: src/bz-safety-dialog.c:227 src/bz-safety-dialog.c:255
+msgid "Safety"
+msgstr "Bezpečnosť"
+
+#: src/bz-safety-dialog.c:315
+#, c-format
+msgid "%s is Safe"
+msgstr "Aplikácia %s je bezpečná"
+
+#: src/bz-safety-dialog.c:320
+#, c-format
+msgid "%s has no Unsafe Permissions"
+msgstr "Aplikácia %s nemá žiadne nebezpečné oprávnenia"
+
+#: src/bz-safety-dialog.c:325
+#, c-format
+msgid "%s is Probably Safe"
+msgstr "Aplikácia %s je pravdepodobne bezpečná"
+
+#: src/bz-safety-dialog.c:330
+#, c-format
+msgid "%s is Possibly Unsafe"
+msgstr "Aplikácia %s môže byť nebezpečná"
+
+#: src/bz-safety-dialog.c:335
+#, c-format
+msgid "%s is Unsafe"
+msgstr "Aplikácia %s je nebezpečná"
+
+#: src/bz-screenshot-page.blp:73
+msgid "Back"
+msgstr "Späť"
+
+#: src/bz-screenshot-page.blp:101
+msgid "Previous Screenshot"
+msgstr "Predchádzajúca snímka obrazovky"
+
+#: src/bz-screenshot-page.blp:112
+msgid "Next Screenshot"
+msgstr "Nasledujúca snímka obrazovky"
+
+#: src/bz-screenshot-page.blp:129
+msgid "Copy Image"
+msgstr "Kopírovať obrázok"
+
+#: src/bz-screenshot-page.blp:190
+msgid "Reset View"
+msgstr "Obnoviť zobrazenie"
+
+#: src/bz-screenshot-page.blp:201
+msgid "Zoom Out"
+msgstr "Oddialiť"
+
+#: src/bz-screenshot-page.blp:211
+msgid "Zoom In"
+msgstr "Priblížiť"
+
+#: src/bz-runtime-updates-entry.vala:30 src/bz-updates-card.vala:201
+#, c-format
+msgid "%u Runtime Update"
+msgid_plural "%u Runtime Updates"
+msgstr[0] "%u aktualizácií prostredí"
+msgstr[1] "%u aktualizácia prostredia"
+msgstr[2] "%u aktualizácie prostredí"
+
+#: src/bz-screenshots-carousel.blp:6
+msgid "Screenshots Carousel"
+msgstr "Karusel snímok obrazovky"
+
+#: src/bz-screenshots-carousel.blp:108
+msgid "No Screenshots"
+msgstr "Žiadne snímky obrazovky"
+
+#: src/bz-screenshots-carousel.c:304
+#, c-format
+msgid "Screenshot %u %s"
+msgstr "Snímka obrazovky %u %s"
+
+#: src/bz-screenshots-carousel.c:306
+#, c-format
+msgid "Screenshot %u"
+msgstr "Snímka obrazovky %u"
+
+#: src/bz-search-bar.blp:41 src/bz-search-bar.blp:51
+msgid "Clear Search"
+msgstr "Vymazať vyhľadávanie"
+
+#: src/bz-search-filter-popover.blp:18 src/bz-search-page.blp:66
+msgid "Filters"
+msgstr "Filtre"
+
+#: src/bz-search-filter-popover.blp:35
+msgid "_Verified"
+msgstr "_Overené"
+
+#: src/bz-search-filter-popover.blp:42
+msgid "_Free/Open"
+msgstr "_Slobodné/otvorené"
+
+#: src/bz-search-filter-popover.blp:49
+msgid "Non-_EOL"
+msgstr "_Bez ukončenej podpory"
+
+#: src/bz-search-filter-popover.blp:52
+msgid "Filter out End-of-Life apps"
+msgstr "Odfiltrovať aplikácie s ukončenou podporou"
+
+#: src/bz-search-filter-popover.blp:57
+msgid "_Mobile Friendly"
+msgstr "Vhodné pre _mobily"
+
+#: src/bz-search-filter-popover.blp:64
+msgid "Categories"
+msgstr "Kategórie"
+
+#: src/bz-search-page.blp:45
+msgid "Search Apps, Games, Software"
+msgstr "Hľadať aplikácie, hry, softvér"
+
+#: src/bz-search-page.blp:52
+msgid "Search Filters"
+msgstr "Filtre vyhľadávania"
+
+#: src/bz-search-page.blp:171
+msgid "Browse Categories"
+msgstr "Prehliadať kategórie"
+
+#: src/bz-search-page.blp:207
+msgid "Categories Unavailable"
+msgstr "Kategórie nie sú dostupné"
+
+#: src/bz-search-page.blp:208
+msgid "Search for apps using the search bar above."
+msgstr "Vyhľadajte aplikácie pomocou vyhľadávacieho poľa vyššie."
+
+#: src/bz-search-page.blp:326
+msgid "No Applications Found"
+msgstr "Nenašli sa žiadne aplikácie"
+
+#: src/bz-search-page.c:269
+#, c-format
+msgid "No results found for \"%s\" in Flathub"
+msgstr "Pre „%s“ sa na Flathube nenašli žiadne výsledky"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:67
+msgid "Browser"
+msgstr "Prehliadač"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:72
+msgid "Video"
+msgstr "Video"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:82
+msgid "Office"
+msgstr "Kancelária"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:87
+msgid "PDF"
+msgstr "PDF"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:92
+msgid "Calendar"
+msgstr "Kalendár"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:97
+msgid "Messaging"
+msgstr "Správy"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:102
+msgid "Paint"
+msgstr "Maľovanie"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:107
+msgid "VPN"
+msgstr "VPN"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:112
+msgid "Torrent"
+msgstr "Torrent"
+
+#. Translators: Search suggestion: the english text will be used for the
+#. search regardless of what you put here, so don't worry about the string
+#. yielding poor search results. Focus on correctness and friendliness,
+#. etc
+#: src/bz-search-pill-list.c:117
+msgid "Emulator"
+msgstr "Emulátor"
+
+#: src/bz-share-list.vala:53
+msgid "Copy Link"
+msgstr "Kopírovať odkaz"
+
+#: src/bz-share-list.vala:101
+msgctxt "Project URL Type"
+msgid "Flathub Page"
+msgstr "Stránka na Flathube"
+
+#: src/bz-share-list.vala:102
+msgctxt "Project URL Type"
+msgid "Project Website"
+msgstr "Webová stránka projektu"
+
+#: src/bz-share-list.vala:103
+msgctxt "Project URL Type"
+msgid "Issue Tracker"
+msgstr "Sledovanie chýb"
+
+#: src/bz-share-list.vala:104
+msgctxt "Project URL Type"
+msgid "FAQ"
+msgstr "Časté otázky"
+
+#: src/bz-share-list.vala:105
+msgctxt "Project URL Type"
+msgid "Help"
+msgstr "Pomocník"
+
+#: src/bz-share-list.vala:106
+msgctxt "Project URL Type"
+msgid "Donate"
+msgstr "Darovať"
+
+#: src/bz-share-list.vala:107
+msgctxt "Project URL Type"
+msgid "Translate"
+msgstr "Preložiť"
+
+#: src/bz-share-list.vala:108
+msgctxt "Project URL Type"
+msgid "Contact"
+msgstr "Kontakt"
+
+#: src/bz-share-list.vala:109
+msgctxt "Project URL Type"
+msgid "Source Code"
+msgstr "Zdrojový kód"
+
+#: src/bz-share-list.vala:110
+msgctxt "Project URL Type"
+msgid "Contribute"
+msgstr "Prispieť"
+
+#: src/bz-share-list.vala:111
+msgctxt "Project URL Type"
+msgid "Manifest"
+msgstr "Manifest"
+
+#. TRANSLATORS: page in the statistics dialog
+#: src/bz-stats-dialog.blp:30
+msgid "Timeline"
+msgstr "Časová os"
+
+#. TRANSLATORS: total number of installs of an app, shown in the statistics
+#. dialog
+#: src/bz-stats-dialog.blp:49
+msgid "Total"
+msgstr "Celkom"
+
+#. TRANSLATORS: installs in the last 7 days, shown in the statistics dialog
+#: src/bz-stats-dialog.blp:80
+msgid "This Week"
+msgstr "Tento týždeň"
+
+#: src/bz-stats-dialog.blp:117
+msgid "Installs per day"
+msgstr "Inštalácie za deň"
+
+#. TRANSLATORS: page in the statistics dialog
+#: src/bz-stats-dialog.blp:126
+msgid "World"
+msgstr "Svet"
+
+#: src/bz-stats-dialog.blp:139
+msgid "Installs per country"
+msgstr "Inštalácie podľa krajiny"
+
+#: src/bz-stats-dialog.blp:144
+msgid "Since 4/15/2024"
+msgstr "Od 15. 4. 2024"
+
+#: src/bz-stats-dialog.blp:157
+msgid "Distros"
+msgstr "Distribúcie"
+
+#: src/bz-stats-dialog.blp:183
+msgid "Installs per distro"
+msgstr "Inštalácie podľa distribúcie"
+
+#: src/bz-stats-dialog.vala:106
+msgid "Last 30 days"
+msgstr "Posledných 30 dní"
+
+#. Translators: Shown below the install statistics, for example: Last 30 days,
+#. 42% of installs don't yet report a distro
+#: src/bz-stats-dialog.vala:108
+#, c-format
+msgid "Last 30 days, %.0f%% of installs don't yet report a distro"
+msgstr "Posledných 30 dní, %.0f %% inštalácií zatiaľ neuvádza distribúciu"
+
+#: src/bz-subcategory-list.c:77
+msgid "No Results Found"
+msgstr "Nenašli sa žiadne výsledky"
+
+#: src/bz-subcategory-list.c:99
+msgid "Search failed"
+msgstr "Vyhľadávanie zlyhalo"
+
+#: src/bz-transaction-dialog.c:117 src/context-tile-callbacks.c:251
+#: src/context-tile-callbacks.c:256 src/context-tile-callbacks.c:284
+#: src/context-tile-callbacks.c:293
+msgid "Unknown"
+msgstr "Neznáme"
+
+#: src/bz-transaction-dialog.c:147
+msgid "Keep User Data"
+msgstr "Ponechať používateľské údaje"
+
+#: src/bz-transaction-dialog.c:148
+msgid "Allow restoring personal settings &amp; content"
+msgstr "Umožniť obnovenie osobných nastavení a obsahu"
+
+#: src/bz-transaction-dialog.c:157
+msgid "Delete All Data"
+msgstr "Odstrániť všetky údaje"
+
+#: src/bz-transaction-dialog.c:158
+msgid "Permanently erase user data to save space"
+msgstr "Natrvalo vymazať používateľské údaje a ušetriť tak miesto"
+
+#: src/bz-transaction-dialog.c:188
+#, c-format
+msgid "Remove %s?"
+msgstr "Odstrániť %s?"
+
+#: src/bz-transaction-dialog.c:191
+msgid "Select which version to remove."
+msgstr "Vyberte, ktorú verziu chcete odstrániť."
+
+#: src/bz-transaction-dialog.c:193
+#, c-format
+msgid "It will not be possible to use %s after it is uninstalled."
+msgstr "Po odinštalovaní nebude možné aplikáciu %s používať."
+
+#: src/bz-transaction-dialog.c:216
+#, c-format
+msgid "“%s” is High Risk"
+msgstr "Aplikácia „%s“ je vysoko riziková"
+
+#: src/bz-transaction-dialog.c:220
+msgid ""
+"This app has full access to your system, including all <b>your files, browser history, saved passwords</b>, and more. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"\n"
+"Because the app is proprietary, it can not be audited for what it does with these permissions."
+msgstr ""
+"Táto aplikácia má úplný prístup k vášmu systému vrátane všetkých <b>vašich súborov, histórie prehliadania, uložených hesiel</b> a ďalších. Má tiež prístup na internet, čo znamená, že môže odosielať vaše údaje tretím stranám.\n"
+"\n"
+"Keďže je aplikácia proprietárna, nie je možné preveriť, čo s týmito oprávneniami robí."
+
+#: src/bz-transaction-dialog.c:229
+msgid ""
+"This app uses the legacy X11 windowing system, which allows it to <b>record all keystrokes, capture screenshots, and monitor other applications</b>. It also has access to the internet, meaning it could send your data to outside parties.\n"
+"\n"
+"Because the app is proprietary, it can not be audited for what it does with these permissions."
+msgstr ""
+"Táto aplikácia používa zastaraný okenný systém X11, ktorý jej umožňuje <b>zaznamenávať všetky stlačenia klávesov, zachytávať snímky obrazovky a sledovať iné aplikácie</b>. Má tiež prístup na internet, čo znamená, že môže odosielať vaše údaje tretím stranám.\n"
+"\n"
+"Keďže je aplikácia proprietárna, nie je možné preveriť, čo s týmito oprávneniami robí."
+
+#: src/bz-transaction-dialog.c:245
+msgid "_Install Anyway"
+msgstr "Napriek tomu _inštalovať"
+
+#: src/bz-transaction-dialog.c:297 src/bz-transaction-dialog.c:325
+msgid "Failed to load transaction dialog"
+msgstr "Zlyhalo načítanie dialógového okna transakcie"
+
+#: src/bz-transaction-manager.c:835
+#, c-format
+msgid "Finished in %.02f seconds"
+msgstr "Dokončené za %.02f s"
+
+#: src/bz-transaction-tile.blp:130
+msgid "App Add-On"
+msgstr "Doplnok aplikácie"
+
+#: src/bz-transaction-tile.blp:159
+msgid "Runtime"
+msgstr "Prostredie"
+
+#: src/bz-transaction-tile.blp:183
+msgid "In Queue"
+msgstr "Čaká v poradí"
+
+#: src/bz-transaction-tile.blp:211
+msgid "Finishing Up"
+msgstr "Dokončuje sa"
+
+#: src/bz-transaction-tile.blp:235
+msgid "Done"
+msgstr "Hotovo"
+
+#: src/bz-transaction-tile.blp:259
+msgid "Cancelled"
+msgstr "Zrušené"
+
+#: src/bz-transaction-tile.blp:283
+msgid "Error"
+msgstr "Chyba"
+
+#: src/bz-transaction-tile.blp:341
+msgid "Cancel Transaction"
+msgstr "Zrušiť transakciu"
+
+#: src/bz-transaction-tile.blp:351
+msgid "Show Details"
+msgstr "Zobraziť podrobnosti"
+
+#: src/bz-transaction-tile.blp:464
+msgid "Show Error Info"
+msgstr "Zobraziť informácie o chybe"
+
+#: src/bz-transaction-tile.c:107
+#, c-format
+msgid "%s Freed"
+msgstr "Uvoľnené: %s"
+
+#: src/bz-transaction-tile.c:360 src/bz-transaction-tile.c:363
+msgid "Transaction Error"
+msgstr "Chyba transakcie"
+
+#: src/bz-transaction.c:345
+msgid "Pending"
+msgstr "Čaká"
+
+#: src/bz-update-history-dialog.blp:5 src/bz-update-history-dialog.blp:11
+msgid "Installed Updates"
+msgstr "Nainštalované aktualizácie"
+
+#: src/bz-update-history-dialog.blp:128 src/bz-update-history-dialog.c:99
+msgid "Release Notes"
+msgstr "Poznámky k vydaniu"
+
+#: src/bz-update-history-dialog.blp:143
+msgid "No Release Info"
+msgstr "Žiadne informácie o vydaní"
+
+#: src/bz-updates-card.blp:23
+msgid "_Update All"
+msgstr "_Aktualizovať všetko"
+
+#: src/bz-updates-card.vala:161
+msgid "This update requests new permissions"
+msgstr "Táto aktualizácia vyžaduje nové oprávnenia"
+
+#: src/bz-user-data-page.blp:5
+msgid "Manage Leftover User Data"
+msgstr "Spravovať údaje po odstránených aplikáciách"
+
+#: src/bz-user-data-page.blp:32
+msgid "No Leftover User Data Found"
+msgstr "Nenašli sa žiadne údaje po odstránených aplikáciách"
+
+#: src/bz-user-data-page.blp:33
+msgid "Personal data left behind by apps that were removed will show up here"
+msgstr "Tu sa zobrazia osobné údaje, ktoré zanechali odstránené aplikácie"
+
+#: src/bz-user-data-page.c:230
+#, c-format
+msgid "Trashed User Data for %u App"
+msgid_plural "Trashed User Data for %u Apps"
+msgstr[0] "Používateľské údaje %u aplikácií boli vyhodené do koša"
+msgstr[1] "Používateľské údaje %u aplikácie boli vyhodené do koša"
+msgstr[2] "Používateľské údaje %u aplikácií boli vyhodené do koša"
+
+#: src/bz-user-data-page.c:234
+#, c-format
+msgid "Trashed User Data for %s"
+msgstr "Používateľské údaje aplikácie %s boli vyhodené do koša"
+
+#: src/bz-user-data-tile.blp:91
+msgid "Open User Data Folder"
+msgstr "Otvoriť priečinok používateľských údajov"
+
+#: src/bz-user-data-tile.blp:102
+msgid "Trash User Data"
+msgstr "Vyhodiť používateľské údaje do koša"
+
+#: src/bz-window.blp:79
+msgid "Refreshing"
+msgstr "Obnovuje sa"
+
+#: src/bz-window.blp:97
+msgid "Curated"
+msgstr "Vybrané"
+
+#: src/bz-window.blp:109
+msgid "Explore"
+msgstr "Preskúmať"
+
+#. Translators: .
+#: src/bz-window.blp:121
+msgid "Library"
+msgstr "Knižnica"
+
+#: src/bz-window.blp:136
+msgid "Search"
+msgstr "Hľadať"
+
+#: src/bz-window.blp:204
+msgid "Main Menu"
+msgstr "Hlavná ponuka"
+
+#. Translators: Please treat "Bazaar" as a brand name and avoid translating.
+#: src/bz-window.blp:216
+msgid "You are running a new version of Bazaar!"
+msgstr "Používate novú verziu aplikácie Bazaar!"
+
+#: src/bz-window.blp:217
+msgid "See What's New"
+msgstr "Pozrite si, čo je nové"
+
+#: src/bz-window.blp:224
+msgid ""
+"You have a network connection but are viewing a cached version of Flathub"
+msgstr ""
+"Máte sieťové pripojenie, ale prezeráte si verziu Flathubu z vyrovnávacej "
+"pamäte"
+
+#: src/bz-window.blp:235
+msgid "Network connection is metered — automatic refreshes disabled"
+msgstr "Sieťové pripojenie je merané – automatické obnovovanie je zakázané"
+
+#. Translators: Please treat "Bazaar" as a brand name and avoid translating.
+#: src/bz-window.blp:272
+msgid "_Donate to Bazaar"
+msgstr "Po_dporiť Bazaar"
+
+#: src/bz-window.blp:278
+msgid "_Refresh"
+msgstr "Obno_viť"
+
+#: src/bz-window.blp:282
+msgid "_Login With Flathub"
+msgstr "Prihlásiť sa do F_lathubu"
+
+#: src/bz-window.blp:288
+msgid "_Manage Leftover User Data"
+msgstr "_Spravovať údaje po odstránených aplikáciách"
+
+#: src/bz-window.blp:293
+msgid "Manage R_emotes"
+msgstr "Spravovať vzdialené _repozitáre"
+
+#: src/bz-window.blp:300
+msgid "_Preferences"
+msgstr "_Predvoľby"
+
+#: src/bz-window.blp:305
+msgid "_Keyboard Shortcuts"
+msgstr "_Klávesové skratky"
+
+#. Translators: Please treat "Bazaar" as a brand name and avoid translating.
+#: src/bz-window.blp:311
+msgid "_About Bazaar"
+msgstr "_O aplikácii Bazaar"
+
+#. Translators: Please treat "Bazaar" as a brand name and avoid translating.
+#: src/bz-window.blp:318
+msgid "_Quit Bazaar"
+msgstr "_Ukončiť Bazaar"
+
+#: src/bz-window.blp:334
+msgid "Log Out"
+msgstr "Odhlásiť sa"
+
+#. Translators: Please treat "Bazaar" as a brand name and avoid translating. %s
+#. is the title of the current page.
+#: src/bz-window.c:438
+#, c-format
+msgid "Bazaar — %s"
+msgstr "Bazaar – %s"
+
+#: src/bz-window.c:726 src/bz-window.c:775
+msgid "Failed to launch application"
+msgstr "Zlyhalo spustenie aplikácie"
+
+#: src/bz-window.c:854
+msgid "Could not open link"
+msgstr "Nepodarilo sa otvoriť odkaz"
+
+#. Translators: Please treat "Bazaar" as a brand name and avoid translating.
+#: src/bz-window.c:1074
+msgid "You can't remove Bazaar from Bazaar!"
+msgstr "Bazaar nemôžete odstrániť z aplikácie Bazaar!"
+
+#: src/bz-window.c:1463 src/bz-window.c:1497
+msgid "Can't do that right now!"
+msgstr "Toto sa teraz nedá urobiť!"
+
+#: src/bz-world-map.vala:51
+#, c-format
+msgid "%s, %'u install"
+msgid_plural "%s, %'u installs"
+msgstr[0] "%s, %'u inštalácií"
+msgstr[1] "%s, %'u inštalácia"
+msgstr[2] "%s, %'u inštalácie"
+
+#. Translators: accessible description of the world map, like. "Most installs
+#. from Germany, 1,200 installs, France, 800 installs"
+#: src/bz-world-map.vala:55
+#, c-format
+msgid "Most installs from %s"
+msgstr "Najviac inštalácií: %s"
+
+#: src/context-tile-callbacks.c:68
+msgid "---"
+msgstr "---"
+
+#. Translators: M is the suffix for millions
+#: src/context-tile-callbacks.c:75
+#, c-format
+msgid "%.*fM"
+msgstr "%.*f mil."
+
+#: src/context-tile-callbacks.c:92
+#, c-format
+msgid "%d downloads in the last month"
+msgstr "Počet stiahnutí za posledný mesiac: %d"
+
+#. TRANSLATORS: %s is a formatted file size, for example: "128 MB"
+#: src/context-tile-callbacks.c:139
+#, c-format
+msgid "+%s Runtime"
+msgstr "+ prostredie %s"
+
+#: src/context-tile-callbacks.c:151 src/context-tile-callbacks.c:163
+msgid "Size information unavailable"
+msgstr "Informácie o veľkosti nie sú dostupné"
+
+#: src/context-tile-callbacks.c:154
+#, c-format
+msgid "Download size of %s"
+msgstr "Veľkosť na stiahnutie %s"
+
+#: src/context-tile-callbacks.c:166
+#, c-format
+msgid "Installed size of %s"
+msgstr "Veľkosť po inštalácii %s"
+
+#: src/context-tile-callbacks.c:199
+msgid "All Ages"
+msgstr "Všetky vekové kategórie"
+
+#: src/context-tile-callbacks.c:211
+msgid "Age rating information unavailable"
+msgstr "Informácie o vekovom hodnotení nie sú dostupné"
+
+#: src/context-tile-callbacks.c:216
+msgid "Suitable for all ages"
+msgstr "Vhodné pre všetky vekové kategórie"
+
+#: src/context-tile-callbacks.c:218
+#, c-format
+msgid "Suitable for ages %d and up"
+msgstr "Vhodné od %d rokov"
+
+#: src/context-tile-callbacks.c:261
+#, c-format
+msgid "Free software licensed under %s"
+msgstr "Slobodný softvér s licenciou %s"
+
+#: src/context-tile-callbacks.c:266
+msgid "Free software"
+msgstr "Slobodný softvér"
+
+#: src/context-tile-callbacks.c:269
+msgid "Proprietary Software"
+msgstr "Proprietárny softvér"
+
+#: src/context-tile-callbacks.c:272
+#, c-format
+msgid "Special License: %s"
+msgstr "Osobitná licencia: %s"
+
+#. TRANSLATORS: You can omit the "software" part if your translation makes it
+#. obvious we're talking about "libre" and not "gratis"
+#: src/context-tile-callbacks.c:290
+msgid "Free Software"
+msgstr "Slobodný softvér"
+
+#: src/context-tile-callbacks.c:318
+msgid "Adaptive"
+msgstr "Adaptívne"
+
+#: src/context-tile-callbacks.c:318
+msgid "Desktop Only"
+msgstr "Iba pre stolné počítače"
+
+#: src/context-tile-callbacks.c:324
+msgid "Works on desktop, tablets, and phones"
+msgstr "Funguje na stolných počítačoch, tabletoch a telefónoch"
+
+#: src/context-tile-callbacks.c:325
+msgid "May not work on mobile devices"
+msgstr "Nemusí fungovať na mobilných zariadeniach"
+
+#. TRANSLATORS: short app safety rating label
+#: src/context-tile-callbacks.c:412 src/context-tile-callbacks.c:415
+msgid "Low Risk"
+msgstr "Nízke riziko"
+
+#. TRANSLATORS: short app safety rating label
+#: src/context-tile-callbacks.c:418
+msgid "Medium Risk"
+msgstr "Stredné riziko"
+
+#. TRANSLATORS: short app safety rating label
+#: src/context-tile-callbacks.c:421
+msgid "High Risk"
+msgstr "Vysoké riziko"
+
+#: src/safety-calculator.c:78
+msgid "Unknown Permissions"
+msgstr "Neznáme oprávnenia"
+
+#: src/safety-calculator.c:79
+msgid "Permissions are missing for this app."
+msgstr "Pre túto aplikáciu chýbajú oprávnenia."
+
+#: src/safety-calculator.c:93
+msgid "No Permissions"
+msgstr "Žiadne oprávnenia"
+
+#: src/safety-calculator.c:94
+msgid "App is fully sandboxed"
+msgstr "Aplikácia je úplne izolovaná"
+
+#: src/safety-calculator.c:101
+msgid "Network Access"
+msgstr "Prístup k sieti"
+
+#: src/safety-calculator.c:102
+msgid "Can access the internet"
+msgstr "Môže pristupovať na internet"
+
+#: src/safety-calculator.c:104
+msgid "No Network Access"
+msgstr "Bez prístupu k sieti"
+
+#: src/safety-calculator.c:105
+msgid "Cannot access the internet"
+msgstr "Nemôže pristupovať na internet"
+
+#: src/safety-calculator.c:112
+msgid "User Device Access"
+msgstr "Prístup k používateľským zariadeniam"
+
+#: src/safety-calculator.c:113
+msgid "Can access devices such as webcams or gaming controllers"
+msgstr "Môže pristupovať k zariadeniam, ako sú webkamery alebo herné ovládače"
+
+#: src/safety-calculator.c:115
+msgid "No User Device Access"
+msgstr "Bez prístupu k používateľským zariadeniam"
+
+#: src/safety-calculator.c:116
+msgid "Cannot access devices such as webcams or gaming controllers"
+msgstr ""
+"Nemôže pristupovať k zariadeniam, ako sú webkamery alebo herné ovládače"
+
+#: src/safety-calculator.c:121
+msgid "Input Device Access"
+msgstr "Prístup k vstupným zariadeniam"
+
+#: src/safety-calculator.c:122
+msgid "Can access input devices"
+msgstr "Môže pristupovať k vstupným zariadeniam"
+
+#: src/safety-calculator.c:128
+msgid "Microphone Access and Audio Playback"
+msgstr "Prístup k mikrofónu a prehrávanie zvuku"
+
+#: src/safety-calculator.c:129
+msgid "Can listen using microphones and play audio without asking permission"
+msgstr "Môže počúvať cez mikrofóny a prehrávať zvuk bez žiadosti o povolenie"
+
+#: src/safety-calculator.c:135
+msgid "System Device Access"
+msgstr "Prístup k systémovým zariadeniam"
+
+#: src/safety-calculator.c:136
+msgid "Can access system devices which require elevated permissions"
+msgstr ""
+"Môže pristupovať k systémovým zariadeniam, ktoré vyžadujú zvýšené oprávnenia"
+
+#: src/safety-calculator.c:142
+msgid "Printer Access"
+msgstr "Prístup k tlačiarňam"
+
+#: src/safety-calculator.c:143
+msgid "Can print and manage print jobs without asking"
+msgstr "Môže tlačiť a spravovať tlačové úlohy bez opýtania"
+
+#: src/safety-calculator.c:149
+msgid "Smart Card Access"
+msgstr "Prístup k čipovým kartám"
+
+#: src/safety-calculator.c:150
+msgid "Can use smart cards and security keys"
+msgstr "Môže používať čipové karty a bezpečnostné kľúče"
+
+#: src/safety-calculator.c:156
+msgid "Bluetooth Access"
+msgstr "Prístup k Bluetooth"
+
+#: src/safety-calculator.c:157
+msgid "Can communicate with Bluetooth devices directly"
+msgstr "Môže priamo komunikovať so zariadeniami Bluetooth"
+
+#: src/safety-calculator.c:163
+msgid "CAN Bus Access"
+msgstr "Prístup k zbernici CAN"
+
+#: src/safety-calculator.c:164
+msgid "Can communicate with devices on a CAN bus network"
+msgstr "Môže komunikovať so zariadeniami v sieti zbernice CAN"
+
+#: src/safety-calculator.c:170
+msgid "Development Tools"
+msgstr "Nástroje pre vývojárov"
+
+#: src/safety-calculator.c:171
+msgid "Can use debugging and profiling tools on processes in its sandbox"
+msgstr ""
+"Môže používať nástroje na ladenie a profilovanie procesov vo svojom "
+"izolovanom prostredí"
+
+#: src/safety-calculator.c:177
+msgid "Screen Contents Access"
+msgstr "Prístup k obsahu obrazovky"
+
+#: src/safety-calculator.c:178
+msgid "Can access the contents of the screen or other windows"
+msgstr "Môže pristupovať k obsahu obrazovky alebo iných okien"
+
+#: src/safety-calculator.c:184
+msgid "Legacy Windowing System"
+msgstr "Zastaraný okenný systém"
+
+#: src/safety-calculator.c:185
+msgid "Always uses a legacy windowing system (X11)"
+msgstr "Vždy používa zastaraný okenný systém (X11)"
+
+#: src/safety-calculator.c:192
+msgid "Can acquire arbitrary permissions"
+msgstr "Môže získať ľubovoľné oprávnenia"
+
+#: src/safety-calculator.c:198
+msgid "SSH Key Access"
+msgstr "Prístup ku kľúčom SSH"
+
+#: src/safety-calculator.c:199
+msgid "Can use your SSH keys to log into other computers"
+msgstr "Môže používať vaše kľúče SSH na prihlásenie do iných počítačov"
+
+#: src/safety-calculator.c:205
+msgid "User Settings"
+msgstr "Používateľské nastavenia"
+
+#: src/safety-calculator.c:206
+msgid "Can access and change user settings"
+msgstr "Môže pristupovať k používateľským nastaveniam a meniť ich"
+
+#: src/safety-calculator.c:212
+msgid "Full File System Read/Write Access"
+msgstr "Úplný prístup k systému súborov na čítanie aj zápis"
+
+#: src/safety-calculator.c:213
+msgid "Can read and write all data on the file system"
+msgstr "Môže čítať a zapisovať všetky údaje v systéme súborov"
+
+#: src/safety-calculator.c:220
+msgid "Home Folder Read/Write Access"
+msgstr "Prístup k domovskému priečinku na čítanie aj zápis"
+
+#: src/safety-calculator.c:221
+msgid "Can read and write all data in your home directory"
+msgstr "Môže čítať a zapisovať všetky údaje vo vašom domovskom priečinku"
+
+#: src/safety-calculator.c:228
+msgid "Full File System Read Access"
+msgstr "Úplný prístup k systému súborov na čítanie"
+
+#: src/safety-calculator.c:229
+msgid "Can read all data on the file system"
+msgstr "Môže čítať všetky údaje v systéme súborov"
+
+#: src/safety-calculator.c:237
+msgid "Home Folder Read Access"
+msgstr "Prístup k domovskému priečinku na čítanie"
+
+#: src/safety-calculator.c:238
+msgid "Can read all data in your home directory"
+msgstr "Môže čítať všetky údaje vo vašom domovskom priečinku"
+
+#: src/safety-calculator.c:246
+msgid "Download Folder Read/Write Access"
+msgstr "Prístup k priečinku stiahnutých súborov na čítanie aj zápis"
+
+#: src/safety-calculator.c:247
+msgid "Can read and write all data in your downloads directory"
+msgstr ""
+"Môže čítať a zapisovať všetky údaje vo vašom priečinku stiahnutých súborov"
+
+#: src/safety-calculator.c:257
+msgid "Download Folder Read Access"
+msgstr "Prístup k priečinku stiahnutých súborov na čítanie"
+
+#: src/safety-calculator.c:258
+msgid "Can read all data in your downloads directory"
+msgstr "Môže čítať všetky údaje vo vašom priečinku stiahnutých súborov"
+
+#: src/safety-calculator.c:275
+msgid "Can read and write all data in the directory"
+msgstr "Môže čítať a zapisovať všetky údaje v priečinku"
+
+#: src/safety-calculator.c:295
+msgid "Can read all data in the directory"
+msgstr "Môže čítať všetky údaje v priečinku"
+
+#: src/safety-calculator.c:311
+msgid "No File System Access"
+msgstr "Bez prístupu k systému súborov"
+
+#: src/safety-calculator.c:312
+msgid "Cannot access the file system at all"
+msgstr "Vôbec nemôže pristupovať k systému súborov"
+
+#: src/safety-calculator.c:319
+msgid "Uses System Services"
+msgstr "Používa systémové služby"
+
+#: src/safety-calculator.c:320
+msgid "Can request data from non-portal system services"
+msgstr "Môže žiadať údaje od systémových služieb mimo portálov"
+
+#: src/safety-calculator.c:326
+msgid "Uses Session Services"
+msgstr "Používa služby relácie"
+
+#: src/safety-calculator.c:327
+msgid "Can request data from non-portal session services"
+msgstr "Môže žiadať údaje od služieb relácie mimo portálov"
+
+#: src/safety-calculator.c:372
+msgid "No Service Access"
+msgstr "Bez prístupu k službám"
+
+#: src/safety-calculator.c:373
+msgid "Cannot access non-portal session or system services at all"
+msgstr "Vôbec nemôže pristupovať k službám relácie ani systému mimo portálov"
+
+#: src/safety-calculator.c:412
+msgid "Verified App Developer"
+msgstr "Overený vývojár aplikácie"
+
+#: src/safety-calculator.c:413
+msgid "The developer of this app has been verified to be who they say they are"
+msgstr ""
+"Bolo overené, že vývojár tejto aplikácie je naozaj tým, za koho sa vydáva"
+
+#: src/safety-calculator.c:422
+msgid "Proprietary Code"
+msgstr "Proprietárny kód"
+
+#: src/safety-calculator.c:423
+msgid ""
+"The source code is not public, so it cannot be independently audited and "
+"might be unsafe"
+msgstr ""
+"Zdrojový kód nie je verejný, takže ho nemožno nezávisle preveriť a nemusí byť"
+" bezpečný"
+
+#: src/safety-calculator.c:433
+msgid "Auditable Code"
+msgstr "Preveriteľný kód"
+
+#: src/safety-calculator.c:434
+msgid ""
+"The source code is public and can be independently audited, which makes the "
+"app more likely to be safe"
+msgstr ""
+"Zdrojový kód je verejný a možno ho nezávisle preveriť, vďaka čomu je "
+"pravdepodobnejšie, že je aplikácia bezpečná"
+
+#: src/safety-calculator.c:572
+#, c-format
+msgid "Use the %s System Service"
+msgstr "Používať systémovú službu %s"
+
+#: src/safety-calculator.c:576
+#, c-format
+msgid "Use the %s Session Service"
+msgstr "Používať službu relácie %s"
+
+#: src/safety-calculator.c:580
+#, c-format
+msgid "Use the %s Service"
+msgstr "Používať službu %s"
+
+#: src/safety-calculator.c:590
+msgid "Can see the non-portal service"
+msgstr "Môže vidieť službu mimo portálov"
+
+#: src/safety-calculator.c:592
+msgid "Can talk to the non-portal service"
+msgstr "Môže komunikovať so službou mimo portálov"
+
+#: src/safety-calculator.c:594
+msgid "Can own the non-portal service"
+msgstr "Môže vlastniť službu mimo portálov"
+
+#: src/safety-calculator.c:609
+msgid "Global Menu Integration"
+msgstr "Integrácia globálnej ponuky"
+
+#: src/safety-calculator.c:610
+msgid "Can display its menus in a global menu bar"
+msgstr "Môže zobrazovať svoje ponuky v globálnej lište ponúk"
+
+#: src/safety-calculator.c:615
+msgid "KDE Settings Integration"
+msgstr "Integrácia nastavení KDE"
+
+#: src/safety-calculator.c:616
+msgid "Can detect when KDE desktop settings change"
+msgstr "Môže zistiť zmenu nastavení pracovného prostredia KDE"
+
+#: src/safety-calculator.c:621
+msgid "KDE Global Settings"
+msgstr "Globálne nastavenia KDE"
+
+#: src/safety-calculator.c:622
+msgid "Can read KDE desktop preferences like fonts and colors"
+msgstr ""
+"Môže čítať predvoľby pracovného prostredia KDE, napríklad písma a farby"
+
+#: src/safety-calculator.c:627
+msgid "Secret Storage Service"
+msgstr "Služba úložiska tajomstiev"
+
+#: src/safety-calculator.c:628
+msgid "Can store and retrieve its own passwords using the system keyring"
+msgstr "Môže ukladať a načítavať vlastné heslá pomocou systémovej kľúčenky"
+
+#: src/safety-calculator.c:633
+msgid "Desktop Notifications Service"
+msgstr "Služba oznámení pracovnej plochy"
+
+#: src/safety-calculator.c:634
+msgid "Can send desktop notifications"
+msgstr "Môže posielať oznámenia na pracovnú plochu"
+
+#: src/safety-calculator.c:640
+msgid "System Tray Integration"
+msgstr "Integrácia do systémovej oblasti"
+
+#: src/safety-calculator.c:641
+msgid "Can display an icon in the system tray"
+msgstr "Môže zobrazovať ikonu v systémovej oblasti"
+
+#: src/safety-calculator.c:646
+msgid "KDE Connect Integration"
+msgstr "Integrácia KDE Connect"
+
+#: src/safety-calculator.c:647
+msgid "Can interact with devices paired via KDE Connect"
+msgstr "Môže komunikovať so zariadeniami spárovanými cez KDE Connect"
+
+#: src/shortcuts-dialog.blp:5
+msgctxt "shortcut window"
+msgid "Navigation"
+msgstr "Navigácia"
+
+#: src/shortcuts-dialog.blp:8
+msgctxt "shortcut window"
+msgid "Open Explore Page"
+msgstr "Otvoriť stránku Preskúmať"
+
+#: src/shortcuts-dialog.blp:14
+msgctxt "shortcut window"
+msgid "Open Library Page"
+msgstr "Otvoriť stránku knižnice"
+
+#: src/shortcuts-dialog.blp:20
+msgctxt "shortcut window"
+msgid "Open Search Page"
+msgstr "Otvoriť stránku vyhľadávania"
+
+#: src/shortcuts-dialog.blp:25
+msgctxt "shortcut window"
+msgid "Remotes"
+msgstr "Vzdialené repozitáre"
+
+#: src/shortcuts-dialog.blp:27
+msgctxt "shortcut window"
+msgid "Sync Remotes"
+msgstr "Synchronizovať vzdialené repozitáre"
+
+#: src/shortcuts-dialog.blp:33
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Všeobecné"
+
+#: src/shortcuts-dialog.blp:36
+msgctxt "shortcut window"
+msgid "Open Preferences"
+msgstr "Otvoriť predvoľby"
+
+#: src/shortcuts-dialog.blp:41
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "Zobraziť skratky"
+
+#: src/shortcuts-dialog.blp:46
+msgctxt "shortcut window"
+msgid "Close Window"
+msgstr "Zavrieť okno"
+
+#: src/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Quit Bazaar"
+msgstr "Ukončiť Bazaar"
+
+#. Translators: The other Linux distributions, in the install statistics
+#: src/stats-types.vala:63
+msgctxt "Distribution"
+msgid "Other"
+msgstr "Ostatné"
+
+#: src/transaction-notification.c:133
+#, c-format
+msgid "%s Installed"
+msgstr "Aplikácia %s je nainštalovaná"
+
+#: src/transaction-notification.c:135
+msgid "The app is ready to be used"
+msgstr "Aplikácia je pripravená na použitie"
+
+#: src/update-worker.c:279
+msgid "Updates Are Out of Date"
+msgstr "Údaje o aktualizáciách sú zastarané"
+
+#: src/update-worker.c:280
+msgid "Please check for available updates"
+msgstr "Skontrolujte dostupné aktualizácie"
+
+#: src/update-worker.c:543
+#, c-format
+msgid "%u App Updated"
+msgid_plural "%u Apps Updated"
+msgstr[0] "Aktualizovaných %u aplikácií"
+msgstr[1] "Aktualizovaná %u aplikácia"
+msgstr[2] "Aktualizované %u aplikácie"
+
+#: src/update-worker.c:546
+#, c-format
+msgid "%s has been updated."
+msgstr "Aplikácia %s bola aktualizovaná."
+
+#: src/update-worker.c:549
+#, c-format
+msgid "%s and %s have been updated."
+msgstr "Aplikácie %s a %s boli aktualizované."
+
+#: src/update-worker.c:553
+#, c-format
+msgid "Includes %s, %s and %s."
+msgstr "Vrátane %s, %s a %s."
